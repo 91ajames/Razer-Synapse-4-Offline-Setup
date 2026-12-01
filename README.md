@@ -32,6 +32,11 @@ By preserving the original server responses, visual resources, and installation 
 
 The current preserved installation manifest includes the following applications:
 
+| OS | Available |
+|---|---|
+| Windows | https://rzr.to/synapse-4-pc-download |
+| MACOS | https://rzr.to/synapse-4-mac-download |
+
 | Application | Included |
 |---|---|
 | Razer Synapse 4 | Yes |
