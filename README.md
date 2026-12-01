@@ -86,6 +86,21 @@ An internet connection is required for the initial acquisition of missing resour
 
 **Important:** The original Razer installer must be launched as Administrator to ensure proper access to its manifest and download cache directories.
 
+127.0.0.1 cdn.razersynapse.com
+
+127.0.0.1 manifest-assets.razersynapse.com
+
+127.0.0.1 discovery.razerapi.com
+
+127.0.0.1 manifest.razerapi.com
+
+127.0.0.1 discovery3.razerapi.com
+
+127.0.0.1 manifest3.razerapi.com
+
+127.0.0.1 manifest.razerapi.com
+
+
 ## Project Structure
 
     Razer_Synapse_4_v0.10.py
