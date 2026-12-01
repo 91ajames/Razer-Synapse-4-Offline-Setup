@@ -64,8 +64,8 @@ All 76 visual resources were independently reconstructed through the original Ra
 Version 0.10 successfully demonstrated offline installation on Windows using locally preserved installation resources.
 
 ## How It Works
-
-# python Razer_Synapse_4_v0.10.py
+ - cd ~\Downloads
+  - python Razer_Synapse_4_v0.10.py
 
 1. The Python script downloads and preserves the required original installation resources from Razer's distribution servers.
 2. The Windows HOSTS file is manually configured to redirect the supported Razer server hostnames to localhost.
