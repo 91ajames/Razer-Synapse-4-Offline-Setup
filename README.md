@@ -65,6 +65,8 @@ Version 0.10 successfully demonstrated offline installation on Windows using loc
 
 ## How It Works
 
+# python Razer_Synapse_4_v0.10.py
+
 1. The Python script downloads and preserves the required original installation resources from Razer's distribution servers.
 2. The Windows HOSTS file is manually configured to redirect the supported Razer server hostnames to localhost.
 3. The script hosts the preserved resources through local HTTP and HTTPS servers.
