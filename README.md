@@ -1,4 +1,4 @@
-# Razer Synapse 4 Offline Installer
+# Razer Synapse 4 Offline Setup
 
 **Version 0.10 — First Successful Offline Installation**
 
