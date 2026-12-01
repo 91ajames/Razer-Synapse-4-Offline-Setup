@@ -57,7 +57,7 @@ Shared installation components, including Razer App Engine, Razer Central, and R
 | Original API responses | 2 |
 | Original visual resources | 76 |
 | Primary executable packages | 11 |
-| Total executable package size | 1,179,522,312 bytes (1.10 GiB) |
+| Total executable package size | 1.10 GiB |
 
 All 76 visual resources were independently reconstructed through the original Razer installer and verified against their original SHA-256 hashes.
 
