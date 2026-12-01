@@ -12,6 +12,9 @@ The project was developed in response to the limitations of web-based installers
 
 By preserving the original server responses, visual resources, and installation packages, the project aims to provide an alternative installation environment while retaining the original Razer installation interface and application selection functionality.
 
+
+<img width="1280" height="720" alt="RazerOffline" src="https://github.com/user-attachments/assets/3cdff737-c900-4f6d-a6b3-3741bec18a4e" />
+
 ## Features
 
 - Original, unmodified Razer installer support.
