@@ -1,2 +1,129 @@
 # Razer-Synapse-4-Offline-Installer
 A Python-based offline installation and resource preservation solution for Razer Synapse 4, using the original unmodified Razer installer, local HTTPS hosting, and automatic missing-file recovery.
+
+
+# Razer Synapse 4 Offline Installer
+
+**Version 0.10 — First Successful Offline Installation**
+
+An independent Python-based project designed to preserve and locally host the original installation resources required by Razer Synapse 4 and its associated applications.
+
+Unlike traditional offline installation methods that require manually installing individual executable packages, this project allows the original, unmodified Razer installer to retrieve its required resources from a local HTTP/HTTPS server without requiring an active internet connection during installation.
+
+## Project Overview
+
+The project was developed in response to the limitations of web-based installers, which depend on the continued availability of external servers, downloadable installation packages, and an active internet connection.
+
+By preserving the original server responses, visual resources, and installation packages, the project aims to provide an alternative installation environment while retaining the original Razer installation interface and application selection functionality.
+
+## Features
+
+- Original, unmodified Razer installer support.
+- Offline installation through local HTTP and HTTPS hosting.
+- Original Discovery and Manifest API response preservation.
+- Automatic downloading of missing installation resources.
+- Automatic detection and recording of missing files through HTTP 404 responses.
+- SHA-256 file integrity verification.
+- HTTP HEAD, GET, and partial-content request support.
+- Automatic local HTTPS certificate generation.
+- Independent CDN availability detection.
+- Persistent diagnostic logging.
+- Portable, self-contained project directory.
+- No automatic modification of the Windows HOSTS file.
+- No dependency on previous development versions or historical cache backups.
+
+## Applications
+
+The current preserved installation manifest includes the following applications:
+
+| Application | Included |
+|---|---|
+| Razer Synapse 4 | Yes |
+| Razer Chroma | Yes |
+| Razer Cortex | Yes |
+| Razer Axon | Yes |
+| Razer Streamer Companion App | Yes |
+| THX Spatial Audio | Yes |
+| 7.1 Surround Sound | Yes |
+| Razer Virtual Ring Light | Yes |
+
+Shared installation components, including Razer App Engine, Razer Central, and Razer Game Manager, are also included in the preserved package inventory.
+
+## Current Preservation Status
+
+| Resource | Preserved |
+|---|---:|
+| Original API responses | 2 |
+| Original visual resources | 76 |
+| Primary executable packages | 11 |
+| Total executable package size | 1,179,522,312 bytes (1.10 GiB) |
+
+All 76 visual resources were independently reconstructed through the original Razer installer and verified against their original SHA-256 hashes.
+
+Version 0.10 successfully demonstrated offline installation on Windows using locally preserved installation resources.
+
+## How It Works
+
+1. The Python script downloads and preserves the required original installation resources from Razer's distribution servers.
+2. The Windows HOSTS file is manually configured to redirect the supported Razer server hostnames to localhost.
+3. The script hosts the preserved resources through local HTTP and HTTPS servers.
+4. The original Razer installer is launched as Administrator.
+5. The installer retrieves its required resources from the local server.
+6. Any eligible missing files are recorded for automatic recovery when their original distribution servers become accessible again.
+
+An internet connection is required for the initial acquisition of missing resources, but not for the validated offline installation workflow once the required resources have been preserved.
+
+## Requirements
+
+- Windows
+- Python 3
+- Original Razer installer
+- Administrator privileges
+- Available local ports 80 and 443
+- Internet connection for initial resource downloading
+- Manual Windows HOSTS configuration
+
+**Important:** The original Razer installer must be launched as Administrator to ensure proper access to its manifest and download cache directories.
+
+## Project Structure
+
+    Razer_Synapse_4_v0.10.py
+    Razer_Synapse_4/
+    ├── Certificates/
+    ├── Resources/
+    │   ├── manifest-assets.razersynapse.com/
+    │   ├── cdn.razersynapse.com/
+    │   ├── visual_integrity.json
+    │   └── package_integrity.json
+    ├── Log.txt
+    └── RazerFiles.txt
+
+`RazerFiles.txt` is created only when an eligible missing resource is detected during local hosting.
+
+All generated project files are contained within the `Razer_Synapse_4` directory.
+
+## Development Status
+
+**v0.10 — Offline Installation Successful**
+
+The initial proof of concept has been successfully validated through live Windows testing.
+
+Further development and testing will focus on installation compatibility, additional resource discovery where necessary, and verification across different Windows environments and application selections.
+
+## Project Objectives
+
+- Preserve original installation resources.
+- Reduce dependency on external installation servers.
+- Provide a reusable offline installation environment.
+- Maintain the original installation experience.
+- Support long-term software preservation.
+
+## Disclaimer
+
+This is an independent, unofficial project and is not affiliated with, endorsed by, or supported by Razer Inc.
+
+All Razer applications, installation packages, trademarks, and associated resources remain the property of their respective owners.
+
+The project does not modify the original Razer installer, bypass software licensing or activation requirements, or provide unauthorized access to paid features. Installation resources are obtained directly from their original distribution servers.
+
+Users are responsible for complying with applicable software license agreements and restoring their original network configuration after using the local hosting environment.
