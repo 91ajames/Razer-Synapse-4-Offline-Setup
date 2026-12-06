@@ -69,15 +69,27 @@ All 76 visual resources were independently reconstructed through the original Ra
 Version 0.10 successfully demonstrated offline installation on Windows using locally preserved installation resources.
 
 ## How It Works
- - cd ~\Downloads
-  - python Razer_Synapse_4_v0.10.py
+ - cd ~\<location>
+  - python Razer_Synapse_4_v0.11.py
 
 1. The Python script downloads and preserves the required original installation resources from Razer's distribution servers.
 2. The Windows HOSTS file is manually configured to redirect the supported Razer server hostnames to localhost.
-3. The script hosts the preserved resources through local HTTP and HTTPS servers.
+3. The script hosts the preserved resources through local HTTP and HTTPS servers for up to 12 hours.
 4. The original Razer installer is launched as Administrator.
 5. The installer retrieves its required resources from the local server.
 6. Any eligible missing files are recorded for automatic recovery when their original distribution servers become accessible again.
+
+### Offline Application Launch
+
+After installation, TLS-related EOF connection warnings may occur due to the certificate trust requirements of RazerAppEngine.
+
+To address these connection warnings, keep the hosting server running, fully exit Razer applications, and execute the following command from a separate non-administrator PowerShell window:
+
+```powershell
+python Razer_Synapse_4_v0.11.py --launch-offline
+```
+
+This launches Synapse with the required session certificate trust while maintaining TLS certificate verification.
 
 An internet connection is required for the initial acquisition of missing resources, but not for the validated offline installation workflow once the required resources have been preserved.
 
@@ -88,8 +100,10 @@ An internet connection is required for the initial acquisition of missing resour
 - Original Razer installer
 - Administrator privileges
 - Available local ports 80 and 443
+- Approximately 6 GB of available storage for preserved resources
 - Internet connection for initial resource downloading
 - Manual Windows HOSTS configuration
+- Non-administrator PowerShell session for `--launch-offline` (optional)
 
 **Important:** The original Razer installer must be launched as Administrator to ensure proper access to its manifest and download cache directories.
 
