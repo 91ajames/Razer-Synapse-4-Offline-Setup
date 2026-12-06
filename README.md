@@ -57,10 +57,12 @@ Shared installation components, including Razer App Engine, Razer Central, and R
 
 | Resource | Preserved |
 |---|---:|
-| Original API responses | 2 |
+| Original API responses | 5 |
 | Original visual resources | 76 |
 | Primary executable packages | 11 |
-| Total executable package size | 1.10 GiB |
+| Total preserved files | 8,824 |
+| Total resource folders | 305 |
+| Total executable package size | 5.24 GiB |
 
 All 76 visual resources were independently reconstructed through the original Razer installer and verified against their original SHA-256 hashes.
 
@@ -91,19 +93,16 @@ An internet connection is required for the initial acquisition of missing resour
 
 **Important:** The original Razer installer must be launched as Administrator to ensure proper access to its manifest and download cache directories.
 
-127.0.0.1 cdn.razersynapse.com
-
-127.0.0.1 manifest-assets.razersynapse.com
-
-127.0.0.1 discovery.razerapi.com
-
-127.0.0.1 manifest.razerapi.com
-
-127.0.0.1 discovery3.razerapi.com
-
-127.0.0.1 manifest3.razerapi.com
-
-127.0.0.1 manifest.razerapi.com
+| Host      | URL                            |
+| --------- | ------------------------------ |
+| 127.0.0.1 | cdn.razersynapse.com           |
+| 127.0.0.1 | manifest-assets.razersynapse.com |
+| 127.0.0.1 | discovery.razerapi.com         |
+| 127.0.0.1 | manifest.razerapi.com          |
+| 127.0.0.1 | discovery3.razerapi.com        |
+| 127.0.0.1 | manifest3.razerapi.com         |
+| 127.0.0.1 | app-assets.razer.com           |
+| 127.0.0.1 | apps.razer.com                 |
 
 
 ## Project Structure
@@ -125,11 +124,13 @@ All generated project files are contained within the `Razer_Synapse_4` directory
 
 ## Development Status
 
-**v0.10 — Offline Installation Successful**
+**v0.11 — Major Rework | Development Complete**
 
-The initial proof of concept has been successfully validated through live Windows testing.
+Version 0.11 represents a significant expansion of the original proof of concept into a functional offline installation and application hosting solution.
 
-Further development and testing will focus on installation compatibility, additional resource discovery where necessary, and verification across different Windows environments and application selections.
+Offline installation has been successfully demonstrated through live Windows testing, with expanded resource preservation, dependency discovery, integrity verification, and improved application compatibility.
+
+Development is now considered complete. Future updates, if necessary, will focus on compatibility, newly discovered resources, and changes to Razer's software infrastructure.
 
 ## Project Objectives
 
