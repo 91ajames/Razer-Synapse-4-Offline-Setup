@@ -127,7 +127,6 @@ An internet connection is required for the initial acquisition of missing resour
     │   ├── visual_integrity.json
     │   ├── package_integrity.json
     │   └── resource_recovery_urls.txt
-    ├── Feedback/
     ├── Feedback_Logs/
     ├── Log.txt
     ├── RazerFiles.txt
