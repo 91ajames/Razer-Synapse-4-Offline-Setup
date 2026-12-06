@@ -28,8 +28,6 @@ By preserving the original server responses, visual resources, and installation 
 - Independent CDN availability detection.
 - Persistent diagnostic logging.
 - Portable, self-contained project directory.
-- No automatic modification of the Windows HOSTS file.
-- No dependency on previous development versions or historical cache backups.
 
 ## Applications
 
