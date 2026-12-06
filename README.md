@@ -107,20 +107,44 @@ An internet connection is required for the initial acquisition of missing resour
 
 ## Project Structure
 
-    Razer_Synapse_4_v0.10.py
+    Razer_Synapse_4_v0.11.py
     Razer_Synapse_4/
     ├── Certificates/
+    │   ├── cert.pem
+    │   └── key.pem
     ├── Resources/
-    │   ├── manifest-assets.razersynapse.com/
     │   ├── cdn.razersynapse.com/
+    │   ├── manifest-assets.razersynapse.com/
+    │   ├── discovery.razerapi.com/
+    │   ├── discovery3.razerapi.com/
+    │   ├── manifest.razerapi.com/
+    │   ├── manifest3.razerapi.com/
+    │   ├── app-assets.razer.com/
+    │   ├── apps.razer.com/
+    │   ├── application_snapshots/
+    │   ├── manifest_snapshots/
+    │   ├── api_integrity.json
     │   ├── visual_integrity.json
-    │   └── package_integrity.json
+    │   ├── package_integrity.json
+    │   └── resource_recovery_urls.txt
+    ├── Feedback/
+    ├── Feedback_Logs/
     ├── Log.txt
-    └── RazerFiles.txt
+    ├── RazerFiles.txt
+    └── RazerComponents.txt
 
-`RazerFiles.txt` is created only when an eligible missing resource is detected during local hosting.
+- `Certificates/` — Temporary HTTPS certificates generated for the hosting session.
+- `Resources/` — Original application resources, executable packages, API responses, manifests, dependencies, and SHA-256 integrity records.
+- `Feedback/` — Locally submitted feedback reports.
+- `Feedback_Logs/` — Diagnostic ZIP archives submitted through the application's feedback interface.
+- `Log.txt` — Application requests, resource acquisition, verification, and server diagnostics.
+- `RazerFiles.txt` — Primary application and installation package inventory.
+- `RazerComponents.txt` — Additional application components, device-specific dependencies, and installation resources.
+- `resource_recovery_urls.txt` — Eligible resources identified for additional acquisition or recovery.
 
-All generated project files are contained within the `Razer_Synapse_4` directory.
+Project directories and files are generated automatically as required. All standard runtime files are contained within the `Razer_Synapse_4` directory.
+
+Feedback reports and diagnostic archives are retained locally and are not transmitted to Razer.
 
 ## Development Status
 
