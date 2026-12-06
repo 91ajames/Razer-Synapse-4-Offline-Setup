@@ -69,7 +69,7 @@ All 76 visual resources were independently reconstructed through the original Ra
 Version 0.10 successfully demonstrated offline installation on Windows using locally preserved installation resources.
 
 ## How It Works
- - cd ~\<location>
+ - cd <location>
   - python Razer_Synapse_4_v0.11.py
 
 1. The Python script downloads and preserves the required original installation resources from Razer's distribution servers.
@@ -149,9 +149,7 @@ An internet connection is required for the initial acquisition of missing resour
 
 - `Certificates/` — Temporary HTTPS certificates generated for the hosting session.
 - `Resources/` — Original application resources, executable packages, API responses, manifests, dependencies, and SHA-256 integrity records.
-- `Feedback/` — Locally submitted feedback reports.
-- `Feedback_Logs/` — Diagnostic ZIP archives submitted through the application's feedback interface.
-- `Log.txt` — Application requests, resource acquisition, verification, and server diagnostics.
+- `Feedback/` — Original, unmodified feedback submissions and associated diagnostic ZIP archives generated through the application's feedback interface. All submissions are retained locally and are not transmitted to Razer.- `Log.txt` — Application requests, resource acquisition, verification, and server diagnostics.
 - `RazerFiles.txt` — Primary application and installation package inventory.
 - `RazerComponents.txt` — Additional application components, device-specific dependencies, and installation resources.
 - `resource_recovery_urls.txt` — Eligible resources identified for additional acquisition or recovery.
