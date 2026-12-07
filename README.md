@@ -165,6 +165,10 @@ Offline installation has been successfully demonstrated through live Windows tes
 
 Development is now considered complete. Future updates, if necessary, will focus on compatibility, newly discovered resources, and changes to Razer's software infrastructure.
 
+# Coming Soon!
+
+<img width="473" height="309" alt="image" src="https://github.com/user-attachments/assets/b9b540c2-b77b-4cb7-a7e3-c856be8cd184" />
+
 ## Project Objectives
 
 - Preserve original installation resources.
