@@ -117,6 +117,16 @@ An internet connection is required for the initial acquisition of missing resour
 | 127.0.0.1 | apps.razer.com                 |
 
 
+## Recently Found - Not Included 
+| Found    | URL             |       Info    |
+| --------- | ---------------|--------------- |
+| Found | axon-api.razer.com | Axon catalog API
+| Found | axon-assets-cdn.razerzone.com | Wallpaper and media distribution
+| Found | ec.razer.com | Service connectivity — unverified
+| Found | kinesis-debug-api.razerapi.com | Diagnostics or telemetry
+| Found | silverapi.gold.razer.com | Razer Silver services
+
+
 ## Project Structure
 
     Razer_Synapse_4_v0.11.py
