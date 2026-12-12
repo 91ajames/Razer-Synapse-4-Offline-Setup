@@ -245,8 +245,6 @@ Perhaps the greatest freedom is not simply having access to technology, but unde
 
 We often believe that purchasing a product gives us control over it. But how much control do we truly possess when its software remains continuously connected to services operating beyond our immediate awareness?
 
-The logs presented within this project are not fabricated. They represent observations collected throughout extensive research and development, raising questions about corporate transparency, data collection, consumer privacy, and the potential commercialization of our digital behavior.
-
 This research has challenged my own perspective on corporate ethics and the relationship between corporations and their customers.
 
 Should consumers unknowingly participate in data collection simply because they use a product? Does labeling information as anonymous necessarily justify its collection and transmission?
@@ -264,8 +262,6 @@ Knowledge gives us awareness. Awareness gives us choice. Choice gives us indepen
 Every day, millions of people interact with software without fully understanding what occurs beyond its visible interface.
 
 When a product becomes part of our daily routine, we rarely question its underlying behavior. We accept convenience, connectivity, and automation, often without considering what information may be exchanged in return.
-
-The logs presented within this project are not fabricated. They represent documented observations collected throughout my research and development, which have led me to reconsider my perspective on corporate ethics, consumer privacy, and the potential economic value of user behavior.
 
 If information about how frequently we use a product, how we interact with it, and what features we utilize holds commercial value, should consumers have greater control over whether that information is collected?
 
