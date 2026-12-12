@@ -298,3 +298,12 @@ Independent developers and third-party community projects provide alternative ap
 This project is not intended to dictate how individuals should use their products, but rather to provide greater awareness and encourage informed decision-making.
 
 **Purchasing a product should not mean surrendering the right to understand, control, or question its behavior.**
+
+Whether you choose to continue using the official software, explore an independent third-party project, or adopt an alternative application that prioritizes offline functionality over online dependency, the decision ultimately belongs to you.
+Which interface do you prefer? Which features matter most to you? How much control, privacy, and independence are you willing to exchange for convenience?
+
+This project is not intended to influence your decision, but to provide the knowledge and awareness necessary to make an informed one.
+
+Your hardware. Your software. Your privacy. Your freedom of choice.
+
+The choice is yours.
