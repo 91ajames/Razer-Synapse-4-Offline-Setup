@@ -210,6 +210,8 @@ Users are responsible for complying with applicable software license agreements 
 
 ## Why, do you really want to understand the true meaning why this project began despite what I saw 25 years ago??
 
+## Self-Aware
+
 ## Knowledge, Awareness, and Digital Freedom
 
 *"Question what you trust, you must. For knowledge without awareness, wisdom it is not."*
