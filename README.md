@@ -196,3 +196,100 @@ All Razer applications, installation packages, trademarks, and associated resour
 The project does not modify the original Razer installer, bypass software licensing or activation requirements, or provide unauthorized access to paid features. Installation resources are obtained directly from their original distribution servers.
 
 Users are responsible for complying with applicable software license agreements and restoring their original network configuration after using the local hosting environment.
+
+---
+
+---
+
+---
+
+---
+
+## Why, do you really want to understand the true meaning why this project began despite what I saw 25 years ago??
+
+## Knowledge, Awareness, and Digital Freedom
+
+*"Question what you trust, you must. For knowledge without awareness, wisdom it is not."*
+— Inspired by Master Yoda
+
+The more frequently we use a product, the more comfortable we become with its presence. Psychologically, familiarity can create a sense of trust, but familiarity does not necessarily justify that trust.
+
+Have you ever questioned what your software does beyond its intended functionality? What information does it collect, where does that information go, and who ultimately benefits from it?
+
+The logs presented throughout this project are not fabricated. They represent observations collected during my research and development. These findings have encouraged me to reconsider my own perspective on corporate practices, software dependency, consumer privacy, and the potential commercial value of user-generated information.
+
+Should using a product grant a company permission to understand how, when, and how frequently we use it? Even when information is described as anonymous, should its transmission occur without meaningful user awareness or consent?
+
+Perhaps the greatest freedom is not simply having access to technology, but understanding what that technology has access to.
+
+**Question everything. Observe carefully. Decide for yourself.**
+
+## The Illusion of Control — Knowledge, Privacy, and Choice
+
+*“…let go of the illusion of control.”*
+— Master Oogway, Kung Fu Panda (2008)
+
+*“The hardcore do understand.”*
+— Master Tigress, Kung Fu Panda 2 (2011)
+
+*“If you only do what you can do, you'll never be more than you are now.”*
+— Master Shifu, Kung Fu Panda 3 (2016)
+
+*“Real change happens from within.”*
+— Master Po, Kung Fu Panda 4 (2024)
+
+We often believe that purchasing a product gives us control over it. But how much control do we truly possess when its software remains continuously connected to services operating beyond our immediate awareness?
+
+The logs presented within this project are not fabricated. They represent observations collected throughout extensive research and development, raising questions about corporate transparency, data collection, consumer privacy, and the potential commercialization of our digital behavior.
+
+This research has challenged my own perspective on corporate ethics and the relationship between corporations and their customers.
+
+Should consumers unknowingly participate in data collection simply because they use a product? Does labeling information as anonymous necessarily justify its collection and transmission?
+
+Independent developers and third-party community projects demonstrate that alternatives to conventional online software dependencies can exist.
+
+Knowledge gives us awareness. Awareness gives us choice. Choice gives us independence.
+
+**The greatest illusion of ownership is believing you have control over something you do not fully understand.**
+
+## The Psychology of Digital Dependency
+
+*Familiarity creates comfort. Comfort creates trust. Unquestioned trust creates dependency.*
+
+Every day, millions of people interact with software without fully understanding what occurs beyond its visible interface.
+
+When a product becomes part of our daily routine, we rarely question its underlying behavior. We accept convenience, connectivity, and automation, often without considering what information may be exchanged in return.
+
+The logs presented within this project are not fabricated. They represent documented observations collected throughout my research and development, which have led me to reconsider my perspective on corporate ethics, consumer privacy, and the potential economic value of user behavior.
+
+If information about how frequently we use a product, how we interact with it, and what features we utilize holds commercial value, should consumers have greater control over whether that information is collected?
+
+Anonymity does not necessarily constitute consent, and convenience should not require surrendering awareness.
+
+Independent development is not simply about creating alternatives. It is about restoring the ability to understand, preserve, and exercise greater control over the technology we depend upon.
+
+**Ignorance may provide comfort, but knowledge provides freedom of choice.**
+
+## Developer Statement — Transparency, Privacy, and Consumer Independence
+
+This project extends beyond offline installation and software preservation. It also explores the relationship between software functionality, online dependencies, telemetry, consumer privacy, and corporate transparency.
+
+The logs and observations presented throughout this project are not fabricated. They are derived from research, experimentation, and documented software behavior.
+
+These findings have encouraged me to reconsider my own perspective on corporate data collection practices and the potential commercial value of information generated through everyday product usage.
+
+As consumers, we should have the opportunity to understand:
+
+- What information our software collects.
+- Why that information is collected.
+- Where that information is transmitted.
+- Whether that information holds commercial value.
+- Whether its collection and transmission can be independently controlled.
+
+Even when information is classified as anonymous, consumers should have the ability to make informed decisions regarding its transmission.
+
+Independent developers and third-party community projects provide alternative approaches to software accessibility, preservation, functionality, and consumer independence.
+
+This project is not intended to dictate how individuals should use their products, but rather to provide greater awareness and encourage informed decision-making.
+
+**Purchasing a product should not mean surrendering the right to understand, control, or question its behavior.**
