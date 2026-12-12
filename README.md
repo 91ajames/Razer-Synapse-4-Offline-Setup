@@ -1,5 +1,7 @@
 # Razer Synapse 4 Offline Setup
 
+# Why, if your really want to know, scroll down below after Disclaimer.
+
 **Version 0.10 — First Successful Offline Installation**
 
 An independent Python-based project designed to preserve and locally host the original installation resources required by Razer Synapse 4 and its associated applications.
