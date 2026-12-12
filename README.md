@@ -307,3 +307,5 @@ This project is not intended to influence your decision, but to provide the know
 Your hardware. Your software. Your privacy. Your freedom of choice.
 
 The choice is yours.
+
+Do not fear what you discover. Fear what you choose never to question.
