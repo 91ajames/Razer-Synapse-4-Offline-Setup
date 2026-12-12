@@ -156,7 +156,8 @@ An internet connection is required for the initial acquisition of missing resour
 
 - `Certificates/` — Temporary HTTPS certificates generated for the hosting session.
 - `Resources/` — Original application resources, executable packages, API responses, manifests, dependencies, and SHA-256 integrity records.
-- `Feedback/` — Original, unmodified feedback submissions and associated diagnostic ZIP archives generated through the application's feedback interface. All submissions are retained locally and are not transmitted to Razer.- `Log.txt` — Application requests, resource acquisition, verification, and server diagnostics.
+- `Feedback/` — Original, unmodified feedback submissions and associated diagnostic ZIP archives generated through the application's feedback interface. All submissions are retained locally and are not transmitted to Razer.
+- `Log.txt` — Application requests, resource acquisition, verification, and server diagnostics.
 - `RazerFiles.txt` — Primary application and installation package inventory.
 - `RazerComponents.txt` — Additional application components, device-specific dependencies, and installation resources.
 - `resource_recovery_urls.txt` — Eligible resources identified for additional acquisition or recovery.
