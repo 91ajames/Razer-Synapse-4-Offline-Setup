@@ -275,8 +275,6 @@ Independent development is not simply about creating alternatives. It is about r
 
 This project extends beyond offline installation and software preservation. It also explores the relationship between software functionality, online dependencies, telemetry, consumer privacy, and corporate transparency.
 
-The logs and observations presented throughout this project are not fabricated. They are derived from research, experimentation, and documented software behavior.
-
 These findings have encouraged me to reconsider my own perspective on corporate data collection practices and the potential commercial value of information generated through everyday product usage.
 
 As consumers, we should have the opportunity to understand:
