@@ -180,6 +180,8 @@ Development is now considered complete. Future updates, if necessary, will focus
 
 <img width="473" height="309" alt="image" src="https://github.com/user-attachments/assets/b9b540c2-b77b-4cb7-a7e3-c856be8cd184" />
 
+EST: Christmas - New Years
+
 ## Project Objectives
 
 - Preserve original installation resources.
@@ -214,7 +216,7 @@ The objective is not to discourage you from using Razer's products, but to provi
 
 ## Companies Policy of your computer
 
-## Why Does Uninstalling Software Need to Be Reported?
+**Why Does Uninstalling Software Need to Be Reported?**
 
 How many companies feel the need to know when you uninstall their products? Why does uninstalling software require a background request, tracking identifier, or telemetry event to be sent to a company's servers, sometimes without your knowledge or explicit consent, followed by automatically opening their website in your browser?
 
