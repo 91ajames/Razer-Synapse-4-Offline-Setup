@@ -217,20 +217,7 @@ Software preservation should not begin when something is already lost. It should
 - Maintain the original installation experience.
 - Support long-term software preservation.
 
----
 
-## Disclaimer
-
-This is an independent, unofficial project and is not affiliated with, endorsed by, or supported by Razer Inc.
-
-All Razer applications, installation packages, trademarks, and associated resources remain the property of their respective owners.
-
-The project does not modify the original Razer installer, bypass software licensing or activation requirements, or provide unauthorized access to paid features. Installation resources are obtained directly from their original distribution servers.
-
-Users are responsible for complying with applicable software license agreements and restoring their original network configuration after using the local hosting environment.
-
----
----
 ---
 
 
@@ -283,3 +270,15 @@ The uninstallation process increasingly resembles a subscription cancellation se
 Removing software should be a straightforward process, not a negotiation between the consumer and the developer.
 
 How many times should you have to say no before your decision is respected?
+
+---
+
+## Disclaimer
+
+This is an independent, unofficial project and is not affiliated with, endorsed by, or supported by Razer Inc.
+
+All Razer applications, installation packages, trademarks, and associated resources remain the property of their respective owners.
+
+The project does not modify the original Razer installer, bypass software licensing or activation requirements, or provide unauthorized access to paid features. Installation resources are obtained directly from their original distribution servers.
+
+Users are responsible for complying with applicable software license agreements and restoring their original network configuration after using the local hosting environment.
