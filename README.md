@@ -182,7 +182,7 @@ Development is now considered complete. Future updates, if necessary, will focus
 
 EST: Christmas - New Years
 
-**Why Is This Docker Project Important?**
+## Why Is This Docker Project Important?
 
 This project is about more than simply installing Razer Synapse 4 offline. It is about software preservation, consumer privacy, transparency, and independence from external online services.
 
@@ -204,11 +204,6 @@ This project is not intended to replace Razer's software, but to preserve it and
 
 Software preservation should not begin when something is already lost. It should begin while it is still available.
 
-
-
-
----
-
 ## Project Objectives
 
 - Preserve original installation resources.
@@ -217,11 +212,7 @@ Software preservation should not begin when something is already lost. It should
 - Maintain the original installation experience.
 - Support long-term software preservation.
 
-
----
-
-
-**Why Consider an Offline Alternative?**
+## Why Consider an Offline Alternative?
 
 Before downloading or installing Razer's software, consider whether you are comfortable with its online dependencies, background communications, and data collection practices.
 
@@ -235,7 +226,7 @@ The objective is not to discourage you from using Razer's products, but to provi
 
 ## Companies Policy of your computer
 
-**Why Does Uninstalling Software Need to Be Reported?**
+### Why Does Uninstalling Software Need to Be Reported?
 
 How many companies feel the need to know when you uninstall their products? Why does uninstalling software require a background request, tracking identifier, or telemetry event to be sent to a company's servers, sometimes without your knowledge or explicit consent, followed by automatically opening their website in your browser?
 
@@ -251,7 +242,7 @@ If you have made the decision to remove a product from a computer, why should th
 
 ---
 
-**Why Should Uninstalling Software Depend on an Internet Connection?**
+### Why Should Uninstalling Software Depend on an Internet Connection?
 
 During my testing, uninstalling Razer's software takes approximately 30 additional seconds when its web requests are redirected or when no internet connection is available.
 
@@ -263,7 +254,7 @@ An internet connection should not be a dependency when removing software from yo
 
 ---
 
-## Uninstalling Software or Cancelling a Subscription?
+### Uninstalling Software or Cancelling a Subscription?
 
 The uninstallation process increasingly resembles a subscription cancellation service that refuses to accept your first decision to leave. After being prompted four separate times with reasons or opportunities to reconsider, one has to question whether this is designed for the user's benefit or the company's retention interests.
 
