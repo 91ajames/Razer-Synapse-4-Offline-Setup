@@ -215,4 +215,13 @@ Installing software should not automatically mean surrendering your privacy, and
 
 If you have made the decision to remove a product from a computer, why should that decision be anyone else's business?
 
+**Why Should Uninstalling Software Depend on an Internet Connection?**
+
+During my testing, uninstalling Razer's software takes approximately 30 additional seconds when its web requests are redirected or when no internet connection is available.
+
+Why should removing locally installed software require waiting for a connection to an external server? What information is being requested or transmitted that makes this delay necessary?
+
+An internet connection should not be a dependency when removing software from your own computer.
+
+**You shouldn't have to wait for a company to acknowledge your departure before you can remove its product.**
 
