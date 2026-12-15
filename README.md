@@ -217,6 +217,8 @@ Software preservation should not begin when something is already lost. It should
 - Maintain the original installation experience.
 - Support long-term software preservation.
 
+---
+
 ## Disclaimer
 
 This is an independent, unofficial project and is not affiliated with, endorsed by, or supported by Razer Inc.
@@ -229,7 +231,7 @@ Users are responsible for complying with applicable software license agreements 
 
 ---
 ---
-
+---
 
 
 **Why Consider an Offline Alternative?**
@@ -242,6 +244,7 @@ The objective is not to discourage you from using Razer's products, but to provi
 
 **Your hardware. Your software environment. Your privacy. Your choice.**
 
+---
 
 ## Companies Policy of your computer
 
@@ -259,6 +262,8 @@ Installing software should not automatically mean surrendering your privacy, and
 
 If you have made the decision to remove a product from a computer, why should that decision be anyone else's business?
 
+---
+
 **Why Should Uninstalling Software Depend on an Internet Connection?**
 
 During my testing, uninstalling Razer's software takes approximately 30 additional seconds when its web requests are redirected or when no internet connection is available.
@@ -268,6 +273,8 @@ Why should removing locally installed software require waiting for a connection 
 An internet connection should not be a dependency when removing software from your own computer.
 
 **You shouldn't have to wait for a company to acknowledge your departure before you can remove its product.**
+
+---
 
 ## Uninstalling Software or Cancelling a Subscription?
 
