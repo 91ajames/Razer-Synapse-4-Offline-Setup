@@ -198,7 +198,8 @@ The project does not modify the original Razer installer, bypass software licens
 
 Users are responsible for complying with applicable software license agreements and restoring their original network configuration after using the local hosting environment.
 
-
+---
+---
 
 **Why Consider an Offline Alternative?**
 
@@ -213,7 +214,7 @@ The objective is not to discourage you from using Razer's products, but to provi
 
 ## Companies Policy of your computer
 
-Why Does Uninstalling Software Need to Be Reported?
+## Why Does Uninstalling Software Need to Be Reported?
 
 How many companies feel the need to know when you uninstall their products? Why does uninstalling software require a background request, tracking identifier, or telemetry event to be sent to a company's servers, sometimes without your knowledge or explicit consent, followed by automatically opening their website in your browser?
 
