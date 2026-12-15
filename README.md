@@ -182,6 +182,33 @@ Development is now considered complete. Future updates, if necessary, will focus
 
 EST: Christmas - New Years
 
+**Why Is This Docker Project Important?**
+
+This project is about more than simply installing Razer Synapse 4 offline. It is about software preservation, consumer privacy, transparency, and independence from external online services.
+
+As software becomes increasingly dependent on internet connectivity, users gradually lose control over when, how, and for how long their purchased hardware can remain functional.
+
+This Docker implementation is designed to address these concerns through:
+
+- **Software Preservation** — Preserving original software resources and dependencies for future use.
+- **Privacy Protection** — Providing greater control over unnecessary external communications and telemetry.
+- **Offline Independence** — Reducing reliance on company-operated servers.
+- **Resource Integrity** — Maintaining original, unmodified resources through SHA-256 verification.
+- **Continuous Availability** — Supporting centralized, automated resource acquisition, verification, recovery, and local hosting.
+- **Long-Term Sustainability** — Reducing the potential impact of discontinued software, unavailable servers, and end-of-life hardware support.
+- **Consumer Choice** — Giving users greater flexibility over how their software communicates with external services.
+
+This project is not intended to replace Razer's software, but to preserve it and provide an alternative environment in which users have greater control.
+
+**When a company decides to discontinue its software or shut down its servers, should your perfectly functional hardware become a casualty of that decision?**
+
+Software preservation should not begin when something is already lost. It should begin while it is still available.
+
+
+
+
+---
+
 ## Project Objectives
 
 - Preserve original installation resources.
@@ -202,6 +229,8 @@ Users are responsible for complying with applicable software license agreements 
 
 ---
 ---
+
+
 
 **Why Consider an Offline Alternative?**
 
