@@ -199,6 +199,18 @@ The project does not modify the original Razer installer, bypass software licens
 Users are responsible for complying with applicable software license agreements and restoring their original network configuration after using the local hosting environment.
 
 
+
+**Why Consider an Offline Alternative?**
+
+Before downloading or installing Razer's software, consider whether you are comfortable with its online dependencies, background communications, and data collection practices.
+
+This Docker project and its accompanying lightweight script are designed to accommodate users who prefer an offline environment, providing greater control over network communications while preserving software resources and local functionality.
+
+The objective is not to discourage you from using Razer's products, but to provide an alternative that gives you greater control over how their software operates on your computer.
+
+**Your hardware. Your software environment. Your privacy. Your choice.**
+
+
 ## Companies Policy of your computer
 
 Why Does Uninstalling Software Need to Be Reported?
@@ -225,3 +237,10 @@ An internet connection should not be a dependency when removing software from yo
 
 **You shouldn't have to wait for a company to acknowledge your departure before you can remove its product.**
 
+## Uninstalling Software or Cancelling a Subscription?
+
+The uninstallation process increasingly resembles a subscription cancellation service that refuses to accept your first decision to leave. After being prompted four separate times with reasons or opportunities to reconsider, one has to question whether this is designed for the user's benefit or the company's retention interests.
+
+Removing software should be a straightforward process, not a negotiation between the consumer and the developer.
+
+How many times should you have to say no before your decision is respected?
