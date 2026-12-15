@@ -204,6 +204,28 @@ This project is not intended to replace Razer's software, but to preserve it and
 
 Software preservation should not begin when something is already lost. It should begin while it is still available.
 
+## Docker — Offline and Online BYPASS
+
+**v0.20 — Hybrid Offline and Online Implementation | Active Development**
+
+The next stage of development introduces a hybrid offline and online environment, allowing users to benefit from locally preserved resources while maintaining access to selected online functionality.
+
+Rather than requiring users to choose between a completely offline environment and unrestricted online connectivity, the BYPASS implementation is designed to provide a balance between the two.
+
+- **Local-First Operation** — Prioritizes preserved resources and locally hosted services whenever possible.
+- **Online BYPASS** — Permits selected external connections for supported online functionality.
+- **Account Accessibility** — Supports user-authorized Razer account sign-in and associated online services.
+- **Automatic Resource Updates** — Continues resource acquisition, discovery, verification, and preservation.
+- **Network Transparency** — Identifies online connections through dedicated `[BYPASS]` diagnostic logging.
+- **Consumer Privacy** — Maintains greater control over external communications without unnecessarily sacrificing functionality.
+- **Flexible Connectivity** — Combines offline resource preservation with selective, user-authorized online connectivity within a single Docker environment.
+
+The objective is not to eliminate online connectivity entirely, but to reduce unnecessary dependence on it while allowing users to access online features when desired.
+
+Being offline should not mean sacrificing functionality, and being online should not mean surrendering control.
+
+**The choice between offline and online functionality should belong to the consumer, not the software developer.**
+
 ## Project Objectives
 
 - Preserve original installation resources.
