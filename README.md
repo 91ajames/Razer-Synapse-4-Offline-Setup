@@ -198,3 +198,21 @@ The project does not modify the original Razer installer, bypass software licens
 
 Users are responsible for complying with applicable software license agreements and restoring their original network configuration after using the local hosting environment.
 
+
+## Companies Policy of your computer
+
+Why Does Uninstalling Software Need to Be Reported?
+
+How many companies feel the need to know when you uninstall their products? Why does uninstalling software require a background request, tracking identifier, or telemetry event to be sent to a company's servers, sometimes without your knowledge or explicit consent, followed by automatically opening their website in your browser?
+
+You may not even own the computer on which the software is installed. It could be a shared computer, a workplace device, or a system you are simply maintaining for someone else.
+
+What purpose does collecting this information serve? Is it for product improvement, customer retention, statistical analysis, or something beyond what the average consumer realizes?
+
+There is a fundamental difference between voluntarily providing feedback and having your actions automatically reported to a company without a meaningful choice.
+
+Installing software should not automatically mean surrendering your privacy, and uninstalling it should not require notifying its developer.
+
+If you have made the decision to remove a product from a computer, why should that decision be anyone else's business?
+
+
