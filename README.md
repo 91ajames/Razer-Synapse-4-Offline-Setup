@@ -130,17 +130,17 @@ An internet connection is required for the initial acquisition of missing resour
 | Found | axon-assets-cdn.razerzone.com |
 | Found | kinesis-debug-api.razerapi.com | Diagnostic Account Profile File: C:\ProgramData\Razer\Installer2\lwi2_*.log
 | Found | kinesis.eu-central-1.amazonaws.com | Diagnostic Account Profile File: C:\ProgramData\Razer\Installer2\lwi2_*.log
-| Found | kinesis.eu-central-2.amazonaws.com |
-| Found | kinesis.eu-north-1.amazonaws.com |
-| Found | kinesis.eu-south-1.amazonaws.com |
-| Found | kinesis.eu-south-2.amazonaws.com |
-| Found | kinesis.eu-west-1.amazonaws.com |
-| Found | kinesis.eu-west-2.amazonaws.com |
-| Found | kinesis.eu-west-3.amazonaws.com |
-| Found | kinesis.us-east-1.amazonaws.com |
-| Found | kinesis.us-east-2.amazonaws.com |
-| Found | kinesis.us-west-1.amazonaws.com |
-| Found | kinesis.us-west-2.amazonaws.com |
+| Found | kinesis.eu-central-2.amazonaws.com | Diagnostic Account Profile File: C:\ProgramData\Razer\Installer2\lwi2_*.log
+| Found | kinesis.eu-north-1.amazonaws.com | Diagnostic Account Profile File: C:\ProgramData\Razer\Installer2\lwi2_*.log
+| Found | kinesis.eu-south-1.amazonaws.com | Diagnostic Account Profile File: C:\ProgramData\Razer\Installer2\lwi2_*.log
+| Found | kinesis.eu-south-2.amazonaws.com | Diagnostic Account Profile File: C:\ProgramData\Razer\Installer2\lwi2_*.log
+| Found | kinesis.eu-west-1.amazonaws.com | Diagnostic Account Profile File: C:\ProgramData\Razer\Installer2\lwi2_*.log
+| Found | kinesis.eu-west-2.amazonaws.com | Diagnostic Account Profile File: C:\ProgramData\Razer\Installer2\lwi2_*.log
+| Found | kinesis.eu-west-3.amazonaws.com | Diagnostic Account Profile File: C:\ProgramData\Razer\Installer2\lwi2_*.log
+| Found | kinesis.us-east-1.amazonaws.com | Diagnostic Account Profile File: C:\ProgramData\Razer\Installer2\lwi2_*.log
+| Found | kinesis.us-east-2.amazonaws.com | Diagnostic Account Profile File: C:\ProgramData\Razer\Installer2\lwi2_*.log
+| Found | kinesis.us-west-1.amazonaws.com | Diagnostic Account Profile File: C:\ProgramData\Razer\Installer2\lwi2_*.log
+| Found | kinesis.us-west-2.amazonaws.com | Diagnostic Account Profile File: C:\ProgramData\Razer\Installer2\lwi2_*.log
 
 
 
