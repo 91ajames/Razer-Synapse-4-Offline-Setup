@@ -89,6 +89,8 @@ python Razer_Synapse_4_v0.11.py --launch-offline
 
 This launches Synapse with the required session certificate trust while maintaining TLS certificate verification.
 
+---
+
 An internet connection is required for the initial acquisition of missing resources, but not for the validated offline installation workflow once the required resources have been preserved.
 
 ## Requirements
