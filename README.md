@@ -125,11 +125,11 @@ An internet connection is required for the initial acquisition of missing resour
 | Found | ec.razer.com | Service connectivity — unverified
 | Found | kinesis-debug-api.razerapi.com | Diagnostics or telemetry
 | Found | silverapi.gold.razer.com | Razer Silver services
-| Found | u05srooyhc.execute-api.us-east-1.amazonaws.com |
+| Found | u05srooyhc.execute-api.us-east-1.amazonaws.com | Diagnostic
 | Found | axon-api.razer.com |
 | Found | axon-assets-cdn.razerzone.com |
-| Found | kinesis-debug-api.razerapi.com |
-| Found | kinesis.eu-central-1.amazonaws.com |
+| Found | kinesis-debug-api.razerapi.com | Diagnostic File: C:\ProgramData\Razer\Installer2\lwi2_*.log
+| Found | kinesis.eu-central-1.amazonaws.com | Diagnostic File: C:\ProgramData\Razer\Installer2\lwi2_*.log
 | Found | kinesis.eu-central-2.amazonaws.com |
 | Found | kinesis.eu-north-1.amazonaws.com |
 | Found | kinesis.eu-south-1.amazonaws.com |
