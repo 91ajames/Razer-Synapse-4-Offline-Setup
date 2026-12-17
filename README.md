@@ -185,13 +185,17 @@ Feedback reports and diagnostic archives are retained locally and are not transm
 
 ## Development Status
 
-**v0.11 — Major Rework | Development Complete**
+**Docker v0.20 — Architectural Redesign | Active Development**
 
-Version 0.11 represents a significant expansion of the original proof of concept into a functional offline installation and application hosting solution.
+Docker v0.20 represents a comprehensive architectural redesign of the standalone Python v0.12 implementation. Rather than directly converting the existing script into a container, the project has been restructured to provide a dedicated, continuously operating, and independently managed hosting environment.
 
-Offline installation has been successfully demonstrated through live Windows testing, with expanded resource preservation, dependency discovery, integrity verification, and improved application compatibility.
+Development introduces significant improvements in service management, automated resource acquisition, dependency discovery, integrity verification, certificate lifecycle management, resource recovery, persistent storage, and diagnostic monitoring.
 
-Development is now considered complete. Future updates, if necessary, will focus on compatibility, newly discovered resources, and changes to Razer's software infrastructure.
+The redesigned architecture also introduces hybrid offline and online BYPASS functionality, allowing selected online services to coexist with locally preserved resources.
+
+Unlike the standalone Python implementation, the Docker edition is designed for continuous operation, centralized hosting, automated maintenance, improved reliability, and reduced manual intervention.
+
+Development remains active, with ongoing testing focused on operational stability, application compatibility, resource completeness, and long-term software preservation.
 
 # Coming Soon!
 
