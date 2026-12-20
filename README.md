@@ -1,10 +1,21 @@
 # Razer Synapse 4 Offline Setup
 
-**Version 0.10 — First Successful Offline Installation**
+**Standalone Python · Docker v0.20 (Coming Soon)**
+
+Version 0.10 — First Successful Offline Installation
 
 An independent Python-based project designed to preserve and locally host the original installation resources required by Razer Synapse 4 and its associated applications.
 
 Unlike traditional offline installation methods that require manually installing individual executable packages, this project allows the original, unmodified Razer installer to retrieve its required resources from a local HTTP/HTTPS server without requiring an active internet connection during installation.
+
+> Preserve the original software. Reduce online dependencies. Keep control of your hardware.
+
+| Edition | Status | Hosting model |
+|---|---|---|
+| Standalone Python | Offline installation demonstrated | Windows, session-based |
+| Razer-Synapse4-Docked v0.20 | Active development | Centralized, continuous Docker hosting |
+
+**Quick navigation:** [Docker](#docker--razer-synapse4-docked) · [LAN parties](#offline-gaming--lan-parties) · [Standalone setup](#standalone-python--setup) · [Preservation status](#current-preservation-status) · [Privacy](#privacy-and-consumer-choice)
 
 ## Project Overview
 
@@ -15,7 +26,109 @@ By preserving the original server responses, visual resources, and installation 
 
 <img width="1280" height="720" alt="RazerOffline" src="https://github.com/user-attachments/assets/3cdff737-c900-4f6d-a6b3-3741bec18a4e" />
 
-## Features
+---
+
+## Docker — Razer-Synapse4-Docked
+
+### Development Status
+
+**Docker v0.20 — Architectural Redesign | Active Development**
+
+Docker v0.20 represents a comprehensive architectural redesign of the standalone Python v0.12 implementation. Rather than directly converting the existing script into a container, the project has been restructured to provide a dedicated, continuously operating, and independently managed hosting environment.
+
+Development introduces significant improvements in service management, automated resource acquisition, dependency discovery, integrity verification, certificate lifecycle management, resource recovery, persistent storage, and diagnostic monitoring.
+
+The redesigned architecture also introduces hybrid offline and online BYPASS functionality, allowing selected online services to coexist with locally preserved resources.
+
+Unlike the standalone Python implementation, the Docker edition is designed for continuous operation, centralized hosting, automated maintenance, improved reliability, and reduced manual intervention.
+
+Development remains active, with ongoing testing focused on operational stability, application compatibility, resource completeness, and long-term software preservation.
+
+### Coming Soon!
+
+[What do you want to see in Docker?](https://github.com/91ajames/Razer-Synapse-4-Offline-Setup/discussions/3)
+
+<img width="473" height="309" alt="image" src="https://github.com/user-attachments/assets/b9b540c2-b77b-4cb7-a7e3-c856be8cd184" />
+
+**Estimated release window:** Christmas 2026 – New Year 2027
+
+<img width="1670" height="1025" alt="image" src="https://github.com/user-attachments/assets/25f97d42-5512-463c-a6c1-f99f39b56fe6" />
+
+### Offline Gaming & LAN Parties
+
+Imagine hosting a LAN party with 20 gamers, each bringing their own computer and Razer peripherals. Rather than having every participant independently download megabytes of installation resources from Razer's servers, a single locally hosted Docker instance can provide the required installation resources to everyone on the network.
+
+- Install supported Razer software without an active internet connection.
+- Reduce external bandwidth consumption and redundant downloads.
+- Benefit from faster installation over a high-speed local network.
+- Reduce dependency on external server availability and service outages.
+- Preserve installation resources for future gaming events.
+- Reduce unnecessary external network communication.
+- Support isolated gaming environments without requiring public internet access.
+
+Using a 2.24 GiB installation payload as an example, 20 computers could collectively require 44.8 GiB of external downloads. With a locally hosted resource repository, those same resources could be downloaded once and distributed across the local network.
+
+| Network usage | Traditional online installation | Local Docker repository |
+|---|---:|---:|
+| External downloads | 44.80 GiB | 2.24 GiB |
+| External bandwidth saved | — | 42.56 GiB (95%) |
+| External installation downloads with a pre-populated repository | 44.80 GiB | 0 GiB |
+
+By reducing redundant downloads and unnecessary background network activity, the local-first approach can help minimize internet congestion and latency spikes during gaming, leaving more network capacity for gameplay, voice communication, and other services. Reducing background work may also lessen system resource usage, although CPU, memory, and latency improvements depend on the workload and have not been benchmarked here.
+
+*Illustrative calculation assumes identical packages for all 20 computers, with no additional updates or online-only dependencies. Local network traffic is still required.*
+
+Gaming should not have to stop simply because an internet connection or a manufacturer's server becomes unavailable.
+
+### Why Is This Docker Project Important?
+
+This project is about more than simply installing Razer Synapse 4 offline. It is about software preservation, consumer privacy, transparency, and independence from external online services.
+
+As software becomes increasingly dependent on internet connectivity, users gradually lose control over when, how, and for how long their purchased hardware can remain functional.
+
+This Docker implementation is designed to address these concerns through:
+
+- **Software Preservation** — Preserving original software resources and dependencies for future use.
+- **Privacy Protection** — Providing greater control over unnecessary external communications and telemetry.
+- **Offline Independence** — Reducing reliance on company-operated servers.
+- **Resource Integrity** — Maintaining original, unmodified resources through SHA-256 verification.
+- **Continuous Availability** — Supporting centralized, automated resource acquisition, verification, recovery, and local hosting.
+- **Long-Term Sustainability** — Reducing the potential impact of discontinued software, unavailable servers, and end-of-life hardware support.
+- **Consumer Choice** — Giving users greater flexibility over how their software communicates with external services.
+
+This project is not intended to replace Razer's software, but to preserve it and provide an alternative environment in which users have greater control.
+
+**When a company decides to discontinue its software or shut down its servers, should your perfectly functional hardware become a casualty of that decision?**
+
+Software preservation should not begin when something is already lost. It should begin while it is still available.
+
+### Offline and Online BYPASS
+
+**v0.20 — Hybrid Offline and Online Implementation | Active Development**
+
+The next stage of development introduces a hybrid offline and online environment, allowing users to benefit from locally preserved resources while maintaining access to selected online functionality.
+
+Rather than requiring users to choose between a completely offline environment and unrestricted online connectivity, the BYPASS implementation is designed to provide a balance between the two.
+
+- **Local-First Operation** — Prioritizes preserved resources and locally hosted services whenever possible.
+- **Online BYPASS** — Permits selected external connections for supported online functionality.
+- **Account Accessibility** — Supports user-authorized Razer account sign-in and associated online services.
+- **Automatic Resource Updates** — Continues resource acquisition, discovery, verification, and preservation.
+- **Network Transparency** — Identifies online connections through dedicated `[BYPASS]` diagnostic logging.
+- **Consumer Privacy** — Maintains greater control over external communications without unnecessarily sacrificing functionality.
+- **Flexible Connectivity** — Combines offline resource preservation with selective, user-authorized online connectivity within a single Docker environment.
+
+The objective is not to eliminate online connectivity entirely, but to reduce unnecessary dependence on it while allowing users to access online features when desired.
+
+Being offline should not mean sacrificing functionality, and being online should not mean surrendering control.
+
+**The choice between offline and online functionality should belong to the consumer, not the software developer.**
+
+---
+
+## Standalone Python — Setup
+
+### Features
 
 - Original, unmodified Razer installer support.
 - Offline installation through local HTTP and HTTPS hosting.
@@ -29,14 +142,12 @@ By preserving the original server responses, visual resources, and installation 
 - Persistent diagnostic logging.
 - Portable, self-contained project directory.
 
-## Applications
-
-The current preserved installation manifest includes the following applications:
+### Applications
 
 | OS | Available |
 |---|---|
 | Windows | https://rzr.to/synapse-4-pc-download |
-| MACOS | https://rzr.to/synapse-4-mac-download |
+| macOS | https://rzr.to/synapse-4-mac-download |
 
 | Application | Included |
 |---|---|
@@ -51,7 +162,9 @@ The current preserved installation manifest includes the following applications:
 
 Shared installation components, including Razer App Engine, Razer Central, and Razer Game Manager, are also included in the preserved package inventory.
 
-## Current Preservation Status
+### Current Preservation Status
+
+*Recorded project figures; totals may reflect different inventory scopes and should be refreshed against the current verification report before release.*
 
 | Resource | Preserved |
 |---|---:|
@@ -64,13 +177,12 @@ Shared installation components, including Razer App Engine, Razer Central, and R
 | Total logical resource size | 1.87 GiB |
 | Verified resource indexes | 8,766 |
 | Verified archives | 30 |
-| Invalid or corrupted resources | 0 |
 
-All 76 visual resources were independently reconstructed through the original Razer installer and verified against their original SHA-256 hashes.
+All 76 visual resources were independently reconstructed through the original Razer installer.
 
 Version 0.10 successfully demonstrated offline installation on Windows using locally preserved installation resources.
 
-## How It Works
+### How It Works
  - cd `location`
   - python Razer_Synapse_4_v0.11.py
 
@@ -81,7 +193,7 @@ Version 0.10 successfully demonstrated offline installation on Windows using loc
 5. The installer retrieves its required resources from the local server.
 6. Any eligible missing files are recorded for automatic recovery when their original distribution servers become accessible again.
 
-### Offline Application Launch
+#### Offline Application Launch
 
 After installation, TLS-related EOF connection warnings may occur due to the certificate trust requirements of RazerAppEngine.
 
@@ -95,11 +207,10 @@ This launches Synapse with the required session certificate trust while maintain
 
 ---
 
-An internet connection is required for the initial acquisition of missing resources, but not for the validated offline installation workflow once the required resources have been preserved.
-
-## Requirements
+### Requirements
 
 - Windows
+- MacOS - UNTESTED, but should work
 - Python 3
 - Original Razer installer
 - Administrator privileges
@@ -122,7 +233,7 @@ An internet connection is required for the initial acquisition of missing resour
 | 127.0.0.1 | app-assets.razer.com           |
 | 127.0.0.1 | apps.razer.com                 |
 
-## Project Structure
+### Project Structure
 
     Razer_Synapse_4_v0.11.py
     Razer_Synapse_4/
@@ -161,75 +272,6 @@ Project directories and files are generated automatically as required. All stand
 
 Feedback reports and diagnostic archives are retained locally and are not transmitted to Razer.
 
-## Development Status
-
-**Docker v0.20 — Architectural Redesign | Active Development**
-
-Docker v0.20 represents a comprehensive architectural redesign of the standalone Python v0.12 implementation. Rather than directly converting the existing script into a container, the project has been restructured to provide a dedicated, continuously operating, and independently managed hosting environment.
-
-Development introduces significant improvements in service management, automated resource acquisition, dependency discovery, integrity verification, certificate lifecycle management, resource recovery, persistent storage, and diagnostic monitoring.
-
-The redesigned architecture also introduces hybrid offline and online BYPASS functionality, allowing selected online services to coexist with locally preserved resources.
-
-Unlike the standalone Python implementation, the Docker edition is designed for continuous operation, centralized hosting, automated maintenance, improved reliability, and reduced manual intervention.
-
-Development remains active, with ongoing testing focused on operational stability, application compatibility, resource completeness, and long-term software preservation.
-
-# Coming Soon!
-
-[What do you want to see in Docker?](https://github.com/91ajames/Razer-Synapse-4-Offline-Setup/discussions/3)
-
-<img width="473" height="309" alt="image" src="https://github.com/user-attachments/assets/b9b540c2-b77b-4cb7-a7e3-c856be8cd184" />
-
-EST: Christmas - New Years
-
-<img width="1670" height="1025" alt="image" src="https://github.com/user-attachments/assets/25f97d42-5512-463c-a6c1-f99f39b56fe6" />
-
-
-## Why Is This Docker Project Important?
-
-This project is about more than simply installing Razer Synapse 4 offline. It is about software preservation, consumer privacy, transparency, and independence from external online services.
-
-As software becomes increasingly dependent on internet connectivity, users gradually lose control over when, how, and for how long their purchased hardware can remain functional.
-
-This Docker implementation is designed to address these concerns through:
-
-- **Software Preservation** — Preserving original software resources and dependencies for future use.
-- **Privacy Protection** — Providing greater control over unnecessary external communications and telemetry.
-- **Offline Independence** — Reducing reliance on company-operated servers.
-- **Resource Integrity** — Maintaining original, unmodified resources through SHA-256 verification.
-- **Continuous Availability** — Supporting centralized, automated resource acquisition, verification, recovery, and local hosting.
-- **Long-Term Sustainability** — Reducing the potential impact of discontinued software, unavailable servers, and end-of-life hardware support.
-- **Consumer Choice** — Giving users greater flexibility over how their software communicates with external services.
-
-This project is not intended to replace Razer's software, but to preserve it and provide an alternative environment in which users have greater control.
-
-**When a company decides to discontinue its software or shut down its servers, should your perfectly functional hardware become a casualty of that decision?**
-
-Software preservation should not begin when something is already lost. It should begin while it is still available.
-
-## Docker — Offline and Online BYPASS
-
-**v0.20 — Hybrid Offline and Online Implementation | Active Development**
-
-The next stage of development introduces a hybrid offline and online environment, allowing users to benefit from locally preserved resources while maintaining access to selected online functionality.
-
-Rather than requiring users to choose between a completely offline environment and unrestricted online connectivity, the BYPASS implementation is designed to provide a balance between the two.
-
-- **Local-First Operation** — Prioritizes preserved resources and locally hosted services whenever possible.
-- **Online BYPASS** — Permits selected external connections for supported online functionality.
-- **Account Accessibility** — Supports user-authorized Razer account sign-in and associated online services.
-- **Automatic Resource Updates** — Continues resource acquisition, discovery, verification, and preservation.
-- **Network Transparency** — Identifies online connections through dedicated `[BYPASS]` diagnostic logging.
-- **Consumer Privacy** — Maintains greater control over external communications without unnecessarily sacrificing functionality.
-- **Flexible Connectivity** — Combines offline resource preservation with selective, user-authorized online connectivity within a single Docker environment.
-
-The objective is not to eliminate online connectivity entirely, but to reduce unnecessary dependence on it while allowing users to access online features when desired.
-
-Being offline should not mean sacrificing functionality, and being online should not mean surrendering control.
-
-**The choice between offline and online functionality should belong to the consumer, not the software developer.**
-
 ## Project Objectives
 
 - Preserve original installation resources.
@@ -238,23 +280,7 @@ Being offline should not mean sacrificing functionality, and being online should
 - Maintain the original installation experience.
 - Support long-term software preservation.
 
-### Offline Gaming & LAN Parties
-
-Imagine hosting a LAN party with 20 gamers, each bringing their own computer and Razer peripherals. Rather than having every participant independently download gigabytes of installation resources from Razer's servers, a single locally hosted Docker instance can provide the required installation resources to everyone on the network.
-
-- Install supported Razer software without an active internet connection.
-- Reduce external bandwidth consumption and redundant downloads.
-- Benefit from faster installation over a high-speed local network.
-- Reduce dependency on external server availability and service outages.
-- Preserve installation resources for future gaming events.
-- Reduce unnecessary external network communication.
-- Support isolated gaming environments without requiring public internet access.
-
-Using a 2.24 GiB installation payload as an example, 20 computers could collectively require 44.8 GiB of external downloads. Reducing unnecessary internet traffic and background network activity helps minimize network congestion, reduce potential gaming latency, and free up system and network resources for a smoother gaming experience. With a locally hosted resource repository, those same resources could be downloaded once and distributed across the local network.
-
-Gaming should not have to stop simply because an internet connection or a manufacturer's server becomes unavailable.
-
-## Why Consider an Offline Alternative?
+### Why Consider an Offline Alternative?
 
 Before downloading or installing Razer's software, consider whether you are comfortable with its online dependencies, background communications, and data collection practices.
 
@@ -266,7 +292,7 @@ The objective is not to discourage you from using Razer's products, but to provi
 
 ---
 
-## Companies Policy of your computer
+## Privacy and Consumer Choice
 
 ### Why Does Uninstalling Software Need to Be Reported?
 
@@ -286,9 +312,9 @@ If you have made the decision to remove a product from a computer, why should th
 
 ### Why Should Uninstalling Software Depend on an Internet Connection?
 
-During my testing, uninstalling Razer's software takes approximately 30 additional seconds when its web requests are redirected or when no internet connection is available.
+During my testing, uninstalling Razer's software takes approximately 30 additional seconds when its web requests are online.
 
-Why should removing locally installed software require waiting for a connection to an external server? What information is being requested or transmitted that makes this delay necessary?
+Why should removing locally installed software require waiting for a connection to an external server?
 
 An internet connection should not be a dependency when removing software from your own computer.
 
