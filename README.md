@@ -52,7 +52,7 @@ Development remains active, with ongoing testing focused on operational stabilit
 
 **Estimated release window:** Christmas 2026 – New Year 2027
 
-<img width="1913" height="1025" alt="image" src="https://github.com/user-attachments/assets/eb6261cf-1413-4025-9547-0893a464d03e" />
+<img width="1913" height="1025" alt="image" src="https://github.com/user-attachments/assets/27b9de67-e3d2-4467-8bbc-052b233f2a9e" />
 
 ### Offline Gaming & LAN Parties
 
