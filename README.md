@@ -205,6 +205,9 @@ Development remains active, with ongoing testing focused on operational stabilit
 
 EST: Christmas - New Years
 
+<img width="1670" height="1025" alt="image" src="https://github.com/user-attachments/assets/25f97d42-5512-463c-a6c1-f99f39b56fe6" />
+
+
 ## Why Is This Docker Project Important?
 
 This project is about more than simply installing Razer Synapse 4 offline. It is about software preservation, consumer privacy, transparency, and independence from external online services.
