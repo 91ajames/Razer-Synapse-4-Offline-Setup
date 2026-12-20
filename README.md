@@ -201,6 +201,8 @@ Development remains active, with ongoing testing focused on operational stabilit
 
 # Coming Soon!
 
+[What do you want to see in Docker?](https://github.com/91ajames/Razer-Synapse-4-Offline-Setup/discussions/3)
+
 <img width="473" height="309" alt="image" src="https://github.com/user-attachments/assets/b9b540c2-b77b-4cb7-a7e3-c856be8cd184" />
 
 EST: Christmas - New Years
