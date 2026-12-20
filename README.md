@@ -58,9 +58,13 @@ Shared installation components, including Razer App Engine, Razer Central, and R
 | Original API responses | 5 |
 | Original visual resources | 76 |
 | Primary executable packages | 11 |
-| Total preserved files | 8,824 |
+| Total preserved original files | 8,830 |
 | Total resource folders | 305 |
-| Total executable package size | 5.24 GiB |
+| Total executable package size | 2.24 GiB |
+| Total logical resource size | 1.87 GiB |
+| Verified resource indexes | 8,766 |
+| Verified archives | 30 |
+| Invalid or corrupted resources | 0 |
 
 All 76 visual resources were independently reconstructed through the original Razer installer and verified against their original SHA-256 hashes.
 
@@ -100,7 +104,7 @@ An internet connection is required for the initial acquisition of missing resour
 - Original Razer installer
 - Administrator privileges
 - Available local ports 80 and 443
-- Approximately 6 GB of available storage for preserved resources
+- Approximately 2.4 GB of available storage for preserved resources
 - Internet connection for initial resource downloading
 - Manual Windows HOSTS configuration
 - Non-administrator PowerShell session for `--launch-offline` (optional)
@@ -117,34 +121,6 @@ An internet connection is required for the initial acquisition of missing resour
 | 127.0.0.1 | manifest3.razerapi.com         |
 | 127.0.0.1 | app-assets.razer.com           |
 | 127.0.0.1 | apps.razer.com                 |
-
-
-## Recently Found - Not Included 
-| Found    | URL             |       Info    |
-| --------- | ---------------|--------------- |
-| Found | axon-api.razer.com | Axon catalog API
-| Found | axon-assets-cdn.razerzone.com | Wallpaper and media distribution
-| Found | ec.razer.com | Service connectivity — unverified
-| Found | kinesis-debug-api.razerapi.com | Diagnostics or telemetry
-| Found | silverapi.gold.razer.com | Razer Silver services
-| Found | u05srooyhc.execute-api.us-east-1.amazonaws.com | Diagnostic Account Profile File: C:\ProgramData\Razer\Installer2\lwi2_*.log
-| Found | axon-api.razer.com |
-| Found | axon-assets-cdn.razerzone.com |
-| Found | kinesis-debug-api.razerapi.com | Diagnostic Account Profile File: C:\ProgramData\Razer\Installer2\lwi2_*.log
-| Found | kinesis.eu-central-1.amazonaws.com | Diagnostic Account Profile File: C:\ProgramData\Razer\Installer2\lwi2_*.log
-| Found | kinesis.eu-central-2.amazonaws.com | Diagnostic Account Profile File: C:\ProgramData\Razer\Installer2\lwi2_*.log
-| Found | kinesis.eu-north-1.amazonaws.com | Diagnostic Account Profile File: C:\ProgramData\Razer\Installer2\lwi2_*.log
-| Found | kinesis.eu-south-1.amazonaws.com | Diagnostic Account Profile File: C:\ProgramData\Razer\Installer2\lwi2_*.log
-| Found | kinesis.eu-south-2.amazonaws.com | Diagnostic Account Profile File: C:\ProgramData\Razer\Installer2\lwi2_*.log
-| Found | kinesis.eu-west-1.amazonaws.com | Diagnostic Account Profile File: C:\ProgramData\Razer\Installer2\lwi2_*.log
-| Found | kinesis.eu-west-2.amazonaws.com | Diagnostic Account Profile File: C:\ProgramData\Razer\Installer2\lwi2_*.log
-| Found | kinesis.eu-west-3.amazonaws.com | Diagnostic Account Profile File: C:\ProgramData\Razer\Installer2\lwi2_*.log
-| Found | kinesis.us-east-1.amazonaws.com | Diagnostic Account Profile File: C:\ProgramData\Razer\Installer2\lwi2_*.log
-| Found | kinesis.us-east-2.amazonaws.com | Diagnostic Account Profile File: C:\ProgramData\Razer\Installer2\lwi2_*.log
-| Found | kinesis.us-west-1.amazonaws.com | Diagnostic Account Profile File: C:\ProgramData\Razer\Installer2\lwi2_*.log
-| Found | kinesis.us-west-2.amazonaws.com | Diagnostic Account Profile File: C:\ProgramData\Razer\Installer2\lwi2_*.log
-
-
 
 ## Project Structure
 
@@ -261,6 +237,22 @@ Being offline should not mean sacrificing functionality, and being online should
 - Provide a reusable offline installation environment.
 - Maintain the original installation experience.
 - Support long-term software preservation.
+
+### Offline Gaming & LAN Parties
+
+Imagine hosting a LAN party with 20 gamers, each bringing their own computer and Razer peripherals. Rather than having every participant independently download gigabytes of installation resources from Razer's servers, a single locally hosted Docker instance can provide the required installation resources to everyone on the network.
+
+- Install supported Razer software without an active internet connection.
+- Reduce external bandwidth consumption and redundant downloads.
+- Benefit from faster installation over a high-speed local network.
+- Reduce dependency on external server availability and service outages.
+- Preserve installation resources for future gaming events.
+- Reduce unnecessary external network communication.
+- Support isolated gaming environments without requiring public internet access.
+
+Using a 2.24 GiB installation payload as an example, 20 computers could collectively require 44.8 GiB of external downloads. Reducing unnecessary internet traffic and background network activity helps minimize network congestion, reduce potential gaming latency, and free up system and network resources for a smoother gaming experience. With a locally hosted resource repository, those same resources could be downloaded once and distributed across the local network.
+
+Gaming should not have to stop simply because an internet connection or a manufacturer's server becomes unavailable.
 
 ## Why Consider an Offline Alternative?
 
