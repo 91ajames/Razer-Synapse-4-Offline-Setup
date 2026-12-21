@@ -2,6 +2,8 @@
 
 [![Downloads](https://img.shields.io/github/downloads/91ajames/Razer-Synapse-4-Offline-Setup/latest/total?style=flat&logo=github&label=Latest%20Downloads&color=44D62C)](https://github.com/91ajames/Razer-Synapse-4-Offline-Setup/releases)
 
+What gets interesting is not just the graph bar but the constant files to make the program run properly!
+
 ### Coming Soon!
 
 [What do you want to see in Docker?](https://github.com/91ajames/Razer-Synapse-4-Offline-Setup/discussions/3)
