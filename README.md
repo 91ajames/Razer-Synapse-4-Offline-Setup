@@ -1,5 +1,7 @@
 # Razer Synapse 4 Offline Setup
 
+[![Downloads](https://img.shields.io/github/downloads/91ajames/Razer-Synapse-4-Offline-Setup/latest/total?style=flat&logo=github&label=Latest%20Downloads&color=44D62C)](https://github.com/91ajames/Razer-Synapse-4-Offline-Setup/releases)
+
 **Standalone Python · Docker v0.20 (Coming Soon)**
 
 Version 0.10 — First Successful Offline Installation
