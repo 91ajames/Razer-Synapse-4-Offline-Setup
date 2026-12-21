@@ -171,7 +171,7 @@ Shared installation components, including Razer App Engine, Razer Central, and R
 | Original API responses | 5 |
 | Original visual resources | 76 |
 | Primary executable packages | 11 |
-| Total preserved original files | 8,830 |
+| Total preserved original files | 8,830+ |
 | Total resource folders | 305 |
 | Total executable package size | 2.24 GiB |
 | Total logical resource size | 1.87 GiB |
