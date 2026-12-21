@@ -222,16 +222,48 @@ This launches Synapse with the required session certificate trust while maintain
 
 **Important:** The original Razer installer must be launched as Administrator to ensure proper access to its manifest and download cache directories.
 
-| Host      | URL                            |
-| --------- | ------------------------------ |
-| 127.0.0.1 | cdn.razersynapse.com           |
+### Offline Sources
+
+| Host      | URL                             |
+| --------- | ------------------------------- |
+| 127.0.0.1 | cdn.razersynapse.com            |
 | 127.0.0.1 | manifest-assets.razersynapse.com |
-| 127.0.0.1 | discovery.razerapi.com         |
-| 127.0.0.1 | manifest.razerapi.com          |
-| 127.0.0.1 | discovery3.razerapi.com        |
-| 127.0.0.1 | manifest3.razerapi.com         |
-| 127.0.0.1 | app-assets.razer.com           |
-| 127.0.0.1 | apps.razer.com                 |
+| 127.0.0.1 | discovery.razerapi.com          |
+| 127.0.0.1 | manifest.razerapi.com           |
+| 127.0.0.1 | discovery3.razerapi.com         |
+| 127.0.0.1 | manifest3.razerapi.com          |
+| 127.0.0.1 | app-assets.razer.com            |
+| 127.0.0.1 | apps.razer.com                  |
+
+### Online Sources (BYPASS)
+
+| Host      | URL                             |
+| --------- | ------------------------------- |
+| 127.0.0.1 | id.razer.com                    |
+| 127.0.0.1 | razerid.razer.com               |
+| 127.0.0.1 | axon-api.razer.com              |
+| 127.0.0.1 | axon-assets-cdn.razerzone.com   |
+
+### Blocked Sources
+
+| Host      | URL                                         |
+| --------- | ------------------------------------------- |
+| 127.0.0.1 | ec.razer.com                                |
+| 127.0.0.1 | kinesis-debug-api.razerapi.com               |
+| 127.0.0.1 | kinesis.eu-central-1.amazonaws.com           |
+| 127.0.0.1 | kinesis.eu-central-2.amazonaws.com           |
+| 127.0.0.1 | kinesis.eu-north-1.amazonaws.com             |
+| 127.0.0.1 | kinesis.eu-south-1.amazonaws.com             |
+| 127.0.0.1 | kinesis.eu-south-2.amazonaws.com             |
+| 127.0.0.1 | kinesis.eu-west-1.amazonaws.com              |
+| 127.0.0.1 | kinesis.eu-west-2.amazonaws.com              |
+| 127.0.0.1 | kinesis.eu-west-3.amazonaws.com              |
+| 127.0.0.1 | kinesis.us-east-1.amazonaws.com              |
+| 127.0.0.1 | kinesis.us-east-2.amazonaws.com              |
+| 127.0.0.1 | kinesis.us-west-1.amazonaws.com              |
+| 127.0.0.1 | kinesis.us-west-2.amazonaws.com              |
+| 127.0.0.1 | u05srooyhc.execute-api.us-east-1.amazonaws.com |
+| 127.0.0.1 | silverapi.gold.razer.com                     |
 
 ### Project Structure
 
