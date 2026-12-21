@@ -2,6 +2,18 @@
 
 [![Downloads](https://img.shields.io/github/downloads/91ajames/Razer-Synapse-4-Offline-Setup/latest/total?style=flat&logo=github&label=Latest%20Downloads&color=44D62C)](https://github.com/91ajames/Razer-Synapse-4-Offline-Setup/releases)
 
+### Coming Soon!
+
+[What do you want to see in Docker?](https://github.com/91ajames/Razer-Synapse-4-Offline-Setup/discussions/3)
+
+<img width="473" height="309" alt="image" src="https://github.com/user-attachments/assets/b9b540c2-b77b-4cb7-a7e3-c856be8cd184" />
+
+**Estimated release window:** Christmas 2026 – New Year 2027
+
+<img width="1913" height="1025" alt="image" src="https://github.com/user-attachments/assets/27b9de67-e3d2-4467-8bbc-052b233f2a9e" />
+
+<img width="1080" height="2341" alt="image" src="https://github.com/user-attachments/assets/2c4ca18e-d390-4cc2-8d52-d54d76849beb" />
+
 **Standalone Python · Docker v0.20 (Coming Soon)**
 
 Version 0.10 — First Successful Offline Installation
@@ -45,19 +57,6 @@ The redesigned architecture also introduces hybrid offline and online BYPASS fun
 Unlike the standalone Python implementation, the Docker edition is designed for continuous operation, centralized hosting, automated maintenance, improved reliability, and reduced manual intervention.
 
 Development remains active, with ongoing testing focused on operational stability, application compatibility, resource completeness, and long-term software preservation.
-
-### Coming Soon!
-
-[What do you want to see in Docker?](https://github.com/91ajames/Razer-Synapse-4-Offline-Setup/discussions/3)
-
-<img width="473" height="309" alt="image" src="https://github.com/user-attachments/assets/b9b540c2-b77b-4cb7-a7e3-c856be8cd184" />
-
-**Estimated release window:** Christmas 2026 – New Year 2027
-
-<img width="1913" height="1025" alt="image" src="https://github.com/user-attachments/assets/27b9de67-e3d2-4467-8bbc-052b233f2a9e" />
-
-<img width="1080" height="2341" alt="image" src="https://github.com/user-attachments/assets/2c4ca18e-d390-4cc2-8d52-d54d76849beb" />
-
 
 ### Offline Gaming & LAN Parties
 
