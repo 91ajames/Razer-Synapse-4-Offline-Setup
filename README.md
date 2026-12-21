@@ -56,6 +56,9 @@ Development remains active, with ongoing testing focused on operational stabilit
 
 <img width="1913" height="1025" alt="image" src="https://github.com/user-attachments/assets/27b9de67-e3d2-4467-8bbc-052b233f2a9e" />
 
+<img width="1080" height="2341" alt="image" src="https://github.com/user-attachments/assets/2c4ca18e-d390-4cc2-8d52-d54d76849beb" />
+
+
 ### Offline Gaming & LAN Parties
 
 Imagine hosting a LAN party with 20 gamers, each bringing their own computer and Razer peripherals. Rather than having every participant independently download megabytes of installation resources from Razer's servers, a single locally hosted Docker instance can provide the required installation resources to everyone on the network.
