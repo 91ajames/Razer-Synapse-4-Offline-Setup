@@ -6,8 +6,6 @@
 
 [What do you want to see in Docker?](https://github.com/91ajames/Razer-Synapse-4-Offline-Setup/discussions/3)
 
-<img width="473" height="309" alt="image" src="https://github.com/user-attachments/assets/b9b540c2-b77b-4cb7-a7e3-c856be8cd184" />
-
 **Estimated release window:** Christmas 2026 – New Year 2027
 
 <img width="1913" height="1025" alt="image" src="https://github.com/user-attachments/assets/27b9de67-e3d2-4467-8bbc-052b233f2a9e" />
