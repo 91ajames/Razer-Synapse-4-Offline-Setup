@@ -164,8 +164,6 @@ Shared installation components, including Razer App Engine, Razer Central, and R
 
 ### Current Preservation Status
 
-*Recorded project figures; totals may reflect different inventory scopes and should be refreshed against the current verification report before release.*
-
 | Resource | Preserved |
 |---|---:|
 | Original API responses | 5 |
@@ -177,6 +175,7 @@ Shared installation components, including Razer App Engine, Razer Central, and R
 | Total logical resource size | 1.87 GiB |
 | Verified resource indexes | 8,766 |
 | Verified archives | 30 |
+| Razer Domains | 15 |
 
 All 76 visual resources were independently reconstructed through the original Razer installer.
 
