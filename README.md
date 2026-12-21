@@ -76,8 +76,6 @@ Using a 2.24 GiB installation payload as an example, 20 computers could collecti
 
 By reducing redundant downloads and unnecessary background network activity, the local-first approach can help minimize internet congestion and latency spikes during gaming, leaving more network capacity for gameplay, voice communication, and other services. Reducing background work may also lessen system resource usage, although CPU, memory, and latency improvements depend on the workload and have not been benchmarked here.
 
-*Illustrative calculation assumes identical packages for all 20 computers, with no additional updates or online-only dependencies. Local network traffic is still required.*
-
 Gaming should not have to stop simply because an internet connection or a manufacturer's server becomes unavailable.
 
 ### Why Is This Docker Project Important?
@@ -176,6 +174,7 @@ Shared installation components, including Razer App Engine, Razer Central, and R
 | Verified resource indexes | 8,766 |
 | Verified archives | 30 |
 | Razer Domains | 15 |
+| Install Certificate | 1 |
 
 All 76 visual resources were independently reconstructed through the original Razer installer.
 
