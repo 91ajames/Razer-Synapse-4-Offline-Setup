@@ -10,8 +10,6 @@ What gets interesting is not just the graph bar but the constant files to make t
 
 **Estimated release window:** Christmas 2026 – New Year 2027
 
-<img width="1913" height="1025" alt="image" src="https://github.com/user-attachments/assets/27b9de67-e3d2-4467-8bbc-052b233f2a9e" />
-
 <img width="1080" height="2341" alt="image" src="https://github.com/user-attachments/assets/2c4ca18e-d390-4cc2-8d52-d54d76849beb" />
 
 <img width="1083" height="831" alt="image" src="https://github.com/user-attachments/assets/d7915518-ba39-4ba7-9ec1-2794fd7f6208" />
