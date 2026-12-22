@@ -267,8 +267,10 @@ This launches Synapse with the required session certificate trust while maintain
 | 127.0.0.1 | kinesis.us-east-2.amazonaws.com              |
 | 127.0.0.1 | kinesis.us-west-1.amazonaws.com              |
 | 127.0.0.1 | kinesis.us-west-2.amazonaws.com              |
-| 127.0.0.1 | u05srooyhc.execute-api.us-east-1.amazonaws.com |
+| 127.0.0.1 | u05srooyhc.execute-api.us-east-1.amazonaws.com | 
 | 127.0.0.1 | silverapi.gold.razer.com                     |
+
+Consist reporting C:\ProgramData\Razer\Installer2\lwi2_*.log to these blocked urls. These files consist of your email being uploaded through these such practices.
 
 ### Project Structure
 
