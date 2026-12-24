@@ -23,8 +23,7 @@ Use this for your research! Built in recovery 404 drivers & devices.
 **Estimated release window:** Christmas 2026 – New Year 2027
 
 Here's an update since the last few days just idling.
-<img width="891" height="477" alt="image" src="https://github.com/user-attachments/assets/70b0aa19-9320-493e-8bac-7cc4d43856bb" />
-
+<img width="1203" height="815" alt="image" src="https://github.com/user-attachments/assets/c36cb887-75fe-439d-bf30-aa04f2bd1515" />
 
 <img width="1080" height="2341" alt="image" src="https://github.com/user-attachments/assets/2c4ca18e-d390-4cc2-8d52-d54d76849beb" />
 
