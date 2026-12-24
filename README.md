@@ -93,7 +93,6 @@ Using a 2.24 GiB installation payload as an example, 20 computers could collecti
 |---|---:|---:|
 | External downloads | 44.80+ GiB | 2.24 GiB |
 | External bandwidth saved | — | 42.56 GiB (95%) |
-| External installation downloads with a pre-populated repository | 44.80+ GiB | 0 GiB |
 
 By reducing redundant downloads and unnecessary background network activity, the local-first approach can help minimize internet congestion and latency spikes during gaming, leaving more network capacity for gameplay, voice communication, and other services. Reducing background work may also lessen system resource usage, although CPU, memory, and latency improvements depend on the workload and have not been benchmarked here.
 
