@@ -4,10 +4,9 @@
 
 What gets interesting is not just the graph bar but the constant files to make the program run properly!
 
-Just goes to show to join other Razer creations offline and help people while Razer will not do.
+Just goes to show to join other offline creations. Please join [UnSynapsed](https://github.com/remesis/UnSynapsed)!
 
-Use this for your research! Built in recovery drives/devices 404.
-
+Use this for your research! Built in recovery 404 drivers & devices.
 
 [Why Does Uninstalling Software Need to Be Reported?](https://github.com/91ajames/Razer-Synapse-4-Offline-Setup/tree/main#why-should-uninstalling-software-depend-on-an-internet-connection)
 
