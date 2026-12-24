@@ -6,7 +6,7 @@ What gets interesting is not just the graph bar but the constant files to make t
 
 Just goes to show to join other Razer creations offline and help people while Razer will not do.
 
-Use this for your research!
+Use this for your research! Built in recovery drives/devices 404.
 
 
 [Why Does Uninstalling Software Need to Be Reported?](https://github.com/91ajames/Razer-Synapse-4-Offline-Setup/tree/main#why-should-uninstalling-software-depend-on-an-internet-connection)
