@@ -23,6 +23,10 @@ Use this for your research!
 
 **Estimated release window:** Christmas 2026 – New Year 2027
 
+Here's an update since the last few days just idling.
+<img width="891" height="477" alt="image" src="https://github.com/user-attachments/assets/70b0aa19-9320-493e-8bac-7cc4d43856bb" />
+
+
 <img width="1080" height="2341" alt="image" src="https://github.com/user-attachments/assets/2c4ca18e-d390-4cc2-8d52-d54d76849beb" />
 
 <img width="1083" height="831" alt="image" src="https://github.com/user-attachments/assets/d7915518-ba39-4ba7-9ec1-2794fd7f6208" />
