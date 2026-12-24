@@ -3,8 +3,19 @@
 [![Downloads](https://img.shields.io/github/downloads/91ajames/Razer-Synapse-4-Offline-Setup/latest/total?style=flat&logo=github&label=Latest%20Downloads&color=44D62C)](https://github.com/91ajames/Razer-Synapse-4-Offline-Setup/releases)
 
 What gets interesting is not just the graph bar but the constant files to make the program run properly!
+
 Just goes to show to join other Razer creations offline and help people while Razer will not do.
+
 Use this for your research!
+
+
+[Why Does Uninstalling Software Need to Be Reported?](https://github.com/91ajames/Razer-Synapse-4-Offline-Setup/tree/main#why-should-uninstalling-software-depend-on-an-internet-connection)
+
+[Why should Uninstalling Software depend on an Internet Connection?](https://github.com/91ajames/Razer-Synapse-4-Offline-Setup/tree/main#why-should-uninstalling-software-depend-on-an-internet-connection)
+
+[Uninstalling Software or Cancelling a Subscription?](https://github.com/91ajames/Razer-Synapse-4-Offline-Setup/tree/main#uninstalling-software-or-cancelling-a-subscription)
+
+
 
 ### Coming Soon!
 
