@@ -250,6 +250,7 @@ This launches Synapse with the required session certificate trust while maintain
 | 127.0.0.1 | razerid.razer.com               |
 | 127.0.0.1 | axon-api.razer.com              |
 | 127.0.0.1 | axon-assets-cdn.razerzone.com   |
+| 127.0.0.1 | alexa-oauth2.razerapi.com       |
 
 ### Blocked Sources
 
@@ -272,12 +273,21 @@ This launches Synapse with the required session certificate trust while maintain
 | 127.0.0.1 | u05srooyhc.execute-api.us-east-1.amazonaws.com | 
 | 127.0.0.1 | silverapi.gold.razer.com                     |
 | 127.0.0.1 | 	rcd-prod-axon-api-2117876768.us-east-1.elb.amazonaws.com |
+| 127.0.0.1 | b6y6lf1s29.execute-api.us-east-1.amazonaws.com |
 
 ### Unknown
 | Host      | URL                                         |
 | --------- | ------------------------------------------- |
 | 127.0.0.1 | axon-assets-cdn.razerzone.com.gccdn.cn     |
-| 127.0.0.1 | axon-api.razer.com
+| 127.0.0.1 | axon-api.razer.com                         |
+| 127.0.0.1 | bespoke-analytics.razerapi.com             |
+| 127.0.0.1 | appcasts.razer.com                         |
+| 127.0.0.1 | maxineapi.razersynapse.com                 |
+| 127.0.0.1 | pubsub-api.razerapi.com                    |
+| 127.0.0.1 | o72136.ingest.sentry.io #closing razer synapse |
+| 127.0.0.1 | fs.razersynapse.com                        |
+| 127.0.0.1 | pubsub.razersynapse.com                    |
+| 127.0.0.1 | e29596.b.akamaiedge.net                    |
 
 Consist reporting C:\ProgramData\Razer\Installer2\lwi2_*.log to these blocked amazonaws urls. These files consist of your email being uploaded through these such practices.
 
