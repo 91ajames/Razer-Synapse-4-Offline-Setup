@@ -277,6 +277,7 @@ This launches Synapse with the required session certificate trust while maintain
 | Host      | URL                                         |
 | --------- | ------------------------------------------- |
 | 127.0.0.1 | axon-assets-cdn.razerzone.com.gccdn.cn     |
+| 127.0.0.1 | axon-api.razer.com
 
 Consist reporting C:\ProgramData\Razer\Installer2\lwi2_*.log to these blocked amazonaws urls. These files consist of your email being uploaded through these such practices.
 
