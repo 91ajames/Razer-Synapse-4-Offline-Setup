@@ -287,6 +287,8 @@ This launches Synapse with the required session certificate trust while maintain
 | 127.0.0.1 | fs.razersynapse.com                        |
 | 127.0.0.1 | pubsub.razersynapse.com                    |
 | 127.0.0.1 | e29596.b.akamaiedge.net                    |
+| 127.0.0.1 | cortex.razer.com
+
 
 Consist reporting C:\ProgramData\Razer\Installer2\lwi2_*.log to these blocked amazonaws urls. These files consist of your email being uploaded through these such practices.
 
