@@ -14,8 +14,7 @@ Use this for your research! Built in recovery 404 drivers & devices.
 
 <img width="1034" height="1032" alt="image" src="https://github.com/user-attachments/assets/e6c1a2cc-f674-42b0-b146-96e1af5df92c" />
 
-
-<img width="1080" height="2962" alt="image" src="https://github.com/user-attachments/assets/686c41ce-7cc1-4a44-bf42-73263be5c8c7" />
+<img width="1080" height="2795" alt="image" src="https://github.com/user-attachments/assets/d86ed0d3-976e-4ab0-8970-5b389bbdcf64" />
 
 <img width="1083" height="831" alt="image" src="https://github.com/user-attachments/assets/d7915518-ba39-4ba7-9ec1-2794fd7f6208" />
 
