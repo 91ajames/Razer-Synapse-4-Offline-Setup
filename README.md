@@ -4,12 +4,6 @@ If you're into offline projects like this, check out UnSynapsed and join the com
 
 Feel free to use this for your own research—it also includes built-in recovery for missing (404) drivers and device files.
 
-### Coming Soon!
-
-[What do you want to see in Docker?](https://github.com/91ajames/Razer-Synapse-4-Offline-Setup/discussions/3)
-
-**Estimated release window:** Christmas 2026 – New Year 2027
-
 <img width="1080" height="3172" alt="image" src="https://github.com/user-attachments/assets/9c9bccad-2859-421a-b07b-65bd55084a8c" />
 <img width="1082" height="820" alt="image" src="https://github.com/user-attachments/assets/3cf95d21-4b14-46c3-a5a5-47efcb71a7da" />
 <img width="1099" height="822" alt="image" src="https://github.com/user-attachments/assets/e7cf1826-2db2-403b-9fe1-9d3b72507674" />
