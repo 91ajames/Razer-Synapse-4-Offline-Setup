@@ -1,0 +1,675 @@
+﻿PID,Decimal,Device,Connection,Model PID,Related PIDs,Model marked non-Chroma,Lighting,Polling,Power,Notes,Driver packages,INF entries,Product catalogs,Device details
+0x0001,1,Diamondback 1600 DPI,Product,0x0001,,,,,,,0,0,,"Type · Mouse | USB inputs · Right and middle buttons, wheel scrolling"
+0x0002,2,Diamondback Optical,Product,0x0002,,,,,,,0,0,,"Type · Mouse | USB inputs · Right and middle buttons, wheel scrolling"
+0x0003,3,Krait,Product,0x0003,,,,,,,0,0,,"Type · Mouse | USB inputs · Right and middle buttons, wheel scrolling"
+0x0005,5,Boomslang Collector's Edition,Product,0x0005,,,,,,,0,0,,"Type · Mouse | USB inputs · Right and middle buttons, wheel scrolling, back and forward"
+0x0007,7,DeathAdder,Product,0x0007,,,,,,,0,0,Synapse 2,"Type · Mouse | USB inputs · Right and middle buttons, wheel scrolling, back and forward"
+0x0009,9,Habu,Product,0x0009,,,,,,,0,0,,"Type · Mouse | USB inputs · Right and middle buttons, wheel scrolling"
+0x000A,10,Mamba,Wired,0x000A,,,,,,,0,0,,"Type · Mouse | USB inputs · Right and middle buttons, wheel scrolling, back and forward"
+0x000C,12,Lachesis 4000 DPI,Product,0x000C,,,,,,,0,0,,"Type · Mouse | USB inputs · Right and middle buttons, wheel scrolling, back and forward"
+0x000D,13,Diamondback 3G,Product,0x000D,,,,,,,0,0,,"Type · Mouse | USB inputs · Right and middle buttons, wheel scrolling, back and forward"
+0x000E,14,Megalodon,Product,0x000E,,,,,,,0,0,,Type · Audio device
+0x000F,15,Mamba Charging Dock,Dock,0x000F,,,,,,,0,0,,Type · Receiver
+0x0012,18,Salmosa,Product,0x0012,,,,,,,0,0,,"Type · Mouse | USB inputs · Right and middle buttons, wheel scrolling"
+0x0013,19,Orochi,Wired,0x0013,0x0014,,,,,,0,0,Synapse 2,"Type · Mouse | USB inputs · Right and middle buttons, wheel scrolling, back and forward | Connection · Wired USB | External name · Orochi 2011"
+0x0014,20,Orochi Wireless,Bluetooth,0x0013,0x0013,,,,,,0,0,Synapse 2,Type · Mouse | Connection · Bluetooth Classic | External name · Orochi 2011
+0x0015,21,Naga,Product,0x0015,,,,Adjustable polling rate,,,0,0,Synapse 2,"Type · Mouse | Interface · 0 | USB inputs · Right and middle buttons, wheel scrolling, back and forward"
+0x0016,22,DeathAdder 3.5G,Product,0x0016,,,,,,,0,0,Synapse 2,"Type · Mouse | USB inputs · Right and middle buttons, wheel scrolling, back and forward"
+0x0017,23,Imperator 5600 DPI,Product,0x0017,,,,,,,0,0,,"Type · Mouse | USB inputs · Right and middle buttons, wheel scrolling, back and forward"
+0x0019,25,Marauder,Product,0x0019,,,,,,,0,0,,Type · Keyboard | Layout · Main key block and function row
+0x001A,26,Spectre,Product,0x001A,,,,,,,0,0,,"Type · Mouse | USB inputs · Right and middle buttons, wheel scrolling, back and forward"
+0x001B,27,Banshee,Product,0x001B,,,,,,,0,0,,Type · Audio device
+0x001C,28,Abyssus 3500,Product,0x001C,,,,"Up to 1,000 Hz",USB-powered · wired connection,,0,0,,"Type · Mouse | USB inputs · Right and middle buttons, wheel scrolling | Connection · Wired USB | Max DPI · 3,500 | Sensor · Infrared | Guide · https://dl.razerzone.com/master-guides/Abyssus/Abyssus3500OMG-RUS.pdf"
+0x001E,30,Lachesis 5600 DPI,Product,0x001E,,,,,,,0,0,,"Type · Mouse | USB inputs · Right and middle buttons, wheel scrolling, back and forward"
+0x001F,31,Naga Epic,Product,0x001F,,,LED brightness,Adjustable polling rate,Battery level | Low-battery warning threshold | Sleep after inactivity,,0,0,Synapse 2,"Type · Mouse | Interface · 0 | USB inputs · Right and middle buttons, wheel scrolling, back and forward"
+0x0020,32,Abyssus 1800 (Cyclosa Bundle),Product,0x0020,,,Logo LED · on or off,"Adjustable polling rate | 125, 500 or 1,000 Hz",USB-powered · wired connection,,0,0,Synapse 2,"Type · Mouse | Interface · 0 | USB inputs · Right and middle buttons, wheel scrolling | Connection · Wired USB | Max DPI · 1,800 | Sensor · Infrared | Guide · https://dl.razerzone.com/master-guides/Abyssus/Abyssus1800OMG-ENG.pdf"
+0x0021,33,Naga Epic Gaming Dock,Product,0x0021,,,,,,,0,0,Synapse 2,Type · Receiver
+0x0022,34,TRON Gaming Mouse,Product,0x0022,,,,,,,0,0,,"Type · Mouse | USB inputs · Right and middle buttons, wheel scrolling, back and forward"
+0x0023,35,TRON Gaming Keyboard,Product,0x0023,,,,,,,0,0,,Type · Keyboard | Layout · Detachable numeric keypad
+0x0024,36,Mamba 2012,Product,0x0024,,,LED brightness,Adjustable polling rate,Battery level | Low-battery warning threshold | Sleep after inactivity,,0,0,Synapse 2,"Type · Mouse | Interface · 0 | Max DPI · 6,400 | USB inputs · Right and middle buttons, wheel scrolling, back and forward"
+0x0025,37,Mamba 2012 Gaming Dock,Product,0x0025,,,LED brightness,Adjustable polling rate,Battery level | Low-battery warning threshold | Sleep after inactivity,,0,0,Synapse 2,"Type · Mouse | Interface · 0 | Max DPI · 6,400"
+0x0029,41,DeathAdder 3.5G Black,Product,0x0029,,,,,,,0,0,Synapse 2,"Type · Mouse | USB inputs · Right and middle buttons, wheel scrolling, back and forward"
+0x002A,42,Star Wars™: The Old Republic™ Gaming Mouse by Razer,Product,0x002A,,,,,,,0,0,Synapse 2,"Type · Mouse | USB inputs · Right and middle buttons, wheel scrolling, back and forward"
+0x002B,43,Star Wars™: The Old Republic™ Gaming Keyboard by Razer,Product,0x002B,,,,,,,0,0,Synapse 2,Type · Keyboard | Layout · Separate navigation block
+0x002C,44,Star Wars™: The Old Republic™ Gaming Headset by Razer,Product,0x002C,,,,,,,0,0,Synapse 2,Type · Audio device
+0x002E,46,Naga 2012,Product,0x002E,,,,Adjustable polling rate,,,0,0,Synapse 2,"Type · Mouse | Interface · 0 | USB inputs · Right and middle buttons, wheel scrolling, back and forward"
+0x002F,47,Imperator 2012,Product,0x002F,,,,Adjustable polling rate,,,0,0,Synapse 2,"Type · Mouse | Interface · 0 | USB inputs · Right and middle buttons, wheel scrolling, back and forward"
+0x0031,49,Star Wars™: The Old Republic™ Gaming Mouse by Razer,Product,0x0031,,,,,,,0,0,Synapse 2,Type · Receiver
+0x0032,50,Ouroboros,Product,0x0032,,,LED brightness,Adjustable polling rate,Battery level | Low-battery warning threshold | Sleep after inactivity,,0,0,Synapse 2,"Type · Mouse | Interface · 0 | Max DPI · 8,200 | USB inputs · Right and middle buttons, wheel scrolling"
+0x0033,51,Ouroboros Gaming Dock,Product,0x0033,,,,,,,0,0,Synapse 2,Type · Receiver
+0x0034,52,Battlefield 4 Razer Taipan,Product,0x0034,,,,Adjustable polling rate,,,0,0,Synapse 2,"Type · Mouse | Interface · 0 | Max DPI · 8,200 | USB inputs · Right and middle buttons, wheel scrolling, back and forward"
+0x0035,53,Krait 2013,Product,0x0035,,,,,,,0,0,Synapse 2,"Type · Mouse | USB inputs · Right and middle buttons, wheel scrolling"
+0x0036,54,Naga Hex,Product,0x0036,,,,Adjustable polling rate,,,0,0,Synapse 2,"Type · Mouse | Interface · 0 | USB inputs · Right and middle buttons, wheel scrolling, back and forward"
+0x0037,55,DeathAdder 2013,Product,0x0037,,,,Adjustable polling rate,,,0,0,Synapse 2,"Type · Mouse | Interface · 0 | USB inputs · Right and middle buttons, wheel scrolling, back and forward"
+0x0038,56,DeathAdder 1800,Product,0x0038,,,,Adjustable polling rate,,,0,0,Synapse 2,"Type · Mouse | Interface · 0 | USB inputs · Right and middle buttons, wheel scrolling"
+0x0039,57,Orochi 2013,Product,0x0039,,,,Adjustable polling rate,,,0,0,Synapse 2,"Type · Mouse | Interface · 0 | USB inputs · Right and middle buttons, wheel scrolling, back and forward"
+0x003C,60,Abyssus 1800,Product,0x003C,,,Logo LED · on or off,"125, 500 or 1,000 Hz",USB-powered · wired connection,,0,0,Synapse 2,"Type · Mouse | USB inputs · Right and middle buttons, wheel scrolling | Connection · Wired USB | Max DPI · 1,800 | Sensor · Infrared | Guide · https://dl.razerzone.com/master-guides/Abyssus/Abyssus1800OMG-ENG.pdf"
+0x003E,62,Naga Epic Chroma,Product,0x003E,,,LED brightness,Adjustable polling rate,Battery level | Low-battery warning threshold | Sleep after inactivity,,0,0,Synapse 2,"Type · Mouse | Interface · 0 | Max DPI · 8,200 | USB inputs · Right and middle buttons, wheel scrolling, back and forward"
+0x003F,63,Naga Epic Chroma Dock,Product,0x003F,,,LED brightness,Adjustable polling rate,Battery level | Low-battery warning threshold | Sleep after inactivity,,0,0,Synapse 2,"Type · Mouse | Interface · 0 | Max DPI · 8,200"
+0x0040,64,Naga (Best Buy),Product,0x0040,,,,Adjustable polling rate,,,0,0,Synapse 2,"Type · Mouse | Interface · 0 | Max DPI · 8,200 | USB inputs · Right and middle buttons, wheel scrolling, back and forward"
+0x0041,65,Naga Hex V2,Product,0x0041,,,,Adjustable polling rate,,,0,0,Synapse 2,"Type · Mouse | Interface · 0 | USB inputs · Right and middle buttons, wheel scrolling"
+0x0042,66,Abyssus,Product,0x0042,,,Logo LED · on or off,"Adjustable polling rate | 125, 500 or 1,000 Hz",USB-powered · wired connection,,0,0,Synapse 2,"Type · Mouse | Interface · 0 | USB inputs · Right and middle buttons, wheel scrolling | Connection · Wired USB | Max DPI · 3,500 | Sensor · Optical | Buttons · 3 programmable | Shape · Ambidextrous | Guide · https://dl.razerzone.com/master-guides/Abyssus2014/Abyssus2014OMG-ENG.pdf"
+0x0043,67,Deus Ex Razer DeathAdder Chroma,Product,0x0043,,,LED brightness,Adjustable polling rate,,,0,0,Synapse 2,"Type · Mouse | Interface · 0 | Max DPI · 10,000 | USB inputs · Right and middle buttons, wheel scrolling, back and forward"
+0x0044,68,Mamba RGB,Product,0x0044,,,,,Battery level | Low-battery warning threshold | Sleep after inactivity,,0,0,Synapse 2,"Type · Mouse | Interface · 0 | Max DPI · 16,000 | USB inputs · Right and middle buttons, wheel scrolling, back and forward"
+0x0045,69,Mamba RGB Dock,Product,0x0045,,,,,Battery level | Low-battery warning threshold | Sleep after inactivity,,0,0,Synapse 2,"Type · Mouse | Interface · 0 | Max DPI · 16,000"
+0x0046,70,Mamba TE,Product,0x0046,,,LED brightness,Adjustable polling rate,,,0,0,Synapse 4,"Type · Mouse | Interface · 0 | Max DPI · 16,000 | Controls · Surface calibration · Sensitivity"
+0x0048,72,Orochi RGB,Wired,0x0048,0x0056,,LED brightness,Adjustable polling rate,Low-battery warning threshold | Sleep after inactivity,,0,0,Synapse 2,"Type · Mouse | Interface · 0 | Max DPI · 8,200 | USB inputs · Right and middle buttons, wheel scrolling, back and forward | Connection · Wired USB | External name · Orochi (Wired)"
+0x0049,73,Turret Mouse,BLE,0x0049,0x004A,,,,,,0,0,Synapse 2,Type · Mouse | Connection · Bluetooth Low Energy
+0x004A,74,Turret Dock,Shared receiver,0x004A,0x0049 | 0x0206,,,,,,0,0,Synapse 2,Type · Receiver | Connection · USB receiver
+0x004B,75,DeathAdder TP,Product,0x004B,,,,,,,0,0,,Type · Mouse
+0x004C,76,Diamondback RGB,Product,0x004C,,,LED brightness,,,,0,0,Synapse 2,"Type · Mouse | Interface · 0 | Max DPI · 16,000 | USB inputs · Right and middle buttons, wheel scrolling, back and forward"
+0x004D,77,DeathAdder Pro,Product,0x004D,,,,,,,0,0,Synapse 2,"Type · Mouse | USB inputs · Right and middle buttons, wheel scrolling, back and forward"
+0x004E,78,Taipan 3500,Product,0x004E,,,,,,,0,0,Synapse 2,"Type · Mouse | USB inputs · Right and middle buttons, wheel scrolling"
+0x004F,79,DeathAdder SC,Product,0x004F,,,LED brightness,Adjustable polling rate,,,0,0,Synapse 2,"Type · Mouse | Interface · 0 | Max DPI · 2,000 | USB inputs · Right and middle buttons, wheel scrolling"
+0x0050,80,Naga Hex V2,Product,0x0050,,,LED brightness,Adjustable polling rate,,,0,0,Synapse 4,"Type · Mouse | Interface · 0 | Max DPI · 16,000 | Controls · Surface calibration · Sensitivity"
+0x0053,83,Naga Chroma,Product,0x0053,,,LED brightness,Adjustable polling rate,,,0,0,Synapse 4,"Type · Mouse | Interface · 0 | Max DPI · 16,000 | Controls · Surface calibration · Sensitivity"
+0x0054,84,CrossFire Razer DeathAdder 3500,Product,0x0054,,,LED brightness,Adjustable polling rate,,,0,0,Synapse 2,"Type · Mouse | Interface · 0 | Max DPI · 3,500 | USB inputs · Right and middle buttons, wheel scrolling"
+0x0056,86,Orochi RGB Dock,BLE,0x0048,0x0048,,,,,,0,0,Synapse 2,Type · Mouse | Connection · Bluetooth Low Energy | External name · Orochi (Bluetooth)
+0x0059,89,Lancehead,Product,0x0059,0x005A,,Chroma RGB | LED brightness | Lighting grid · 1 × 16,Adjustable polling rate,Battery level | Low-battery warning threshold | Sleep after inactivity,,0,0,Synapse 4,"Type · Mouse | Interface · 0 | Max DPI · 16,000 | Controls · Surface calibration · Sensitivity | Onboard · 5 profile slots | Sensitivity · Selectable DPI stages | Orientation · Left and right hand modes"
+0x005A,90,Lancehead,Receiver,0x0059,0x0059,,Chroma RGB | LED brightness,Adjustable polling rate,Battery level | Low-battery warning threshold | Sleep after inactivity,,0,0,,"Type · Mouse | Interface · 0 | Max DPI · 16,000 | Sensitivity · Selectable DPI stages | Orientation · Left and right hand modes"
+0x005B,91,Abyssus V2,Product,0x005B,,,LED brightness,"Adjustable polling rate | Up to 1,000 Hz",USB-powered · wired connection,,0,0,Synapse 2,"Type · Mouse | Interface · 0 | Max DPI · 5,000 | USB inputs · Right and middle buttons, wheel scrolling | Connection · Wired USB | Sensor · Optical | Buttons · 4 programmable | Shape · Ambidextrous | Guide · https://dl.razerzone.com/master-guides/RazerSynapse/AbyssusV2-00000091-en.pdf"
+0x005C,92,Deathadder Elite,Product,0x005C,,,LED brightness,Adjustable polling rate,,,0,0,Synapse 4,"Type · Mouse | Interface · 0 | Max DPI · 16,000 | Controls · Surface calibration · Sensitivity"
+0x005E,94,Abyssus 2000,Product,0x005E,,,Logo LED · on or off,"Adjustable polling rate | 125, 500 or 1,000 Hz",USB-powered · wired connection,,0,0,Synapse 2,"Type · Mouse | Interface · 0 | Max DPI · 2,000 | USB inputs · Right and middle buttons, wheel scrolling | Connection · Wired USB | Sensor · Optical | Guide · https://dl.razerzone.com/master-guides/RazerSynapse/Abyssus2000-00000094-en.pdf"
+0x005F,95,DeathAdder 2000,Product,0x005F,,,LED brightness,Adjustable polling rate,,,0,0,Synapse 2,"Type · Mouse | Interface · 0 | Max DPI · 2,000 | USB inputs · Right and middle buttons, wheel scrolling, back and forward"
+0x0060,96,Lancehead TE,Product,0x0060,,,Chroma RGB | LED brightness | Lighting grid · 1 × 16,Adjustable polling rate,,,0,0,Synapse 4,"Type · Mouse | Interface · 0 | Max DPI · 16,000 | Controls · Surface calibration · Sensitivity | Onboard · 5 profile slots | Sensitivity · Selectable DPI stages | Orientation · Left and right hand modes"
+0x0061,97,Atheris,BLE,0x0062,0x0062,Yes,,,,,0,0,,Type · Mouse
+0x0062,98,Atheris,Product / receiver,0x0062,0x0061,Yes,,Adjustable polling rate,Battery level | Low-battery warning threshold | Sleep after inactivity,,0,0,Synapse 4,"Type · Mouse | Interface · 0 | Max DPI · 7,200 | Controls · Surface calibration · Sensitivity | Onboard · 1 profile slot | Sensitivity · Selectable DPI stages | Orientation · Left and right hand modes"
+0x0063,99,Jugan,Product,0x0063,,,Chroma RGB | Lighting grid · 1 × 1,Adjustable polling rate,,,0,0,Synapse 4,"Type · Mouse | Interface · 0 | Max DPI · 7,200 | Controls · Surface calibration · Sensitivity"
+0x0064,100,Basilisk,Product,0x0064,,,Chroma RGB | LED brightness | Lighting grid · 1 × 2,Adjustable polling rate,,,1,12,Synapse 4,"Type · Mouse | Interface · 0 | Max DPI · 16,000 | Controls · Surface calibration · Sensitivity | Onboard · 5 profile slots | Sensitivity · Selectable DPI stages"
+0x0065,101,Basilisk Essential,Product,0x0065,,,Chroma RGB | LED brightness | Lighting grid · 1 × 1,Adjustable polling rate,,,1,12,Synapse 4,"Type · Mouse | Interface · 0 | Max DPI · 6,400 | Controls · Surface calibration · Sensitivity | Onboard · 1 profile slot | Sensitivity · Selectable DPI stages"
+0x0067,103,Naga Trinity,Product,0x0067,,,Chroma RGB | LED brightness | Lighting grid · 1 × 3,Adjustable polling rate,,,1,15,Synapse 4,"Type · Mouse | Interface · 0 | Max DPI · 16,000 | Controls · Surface calibration · Sensitivity | Onboard · 5 profile slots | Sensitivity · Selectable DPI stages"
+0x0068,104,Mamba Hyperflux,Product,0x0068,,,Chroma RGB | Lighting grid · 1 × 17,Adjustable polling rate,,,1,15,Synapse 4,"Type · Mouse | Interface · 0 | Max DPI · 16,000 | Controls · Surface calibration · Sensitivity | Onboard · 5 profile slots | Sensitivity · Selectable DPI stages"
+0x0069,105,Mamba Hyperflux,Product,0x0069,,,Chroma RGB | Lighting grid · 1 × 2,Adjustable polling rate,,,1,15,Synapse 4,"Type · Mouse | Interface · 0 | Max DPI · 16,000 | Controls · Surface calibration · Sensitivity | Onboard · 5 profile slots | Sensitivity · Selectable DPI stages"
+0x006A,106,D.VA Razer Abyssus Elite,Product,0x006A,,,Chroma RGB | LED brightness | Lighting grid · 1 × 1,Adjustable polling rate,,,1,12,Synapse 4,"Type · Mouse | Interface · 0 | Max DPI · 7,200 | Controls · Surface calibration · Sensitivity | Orientation · Left and right hand modes"
+0x006B,107,Abyssus Essential,Product,0x006B,,,Chroma RGB | LED brightness | Lighting grid · 1 × 1,Adjustable polling rate,,,1,12,Synapse 4,"Type · Mouse | Interface · 0 | Max DPI · 7,200 | Controls · Surface calibration · Sensitivity | Orientation · Left and right hand modes"
+0x006C,108,Mamba Elite,Product,0x006C,,,Chroma RGB | LED brightness | Lighting grid · 1 × 20,Adjustable polling rate,,,1,15,Synapse 4,"Type · Mouse | Interface · 0 | Max DPI · 16,000 | Controls · Surface calibration · Sensitivity | Onboard · 5 profile slots | Sensitivity · Selectable DPI stages"
+0x006E,110,DeathAdder Essential,Product,0x006E,,Yes,LED brightness,Adjustable polling rate,,,1,12,Synapse 4,"Type · Mouse | Interface · 0 | Max DPI · 6,400 | Controls · Sensitivity"
+0x006F,111,Lancehead Wireless,Receiver,0x0070,0x0070,,LED brightness,Profile polling rate,Battery level | Low-battery warning threshold | Sleep after inactivity,,0,0,,"Type · Mouse | Interface · 0 | Max DPI · 16,000 | Sensitivity · Selectable DPI stages | Orientation · Left and right hand modes"
+0x0070,112,Lancehead Wireless,Product,0x0070,0x006F,,Chroma RGB | LED brightness | Lighting grid · 1 × 16,Profile polling rate,Battery level | Low-battery warning threshold | Sleep after inactivity,,0,0,Synapse 4,"Type · Mouse | Interface · 0 | Max DPI · 16,000 | Controls · Surface calibration · Sensitivity | Onboard · 5 profile slots | Sensitivity · Selectable DPI stages | Orientation · Left and right hand modes"
+0x0071,113,DeathAdder Essential White,Product,0x0071,,Yes,LED brightness,Adjustable polling rate,,,0,0,Synapse 4,"Type · Mouse | Interface · 0 | Max DPI · 6,400 | Controls · Sensitivity"
+0x0072,114,Mamba Wireless,Receiver,0x0073,0x0073,,Chroma RGB | LED brightness,Profile polling rate,Battery level | Low-battery warning threshold | Sleep after inactivity,,0,0,,"Type · Mouse | Interface · 0 | Max DPI · 16,000 | Sensitivity · Selectable DPI stages"
+0x0073,115,Mamba Wireless,Product,0x0073,0x0072,,Chroma RGB | LED brightness | Lighting grid · 1 × 2,Profile polling rate,Battery level | Low-battery warning threshold | Sleep after inactivity,,0,0,Synapse 4,"Type · Mouse | Interface · 0 | Max DPI · 16,000 | Controls · Surface calibration · Sensitivity | Onboard · 5 profile slots | Sensitivity · Selectable DPI stages"
+0x0074,116,Abyssus Lite,Product,0x0074,,,Chroma RGB | Lighting grid · 1 × 1,Adjustable polling rate,,,0,0,Synapse 4,"Type · Mouse | Interface · 0 | Max DPI · 6,400 | Controls · Surface calibration · Sensitivity"
+0x0075,117,Turret Mouse Xbox One Edition,Product,0x0075,0x0904,,Chroma RGB | Lighting grid · 1 × 2,Profile polling rate,Battery level | Low-battery warning threshold | Power timers,,0,0,Synapse 4,"Type · Mouse | Interface · 0 | Max DPI · 16,000 | Controls · Surface calibration · Sensitivity | Onboard · 5 profile slots | Sensitivity · Selectable DPI stages"
+0x0076,118,Pro Click,BLE,0x0080,0x0077 | 0x0080,Yes,,,,,0,0,,Type · Mouse
+0x0077,119,Pro Click,Receiver,0x0080,0x0076 | 0x0080,Yes,,Adjustable polling rate,Battery level | Low-battery warning threshold | Sleep after inactivity,,0,0,,"Type · Mouse | Interface · 0 | Max DPI · 16,000 | Sensitivity · Selectable DPI stages"
+0x0078,120,Viper,Product,0x0078,,,Chroma RGB | LED brightness | Lighting grid · 1 × 1,Adjustable polling rate,,,0,0,Synapse 4,"Type · Mouse | Interface · 0 | Max DPI · 16,000 | Controls · Surface calibration · Sensitivity | Onboard · 1 profile slot | Sensitivity · Selectable DPI stages | Orientation · Left and right hand modes"
+0x007A,122,Viper Ultimate,Product,0x007A,0x007B,,Chroma RGB | LED brightness | Lighting grid · 1 × 1,Adjustable polling rate,Battery level | Low-battery warning threshold | Sleep after inactivity,,0,0,Synapse 4,"Type · Mouse | Interface · 0 | Max DPI · 20,000 | Controls · Surface calibration · Sensitivity · Tracking calibration | Onboard · 5 profile slots | Sensitivity · Selectable DPI stages | Orientation · Left and right hand modes"
+0x007B,123,Viper Ultimate,Receiver,0x007A,0x007A,,Chroma RGB | LED brightness,Adjustable polling rate,Battery level | Low-battery warning threshold | Sleep after inactivity,,0,0,,"Type · Mouse | Interface · 0 | Max DPI · 20,000 | Sensitivity · Selectable DPI stages | Orientation · Left and right hand modes"
+0x007C,124,Deathadder V2 Pro,Product,0x007C,0x007D | 0x008E,,Chroma RGB | LED brightness | Lighting grid · 1 × 1,Profile polling rate,Battery level | Low-battery warning threshold | Sleep after inactivity,,1,12,Synapse 4 / Dual dongle,"Type · Mouse | Interface · 0 | Max DPI · 20,000 | Controls · Surface calibration · Sensitivity · Tracking calibration · Multi-device pairing | Onboard · 5 profile slots | Sensitivity · Selectable DPI stages"
+0x007D,125,Deathadder V2 Pro,Receiver,0x007C,0x007C | 0x008E,,Chroma RGB | LED brightness,Profile polling rate,Battery level | Low-battery warning threshold | Sleep after inactivity,,1,18,,"Type · Mouse | Interface · 0 | Max DPI · 20,000 | Sensitivity · Selectable DPI stages"
+0x007E,126,Mouse Dock Chroma,Product,0x007E,,,Chroma RGB | Lighting grid · 1 × 1,,,,0,0,Synapse 4,Type · Accessory | Interface · 0
+0x0080,128,Pro Click,Product,0x0080,0x0076 | 0x0077,Yes,,Adjustable polling rate,Battery level | Low-battery warning threshold | Sleep after inactivity,,0,0,Synapse 4,"Type · Mouse | Interface · 0 | Max DPI · 16,000 | Controls · Sensitivity | Onboard · 1 profile slot | Sensitivity · Selectable DPI stages"
+0x0082,130,Basilisk X HyperSpeed,BLE,0x0083,0x0083,Yes,,,,,1,8,,Type · Mouse
+0x0083,131,Basilisk X HyperSpeed,Product / receiver,0x0083,0x0082,Yes,,Adjustable polling rate,Battery level | Low-battery warning threshold | Sleep after inactivity,,1,15,Synapse 4,"Type · Mouse | Interface · 0 | Max DPI · 16,000 | Controls · Surface calibration · Sensitivity · Tracking calibration | Onboard · 1 profile slot | Sensitivity · Selectable DPI stages"
+0x0084,132,Deathadder V2,Product,0x0084,,,Chroma RGB | LED brightness | Lighting grid · 1 × 2,Profile polling rate,,,0,0,Synapse 4,"Type · Mouse | Interface · 0 | Max DPI · 20,000 | Controls · Surface calibration · Sensitivity · Tracking calibration | Onboard · 5 profile slots | Sensitivity · Selectable DPI stages"
+0x0085,133,Basilisk V2,Product,0x0085,,,Chroma RGB | LED brightness | Lighting grid · 1 × 2,Profile polling rate,,,0,0,Synapse 4,"Type · Mouse | Interface · 0 | Max DPI · 20,000 | Controls · Surface calibration · Sensitivity · Tracking calibration | Onboard · 5 profile slots | Sensitivity · Selectable DPI stages"
+0x0086,134,Basilisk Ultimate,Product,0x0086,0x0088,,Chroma RGB | LED brightness | Lighting grid · 1 × 14,Adjustable polling rate,Battery level | Low-battery warning threshold | Sleep after inactivity,,0,0,Synapse 4,"Type · Mouse | Interface · 0 | Max DPI · 20,000 | Controls · Surface calibration · Sensitivity · Tracking calibration | Onboard · 5 profile slots | Sensitivity · Selectable DPI stages"
+0x0088,136,Basilisk Ultimate,Receiver,0x0086,0x0086,,Chroma RGB | LED brightness,Adjustable polling rate,Battery level | Low-battery warning threshold | Sleep after inactivity,,0,0,,"Type · Mouse | Interface · 0 | Max DPI · 20,000 | Sensitivity · Selectable DPI stages"
+0x008A,138,Viper Mini,Product,0x008A,,,Chroma RGB | LED brightness | Lighting grid · 1 × 1,Adjustable polling rate,,,0,0,Synapse 4,"Type · Mouse | Interface · 0 | Max DPI · 8,500 | Controls · Surface calibration · Sensitivity | Onboard · 1 profile slot | Sensitivity · Selectable DPI stages"
+0x008C,140,Deathadder V2 Mini,Product,0x008C,,,Chroma RGB | LED brightness | Lighting grid · 1 × 1,Adjustable polling rate,,,0,0,Synapse 4,"Type · Mouse | Interface · 0 | Max DPI · 8,500 | Controls · Surface calibration · Sensitivity | Onboard · 1 profile slot | Sensitivity · Selectable DPI stages"
+0x008D,141,Naga Left-Handed Edition,Product,0x008D,,,Chroma RGB | LED brightness | Lighting grid · 1 × 3,Profile polling rate,,,0,0,Synapse 4,"Type · Mouse | Interface · 0 | Max DPI · 20,000 | Controls · Surface calibration · Sensitivity · Tracking calibration | Onboard · 5 profile slots | Sensitivity · Selectable DPI stages"
+0x008E,142,Deathadder V2 Pro,BLE,0x007C,0x007C | 0x007D,,,,,,1,8,,Type · Mouse
+0x008F,143,Naga Pro,Product,0x008F,0x0090 | 0x0092,,Chroma RGB | LED brightness | Lighting grid · 1 × 3,Profile polling rate,Battery level | Low-battery warning threshold | Sleep after inactivity,,1,15,Synapse 4 / Dual dongle,"Type · Mouse | Interface · 0 | Max DPI · 20,000 | Controls · Surface calibration · Sensitivity · Tracking calibration · Multi-device pairing | Onboard · 5 profile slots | Sensitivity · Selectable DPI stages"
+0x0090,144,Naga Pro,Receiver,0x008F,0x008F | 0x0092,,Chroma RGB | LED brightness,Profile polling rate,Battery level | Low-battery warning threshold | Sleep after inactivity,,1,21,,"Type · Mouse | Interface · 0 | Max DPI · 20,000 | Sensitivity · Selectable DPI stages"
+0x0091,145,Viper 8Khz,Product,0x0091,,,Chroma RGB | LED brightness | Lighting grid · 1 × 1,"Up to 8,000 Hz · device and firmware dependent",,,0,0,Synapse 4,"Type · Mouse | Interface · 0 | Max DPI · 20,000 | Controls · Surface calibration · Sensitivity · Tracking calibration | Onboard · 5 profile slots | Sensitivity · Selectable DPI stages | Orientation · Left and right hand modes"
+0x0092,146,Naga Pro,BLE,0x008F,0x008F | 0x0090,,,,,,1,8,,Type · Mouse
+0x0093,147,Naga Classic Edition,Product,0x0093,,,Chroma RGB | Lighting grid · 1 × 3,Adjustable polling rate,,,0,0,Synapse 4,"Type · Mouse | Interface · 0 | Max DPI · 16,000 | Controls · Surface calibration · Sensitivity | Onboard · 5 profile slots | Sensitivity · Selectable DPI stages"
+0x0094,148,Orochi V2,Product / receiver,0x0094,0x0095,Yes,,Adjustable polling rate,Battery level | Low-battery warning threshold | Sleep after inactivity,,1,21,Synapse 4 / Dual dongle,"Type · Mouse | Interface · 0 | Max DPI · 18,000 | Controls · Surface calibration · Sensitivity · Tracking calibration · Multi-device pairing | Onboard · 1 profile slot | Sensitivity · Selectable DPI stages"
+0x0095,149,Orochi V2,BLE,0x0094,0x0094,Yes,,,,,1,8,,Type · Mouse
+0x0096,150,Naga X,Product,0x0096,,,Chroma RGB | LED brightness | Lighting grid · 1 × 2,Adjustable polling rate,,,0,0,Synapse 4,"Type · Mouse | Interface · 3 | Max DPI · 18,000 | Controls · Surface calibration · Sensitivity | Onboard · 1 profile slot | Sensitivity · Selectable DPI stages"
+0x0098,152,DeathAdder Essential,Product,0x0098,,Yes,LED brightness,Adjustable polling rate,,,0,0,Synapse 4,"Type · Mouse | Interface · 0 | Max DPI · 6,400 | Controls · Sensitivity | Onboard · 1 profile slot | Sensitivity · Selectable DPI stages"
+0x0099,153,Basilisk V3,Product,0x0099,,,Chroma RGB | LED brightness | Lighting grid · 1 × 11 | 11 lighting zones,Profile polling rate,,,1,18,Synapse 4,"Type · Mouse | Interface · 3 | Max DPI · 26,000 | Controls · Surface calibration · Sensitivity · Tracking calibration · Scroll wheel | Onboard · 5 profile slots | Sensitivity · Selectable DPI stages"
+0x009A,154,Pro Click Mini,Product / receiver,0x009A,0x009B,Yes,,Profile polling rate,Battery level | Low-battery warning threshold | Sleep after inactivity,,1,21,Synapse 4 / Dual dongle,"Type · Mouse | Interface · 0 | Max DPI · 12,000 | Controls · Sensitivity | Onboard · 1 profile slot | Sensitivity · Selectable DPI stages"
+0x009B,155,Pro Click Mini,BLE,0x009A,0x009A,Yes,,,,,1,8,,Type · Mouse
+0x009C,156,DeathAdder V2 X Hyperspeed,Product / receiver,0x009C,0x009D,Yes,,Adjustable polling rate,Battery level | Low-battery warning threshold | Sleep after inactivity,,1,7,Synapse 4 / Dual dongle,"Type · Mouse | Interface · 0 | Max DPI · 14,000 | Controls · Surface calibration · Sensitivity · Multi-device pairing | Onboard · 1 profile slot | Sensitivity · Selectable DPI stages"
+0x009D,157,DeathAdder V2 X Hyperspeed,BLE,0x009C,0x009C,Yes,,,,,1,3,,Type · Mouse
+0x009E,158,Viper Mini Signature Edition,Product,0x009E,0x009F,Yes,,"Up to 1,000 Hz · device and firmware dependent",Battery level | Low-battery warning threshold | Sleep after inactivity,,0,0,Synapse 4,"Type · Mouse | Interface · 0 | Max DPI · 30,000 | Controls · Surface calibration · Sensitivity · Tracking calibration | Onboard · 1 profile slot | Sensitivity · Selectable DPI stages"
+0x009F,159,Viper Mini Signature Edition,Receiver,0x009E,0x009E,Yes,Receiver indicator,"Up to 8,000 Hz · device and firmware dependent",Battery level | Low-battery warning threshold | Sleep after inactivity,,0,0,,"Type · Mouse | Interface · 0 | Max DPI · 30,000 | Sensitivity · Selectable DPI stages"
+0x00A1,161,Deathadder V2 Lite,Product,0x00A1,,,Chroma RGB | LED brightness | Lighting grid · 1 × 1,Adjustable polling rate,,,0,0,Synapse 4,"Type · Mouse | Interface · 0 | Max DPI · 8,500 | Controls · Surface calibration · Sensitivity | Onboard · 1 profile slot | Sensitivity · Selectable DPI stages"
+0x00A3,163,Cobra,Product,0x00A3,,,Chroma RGB | LED brightness | Lighting grid · 1 × 1,Adjustable polling rate,,,0,0,Synapse 4,"Type · Mouse | Interface · 0 | Max DPI · 8,500 | Controls · Surface calibration · Sensitivity | Onboard · 1 profile slot | Sensitivity · Selectable DPI stages"
+0x00A4,164,Mouse Dock Pro,Product,0x00A4,,,Chroma RGB | Lighting grid · 1 × 8,,,,1,7,Synapse 4 / Dual dongle,Type · Accessory | Interface · 0
+0x00A5,165,Viper V2 Pro,Product,0x00A5,0x00A6,Yes,,Adjustable polling rate,Battery level | Low-battery warning threshold | Sleep after inactivity,,1,5,Synapse 4 / Dual dongle,"Type · Mouse | Interface · 0 | Max DPI · 30,000 | Controls · Surface calibration · Sensitivity · Tracking calibration · Multi-device pairing | Onboard · 1 profile slot | Sensitivity · Selectable DPI stages"
+0x00A6,166,Viper V2 Pro,Receiver,0x00A5,0x00A5,Yes,,Adjustable polling rate,Battery level | Low-battery warning threshold | Sleep after inactivity,,1,7,,"Type · Mouse | Interface · 0 | Max DPI · 30,000 | Sensitivity · Selectable DPI stages"
+0x00A7,167,Naga V2 Pro,Product,0x00A7,0x00A8 | 0x00A9,,Chroma RGB | LED brightness | Lighting grid · 1 × 2,Profile polling rate,Battery level | Low-battery warning threshold | Sleep after inactivity,,1,5,Synapse 4 / Dual dongle,"Type · Mouse | Interface · 0 | Max DPI · 30,000 | Controls · Surface calibration · Sensitivity · Tracking calibration · Multi-device pairing | Onboard · 5 profile slots | Settings · Scrolling | Sensitivity · Selectable DPI stages"
+0x00A8,168,Naga V2 Pro,Receiver,0x00A7,0x00A7 | 0x00A9,,Chroma RGB | LED brightness,Profile polling rate,Battery level | Low-battery warning threshold | Sleep after inactivity,,1,7,,"Type · Mouse | Interface · 0 | Max DPI · 30,000 | Sensitivity · Selectable DPI stages"
+0x00A9,169,Naga V2 Pro,BLE,0x00A7,0x00A7 | 0x00A8,,,,,,1,3,,Type · Mouse
+0x00AA,170,Basilisk V3 Pro,Wired,0x00AA,0x00AB | 0x00AC,,"Chroma RGB | LED brightness | Lighting grid · 1 × 13 | Wheel, logo and underglow · 13 positions | Windows Dynamic Lighting | Profile controls · brightness, quick effect and lighting shutoff on idle or display off",Profile polling rate | Wired setting · independent of wireless polling,Battery level | Low-battery warning threshold | Sleep after inactivity | Profile power settings shared by cable and receiver,,1,5,Synapse 4 / Dual dongle,"Type · Mouse | Interface · 0 | Max DPI · 30,000 | Controls · Surface calibration · Sensitivity · Tracking calibration · Scroll wheel · Multi-device pairing | Onboard · 5 profile slots | Sensitivity · Selectable DPI stages"
+0x00AB,171,Basilisk V3 Pro,Receiver,0x00AA,0x00AA | 0x00AC,,"Chroma RGB | LED brightness | Wheel, logo and underglow · 13 positions | Windows Dynamic Lighting","Profile polling rate | Wireless setting · independent of wired polling | Up to 8,000 Hz requires compatible firmware and a Mouse Dock Pro or HyperPolling Wireless Dongle",Battery level | Low-battery warning threshold | Sleep after inactivity | Profile power settings shared by cable and receiver,,1,7,,"Type · Mouse | Interface · 0 | Max DPI · 30,000 | Sensitivity · Selectable DPI stages | Wheel · Scroll wheel controls"
+0x00AC,172,Basilisk V3 Pro,BLE,0x00AA,0x00AA | 0x00AB,,,,,The Bluetooth driver identifies this connection. Cable and receiver settings are recorded separately.,1,3,,Type · Mouse
+0x00AF,175,Cobra Pro,Product,0x00AF,0x00B0 | 0x00B1,,Chroma RGB | LED brightness | Lighting grid · 1 × 11,Profile polling rate,Battery level | Low-battery warning threshold | Sleep after inactivity,,1,5,Synapse 4 / Dual dongle,"Type · Mouse | Interface · 0 | Max DPI · 30,000 | Controls · Surface calibration · Sensitivity · Tracking calibration · Multi-device pairing | Display · Automatic dimming | Onboard · 5 profile slots | Sensitivity · Selectable DPI stages"
+0x00B0,176,Cobra Pro,Receiver,0x00AF,0x00AF | 0x00B1,,Chroma RGB | LED brightness,Profile polling rate,Battery level | Low-battery warning threshold | Sleep after inactivity,,1,7,,"Type · Mouse | Interface · 0 | Max DPI · 30,000 | Sensitivity · Selectable DPI stages"
+0x00B1,177,Cobra Pro,BLE,0x00AF,0x00AF | 0x00B0,,,,,,1,3,,Type · Mouse
+0x00B2,178,DeathAdder V3,Product,0x00B2,,Yes,,"Up to 8,000 Hz · device and firmware dependent",,,0,0,Synapse 4,"Type · Mouse | Interface · 0 | Max DPI · 30,000 | Controls · Surface calibration · Sensitivity · Tracking calibration | Onboard · 5 profile slots | Sensitivity · Selectable DPI stages"
+0x00B3,179,HyperPolling Wireless Dongle,Dongle,0x00B3,,Yes,Receiver indicator,"Up to 8,000 Hz with compatible hardware and firmware",,,2,12,Synapse 4 / Dual dongle,Type · Accessory | Interface · 0
+0x00B4,180,Naga V2 HyperSpeed,HyperSpeed,0x00B4,0x00B5,Yes,,Profile polling rate,Battery level | Low-battery warning threshold | Sleep after inactivity | HyperSpeed · up to 250 hours of battery life,Battery life is a rated maximum.,1,7,Synapse 4 / Dual dongle,"Type · Mouse | Interface · 0 | Max DPI · 30,000 | Controls · Surface calibration · Sensitivity · Tracking calibration · Multi-device pairing | Onboard · 1 profile slot | Sensitivity · Selectable DPI stages"
+0x00B5,181,Naga V2 HyperSpeed,BLE,0x00B4,0x00B4,Yes,,,Bluetooth · up to 400 hours of battery life,Windows lists this connection under BTHLEDEVICE and HID. The HyperSpeed connection uses 00B4. Battery life is a rated maximum.,1,3,,Type · Mouse
+0x00B6,182,Deathadder V3 Pro,Product,0x00B6,0x00B7,Yes,,Profile polling rate,Battery level | Low-battery warning threshold | Sleep after inactivity,,1,5,Synapse 4 / Dual dongle,"Type · Mouse | Interface · 0 | Max DPI · 30,000 | Controls · Surface calibration · Sensitivity · Tracking calibration · Multi-device pairing | Onboard · 1 profile slot | Sensitivity · Selectable DPI stages"
+0x00B7,183,Deathadder V3 Pro,Receiver,0x00B6,0x00B6,Yes,,Profile polling rate,Battery level | Low-battery warning threshold | Sleep after inactivity,,1,7,,"Type · Mouse | Interface · 0 | Max DPI · 30,000 | Sensitivity · Selectable DPI stages"
+0x00B8,184,Viper V3 HyperSpeed,Product / receiver,0x00B8,,Yes,,Profile polling rate,Battery level | Low-battery warning threshold | Sleep after inactivity,,2,14,Synapse 4 / Dual dongle,"Type · Mouse | Interface · 0 | Max DPI · 30,000 | Controls · Surface calibration · Sensitivity · Tracking calibration · Multi-device pairing | Onboard · 1 profile slot | Sensitivity · Selectable DPI stages"
+0x00B9,185,Basilisk V3 X HyperSpeed,Product / receiver,0x00B9,0x00BA,,Chroma RGB | LED brightness | Lighting grid · 1 × 1,Adjustable polling rate,Battery level | Low-battery warning threshold | Sleep after inactivity,,1,7,Synapse 4 / Dual dongle,"Type · Mouse | Interface · 0 | Max DPI · 18,000 | Controls · Surface calibration · Sensitivity · Tracking calibration · Multi-device pairing | Onboard · 1 profile slot | Sensitivity · Selectable DPI stages"
+0x00BA,186,Basilisk V3 X HyperSpeed,BLE,0x00B9,0x00B9,,,,,,1,3,,Type · Mouse
+0x00BE,190,DeathAdder V4 Pro,Product,0x00BE,0x00BF,Yes,,"Up to 8,000 Hz · device and firmware dependent",Battery level | Low-battery warning threshold | Sleep after inactivity,,1,5,Synapse 4 / Dual dongle,"Type · Mouse | Interface · 0 | Max DPI · 45,000 | Controls · Surface calibration · Sensitivity · Tracking calibration · Rotation · Dynamic sensitivity | Onboard · 1 profile slot | Sensitivity · Selectable DPI stages"
+0x00BF,191,DeathAdder V4 Pro,Receiver,0x00BE,0x00BE,Yes,Receiver indicator,"Up to 8,000 Hz · device and firmware dependent",Battery level | Low-battery warning threshold | Sleep after inactivity,,1,7,,"Type · Mouse | Interface · 0 | Max DPI · 45,000 | Sensitivity · Selectable DPI stages"
+0x00C0,192,Viper V3 Pro,Product,0x00C0,0x00C1,Yes,,Profile polling rate,Battery level | Low-battery warning threshold | Sleep after inactivity,,2,10,Synapse 4 / Dual dongle,"Type · Mouse | Interface · 0 | Max DPI · 35,000 | Controls · Surface calibration · Sensitivity · Tracking calibration · Rotation · Dynamic sensitivity | Onboard · 1 profile slot | Sensitivity · Selectable DPI stages"
+0x00C1,193,Viper V3 Pro,Receiver,0x00C0,0x00C0,Yes,Receiver indicator,"Up to 8,000 Hz · device and firmware dependent",Battery level | Low-battery warning threshold | Sleep after inactivity,,3,21,,"Type · Mouse | Interface · 0 | Max DPI · 35,000 | Sensitivity · Selectable DPI stages"
+0x00C2,194,Deathadder V3 Pro Hyperpolling Technology,Product,0x00C2,0x00C3,Yes,,Profile polling rate,Battery level | Low-battery warning threshold | Sleep after inactivity,,0,0,Synapse 4,"Type · Mouse | Interface · 0 | Max DPI · 30,000 | Controls · Surface calibration · Sensitivity · Tracking calibration | Onboard · 1 profile slot | Sensitivity · Selectable DPI stages"
+0x00C3,195,Deathadder V3 Pro Hyperpolling Technology,Receiver,0x00C2,0x00C2,Yes,Receiver indicator,"Up to 8,000 Hz · device and firmware dependent",Battery level | Low-battery warning threshold | Sleep after inactivity,,0,0,,"Type · Mouse | Interface · 0 | Max DPI · 30,000 | Sensitivity · Selectable DPI stages"
+0x00C4,196,DeathAdder V3 HyperSpeed,Product,0x00C4,0x00C5,Yes,,Profile polling rate,Battery level | Low-battery warning threshold | Sleep after inactivity,,1,4,Synapse 4 / Dual dongle,"Type · Mouse | Interface · 0 | Max DPI · 26,000 | Controls · Surface calibration · Sensitivity · Tracking calibration · Multi-device pairing · Rotation · Dynamic sensitivity | Onboard · 1 profile slot | Sensitivity · Selectable DPI stages"
+0x00C5,197,DeathAdder V3 HyperSpeed,Receiver,0x00C4,0x00C4,Yes,,Profile polling rate,Battery level | Low-battery warning threshold | Sleep after inactivity,,1,7,,"Type · Mouse | Interface · 0 | Max DPI · 26,000 | Sensitivity · Selectable DPI stages"
+0x00C7,199,Pro Click V2 Vertical Edition,Product,0x00C7,0x00C8 | 0x00C9,,Chroma RGB | LED brightness | Lighting grid · 1 × 18,Adjustable polling rate,Battery level | Low-battery warning threshold | Sleep after inactivity,,0,0,Synapse 4,"Type · Mouse | Interface · 0 | Max DPI · 30,000 | Controls · Sensitivity | Display · Automatic dimming | Onboard · 1 profile slot | Sensitivity · Selectable DPI stages"
+0x00C8,200,Pro Click V2 Vertical Edition,Receiver,0x00C7,0x00C7 | 0x00C9,,Chroma RGB | LED brightness,Adjustable polling rate,Battery level | Low-battery warning threshold | Sleep after inactivity,,0,0,,"Type · Mouse | Interface · 0 | Max DPI · 30,000 | Sensitivity · Selectable DPI stages"
+0x00C9,201,Pro Click V2 Vertical Edition,BLE,0x00C7,0x00C7 | 0x00C8,,,,,,0,0,,Type · Mouse
+0x00CB,203,Basilisk V3 35K,Product,0x00CB,,,Chroma RGB | LED brightness | Lighting grid · 1 × 11,Profile polling rate,,,0,0,Synapse 4,"Type · Mouse | Interface · 3 | Max DPI · 35,000 | Controls · Surface calibration · Sensitivity · Tracking calibration · Scroll wheel | Onboard · 5 profile slots | Sensitivity · Selectable DPI stages"
+0x00CC,204,Basilisk V3 Pro 35K,Product,0x00CC,0x00CD | 0x00CE,,Chroma RGB | LED brightness | Lighting grid · 1 × 13,Profile polling rate,Battery level | Low-battery warning threshold | Sleep after inactivity,,2,10,Synapse 4 / Dual dongle,"Type · Mouse | Interface · 0 | Max DPI · 35,000 | Controls · Surface calibration · Sensitivity · Tracking calibration · Scroll wheel · Multi-device pairing | Display · Automatic dimming | Onboard · 5 profile slots | Sensitivity · Selectable DPI stages"
+0x00CD,205,Basilisk V3 Pro 35K,Receiver,0x00CC,0x00CC | 0x00CE,,Chroma RGB | LED brightness,Profile polling rate,Battery level | Low-battery warning threshold | Sleep after inactivity,,2,14,,"Type · Mouse | Interface · 0 | Max DPI · 35,000 | Sensitivity · Selectable DPI stages | Wheel · Scroll wheel controls"
+0x00CE,206,Basilisk V3 Pro 35K,BLE,0x00CC,0x00CC | 0x00CD,,,,,,2,6,,Type · Mouse
+0x00CF,207,HyperFlux V2 Hard Edition,Product,0x00CF,,Yes,,,Model controls · battery health management,,1,7,Synapse 4 / Dual dongle,Type · Mouse pad | Interface · 0 | Controls · Multi-device pairing
+0x00D0,208,Pro Click V2,Product,0x00D0,0x00D1 | 0x00D2,,Chroma RGB | LED brightness | Lighting grid · 1 × 14,Adjustable polling rate,Battery level | Low-battery warning threshold | Sleep after inactivity,,0,0,Synapse 4,"Type · Mouse | Interface · 0 | Max DPI · 30,000 | Controls · Sensitivity | Display · Automatic dimming | Onboard · 1 profile slot | Sensitivity · Selectable DPI stages"
+0x00D1,209,Pro Click V2,Receiver,0x00D0,0x00D0 | 0x00D2,,Chroma RGB | LED brightness,Adjustable polling rate,Battery level | Low-battery warning threshold | Sleep after inactivity,,0,0,,"Type · Mouse | Interface · 0 | Max DPI · 30,000 | Sensitivity · Selectable DPI stages"
+0x00D2,210,Pro Click V2,BLE,0x00D0,0x00D0 | 0x00D1,,,,,,0,0,,Type · Mouse
+0x00D3,211,Basilisk Mobile,Product,0x00D3,0x00D4 | 0x00D5,,Chroma RGB | Lighting grid · 1 × 2,Adjustable polling rate,Battery level | Low-battery warning threshold | Sleep after inactivity,,2,10,Synapse 4 / Dual dongle,"Type · Mouse | Interface · 0 | Max DPI · 18,000 | Controls · Sensitivity · Multi-device pairing | Display · Automatic dimming | Onboard · 1 profile slot | Sensitivity · Selectable DPI stages"
+0x00D4,212,Basilisk Mobile,Receiver,0x00D3,0x00D3 | 0x00D5,,Chroma RGB,Adjustable polling rate,Battery level | Low-battery warning threshold | Sleep after inactivity,,2,14,,"Type · Mouse | Interface · 0 | Max DPI · 18,000 | Sensitivity · Selectable DPI stages"
+0x00D5,213,Basilisk Mobile,BLE,0x00D3,0x00D3 | 0x00D4,,,,,,2,6,,Type · Mouse
+0x00D6,214,Basilisk V3 Pro 35K Phantom Green Edition,Product,0x00D6,0x00D7 | 0x00D8,,Chroma RGB | LED brightness | Lighting grid · 1 × 13,Profile polling rate,Battery level | Low-battery warning threshold | Sleep after inactivity,,1,5,Synapse 4 / Dual dongle,"Type · Mouse | Interface · 0 | Max DPI · 35,000 | Controls · Surface calibration · Sensitivity · Tracking calibration · Scroll wheel · Multi-device pairing | Display · Automatic dimming | Onboard · 5 profile slots | Sensitivity · Selectable DPI stages"
+0x00D7,215,Basilisk V3 Pro 35K Phantom Green Edition,Receiver,0x00D6,0x00D6 | 0x00D8,,Chroma RGB | LED brightness,Profile polling rate,Battery level | Low-battery warning threshold | Sleep after inactivity,,1,7,,"Type · Mouse | Interface · 0 | Max DPI · 35,000 | Sensitivity · Selectable DPI stages | Wheel · Scroll wheel controls"
+0x00D8,216,Basilisk V3 Pro 35K Phantom Green Edition,BLE,0x00D6,0x00D6 | 0x00D7,,,,,,1,3,,Type · Mouse
+0x00DA,218,Cobra HyperSpeed,Product,0x00DA,0x00DB | 0x00DC,,Chroma RGB | LED brightness | Lighting grid · 1 × 4,Profile polling rate,Battery level | Low-battery warning threshold | Sleep after inactivity,,2,10,Synapse 4 / Dual dongle,"Type · Mouse | Interface · 0 | Max DPI · 26,000 | Controls · Surface calibration · Sensitivity · Tracking calibration · Multi-device pairing | Display · Automatic dimming | Onboard · 5 profile slots | Sensitivity · Selectable DPI stages"
+0x00DB,219,Cobra HyperSpeed,Receiver,0x00DA,0x00DA | 0x00DC,,Chroma RGB | LED brightness,Profile polling rate,Battery level | Low-battery warning threshold | Sleep after inactivity,,2,14,,"Type · Mouse | Interface · 0 | Max DPI · 26,000 | Sensitivity · Selectable DPI stages"
+0x00DC,220,Cobra HyperSpeed,BLE,0x00DA,0x00DA | 0x00DB,,,,,,2,6,,Type · Mouse
+0x00DD,221,Boomslang 20th Anniversary Edition,Product / receiver,0x00DD,,,Chroma RGB | Lighting grid · 1 × 17,"Up to 8,000 Hz · device and firmware dependent",Battery level | Low-battery warning threshold | Sleep after inactivity,,0,0,Synapse 4,"Type · Mouse | Interface · 3 | Max DPI · 45,000 | Controls · Surface calibration · Sensitivity · Tracking calibration | Display · Automatic dimming | Onboard · 1 profile slot | Sensitivity · Selectable DPI stages | Orientation · Left and right hand modes"
+0x00DE,222,Viper V3 Pro SE,Product,0x00DE,0x00DF,,,Adjustable polling rate,Battery level | Low-battery warning threshold | Sleep after inactivity,,5,25,Synapse 4 / Dual dongle,"Type · Mouse | Interface · 0 | Max DPI · 35,000 | Controls · Surface calibration · Sensitivity · Tracking calibration · Multi-device pairing · Rotation · Dynamic sensitivity | Onboard · 1 profile slot | Sensitivity · Selectable DPI stages"
+0x00DF,223,Viper V3 Pro SE,Receiver,0x00DE,0x00DE,,,Adjustable polling rate,Battery level | Low-battery warning threshold | Sleep after inactivity,,4,28,,"Type · Mouse | Interface · 0 | Max DPI · 35,000 | Sensitivity · Selectable DPI stages"
+0x00E0,224,Orochi V2,Product / receiver,0x00E0,0x00E1,Yes,,Adjustable polling rate,Battery level | Low-battery warning threshold | Sleep after inactivity,,0,0,Synapse 4,"Type · Mouse | Interface · 0 | Max DPI · 18,000 | Controls · Sensitivity | Onboard · 1 profile slot | Sensitivity · Selectable DPI stages"
+0x00E1,225,Orochi V2,BLE,0x00E0,0x00E0,Yes,,,,,0,0,,Type · Mouse
+0x00E2,226,Basilisk V4 Pro,Product,0x00E2,0x00E3 | 0x00E4,,Chroma RGB | Lighting grid · 1 × 7,"Up to 8,000 Hz · device and firmware dependent",Battery level | Low-battery warning threshold | Sleep after inactivity,,4,20,Synapse 4 / Dual dongle,"Type · Mouse | Interface · 3 | Max DPI · 50,000 | Controls · Surface calibration · Sensitivity · Tracking calibration · Scroll wheel · Multi-device pairing · Rotation · Dynamic sensitivity | Display · Automatic dimming | Onboard · 5 profile slots | Sensitivity · Selectable DPI stages"
+0x00E3,227,Basilisk V4 Pro,Receiver,0x00E2,0x00E2 | 0x00E4,,Chroma RGB,"Up to 8,000 Hz · device and firmware dependent",Battery level | Low-battery warning threshold | Sleep after inactivity,,4,28,,"Type · Mouse | Interface · 3 | Max DPI · 50,000 | Sensitivity · Selectable DPI stages | Wheel · Scroll wheel controls"
+0x00E4,228,Basilisk V4 Pro,BLE,0x00E2,0x00E2 | 0x00E3,,,,,,4,12,,Type · Mouse
+0x00E5,229,Viper V4 Pro,Product,0x00E5,0x00E6,,,"Up to 8,000 Hz · device and firmware dependent",Battery level | Low-battery warning threshold | Sleep after inactivity,,0,0,Synapse 4,"Type · Mouse | Interface · 3 | Max DPI · 50,000 | Controls · Surface calibration · Sensitivity · Tracking calibration · Rotation · Dynamic sensitivity | Onboard · 1 profile slot | Sensitivity · Selectable DPI stages"
+0x00E6,230,Viper V4 Pro,Receiver,0x00E5,0x00E5,,,"Up to 8,000 Hz · device and firmware dependent",Battery level | Low-battery warning threshold | Sleep after inactivity,,0,0,,"Type · Mouse | Interface · 3 | Max DPI · 50,000 | Sensitivity · Selectable DPI stages"
+0x00E7,231,Naga V3 Pro,Product,0x00E7,0x00E8 | 0x00E9,,Lighting grid · 1 × 3,Model controls · wired polling rate,"Model controls · wireless power saving, low power mode",,2,10,Synapse 4 / Dual dongle,Type · Mouse | Controls · Surface calibration · Sensitivity · Tracking calibration · Scroll wheel · Multi-device pairing | Display · Automatic dimming | Onboard · 5 profile slots
+0x00E8,232,Naga V3 Pro,Receiver,0x00E7,0x00E7 | 0x00E9,,,,,,2,14,,Type · Mouse
+0x00E9,233,Naga V3 Pro,BLE,0x00E7,0x00E7 | 0x00E8,,,,,,2,6,,Type · Mouse
+0x00EA,234,Basilisk V4 HyperSpeed,Receiver,0x00EB,0x00EB | 0x00EC,,Chroma RGB,Profile polling rate,Battery level | Sleep after inactivity,,1,7,,"Type · Mouse | Interface · 3 | Max DPI · 33,000 | Sensitivity · Selectable DPI stages"
+0x00EB,235,Basilisk V4 HyperSpeed,Product,0x00EB,0x00EA | 0x00EC,,Chroma RGB | Lighting grid · 1 × 1,"Up to 8,000 Hz · device and firmware dependent",Battery level | Sleep after inactivity,,1,5,Synapse 4 / Dual dongle,"Type · Mouse | Interface · 3 | Max DPI · 33,000 | Controls · Surface calibration · Sensitivity · Tracking calibration · Multi-device pairing | Display · Automatic dimming | Onboard · 5 profile slots | Sensitivity · Selectable DPI stages"
+0x00EC,236,Basilisk V4 HyperSpeed,BLE,0x00EB,0x00EA | 0x00EB,,,,,,1,3,,Type · Mouse
+0x00EF,239,DeathAdder V4 Pro Carbon Fiber Edition,Product,0x00EF,0x00F0,,,"Up to 8,000 Hz · device and firmware dependent",Battery level | Low-battery warning threshold | Sleep after inactivity,,0,0,Synapse 4,"Type · Mouse | Interface · 3 | Max DPI · 50,000 | Controls · Surface calibration · Sensitivity · Tracking calibration · Rotation · Dynamic sensitivity | Onboard · 1 profile slot | Sensitivity · Selectable DPI stages"
+0x00F0,240,DeathAdder V4 Pro Carbon Fiber Edition,Receiver,0x00EF,0x00EF,,,"Up to 8,000 Hz · device and firmware dependent",Battery level | Low-battery warning threshold | Sleep after inactivity,,0,0,,"Type · Mouse | Interface · 3 | Max DPI · 50,000 | Sensitivity · Selectable DPI stages"
+0x00F1,241,Mouse Dock V2 Pro,Product / receiver,0x00F1,,,Lighting grid · 1 × 8,,,,1,7,Synapse 4 / Dual dongle,Type · Accessory | Controls · Multi-device pairing
+0x00FD,253,Unify,Shared receiver,0x00FD,,,,,,,0,0,,Type · Receiver
+0x0101,257,Copperhead,Product,0x0101,,,,,,,0,0,,"Type · Mouse | USB inputs · Right and middle buttons, wheel scrolling, back and forward"
+0x0102,258,Tarantula,Product,0x0102,,,,,,,0,0,,Type · Keyboard | Layout · Two-column navigation cluster
+0x0105,261,ProType for iPod,Product,0x0105,,,,,,,0,0,,Type · Keyboard | Layout · Two-column navigation cluster
+0x0106,262,ProType for iPod,Product,0x0106,,,,,,,0,0,,Type · Keyboard | Layout · Two-column navigation cluster
+0x0109,265,Lycosa,Product,0x0109,,,,,,,0,0,Synapse 2,Type · Keyboard | Layout · Full-size keyboard
+0x010B,267,Arctosa,Product,0x010B,,,,,,,0,0,Synapse 2,Type · Keyboard | Layout · Full-size keyboard
+0x010D,269,BlackWidow Ultimate,Product,0x010D,,,,,,,0,0,Synapse 2,Type · Keyboard | Interface · 1 | Layout · Full-size keyboard
+0x010E,270,BlackWidow,Product,0x010E,,,,,,,0,0,Synapse 2,Type · Keyboard | Interface · 1 | Layout · Full-size keyboard
+0x010F,271,Anansi,Product,0x010F,,,,,,,0,0,Synapse 2,Type · Keyboard | Interface · 2 | Layout · Full-size keyboard
+0x0110,272,Cyclosa,Product,0x0110,,,,,,,0,0,Synapse 2,Type · Keyboard | Layout · Full-size keyboard
+0x0111,273,Nostromo,Product,0x0111,,,Profile indicator,,,,0,0,Synapse 2,Type · Keypad | Interface · 1 | Layout · 14 numbered keys and a thumb key
+0x0113,275,Orbweaver,Product,0x0113,,,Profile indicator,,,,0,0,Synapse 2,Type · Keypad | Interface · 1
+0x0114,276,DeathStalker Ultimate,Product,0x0114,,,,,,,0,0,Synapse 2,Type · Keyboard
+0x0116,278,Blade,Product,0x0116,,,,,,,0,0,Synapse 2,Type · Laptop
+0x0118,280,DeathStalker,Product,0x0118,,,,,,,0,0,Synapse 2,Type · Keyboard | Interface · 1 | Layout · Full-size keyboard
+0x0119,281,DeathStalker Essential,Product,0x0119,,,,,,,0,0,Synapse 2,Type · Keyboard | Layout · Full-size keyboard
+0x011A,282,Battlefield 4 Razer BlackWidow Ultimate,Product,0x011A,,,,,,,0,0,Synapse 2,Type · Keyboard | Interface · 1
+0x011B,283,BlackWidow 2013,Product,0x011B,,,,,,,0,0,Synapse 2,Type · Keyboard | Interface · 1
+0x011C,284,BlackWidow TE 2014 Edition,Product,0x011C,,,,,,,0,0,Synapse 2,Type · Keyboard | Interface · 1
+0x011D,285,Blade 14,Product,0x011D,,,,,,,0,0,Synapse 2,Type · Laptop | Layout · Compact laptop keyboard
+0x011E,286,Edge KB,Product,0x011E,,,,,,,0,0,Synapse 2,Type · Keyboard | Layout · Dock keyboard
+0x011F,287,DeathStalker Essential Lite,Product,0x011F,,,,,,,0,0,Synapse 2,Type · Keyboard | Layout · Full-size keyboard
+0x0200,512,Reclusa,Product,0x0200,,,,,,,0,0,,Type · Keyboard | Layout · Full-size keyboard
+0x0201,513,Tartarus,Product,0x0201,,,Profile indicator,,,,0,0,Synapse 2,Type · Keypad | Interface · 1 | Layout · Three keypad rows
+0x0202,514,DeathStalker LC,Product,0x0202,,,,,,,0,0,Synapse 2,Type · Keyboard | Interface · 1 | Layout · Full-size keyboard
+0x0203,515,BlackWidow Chroma,Product,0x0203,,,"Model controls · brightness, effects, automatic shutoff",,,,0,0,Synapse 4,Type · Keyboard | Interface · 1 / 2 | Controls · Gaming mode · Snap Tap
+0x0204,516,DeathStalker Chroma,Product,0x0204,,,,,,,0,0,Synapse 2,Type · Keyboard | Interface · 1 | Layout · Full-size keyboard
+0x0205,517,Blade Stealth,Product,0x0205,,,Logo lighting,,,,0,0,Synapse 2,Type · Laptop | Interface · 1 | Layout · Compact laptop keyboard
+0x0206,518,Turret Keyboard,BLE,0x0206,0x004A,,,,,,0,0,Synapse 2,Type · Keyboard | Connection · Bluetooth Low Energy
+0x0207,519,Orbweaver Chroma,Product,0x0207,,,Profile indicator,,,,0,0,Synapse 2,Type · Keypad | Interface · 1
+0x0208,520,Tartarus Chroma,Product,0x0208,,,Profile indicator,,,,0,0,Synapse 2,Type · Keypad | Interface · 1 | Layout · Three keypad rows
+0x0209,521,BlackWidow TE Chroma,Product,0x0209,,,"Model controls · brightness, effects, automatic shutoff",,,,0,0,Synapse 4,Type · Keyboard | Interface · 1 / 2 | Controls · Gaming mode · Snap Tap
+0x020D,525,Cynosa Pro,Product,0x020D,,,,,,,0,0,Synapse 2,Type · Keyboard | Layout · Full-size keyboard
+0x020E,526,Cynosa,Product,0x020E,,,,,,,0,0,Synapse 2,Type · Keyboard | Layout · Full-size keyboard
+0x020F,527,Blade 4,Product,0x020F,,,Logo lighting,,,,0,0,Synapse 2,Type · Laptop | Interface · 1 | Layout · Compact laptop keyboard
+0x0210,528,Blade Pro Chroma,Product,0x0210,,,Logo lighting,,,,0,0,Synapse 2,Type · Laptop | Interface · 1 | Layout · Full-height arrow keys
+0x0211,529,BlackWidow Chroma Overwatch,Product,0x0211,,,"Model controls · brightness, effects, automatic shutoff",,,,0,0,Synapse 4,Type · Keyboard | Interface · 1 / 2 | Controls · Gaming mode · Snap Tap
+0x0214,532,Lenovo BlackWidow Ultimate by Razer,Product,0x0214,,,,,,,0,0,Synapse 2,Type · Keyboard | Interface · 1 | Layout · Full-size keyboard
+0x0215,533,Core,Product,0x0215,,,,,,,0,0,Synapse 2,Type · Accessory | Interface · 0
+0x0216,534,BlackWidow X Chroma,Product,0x0216,,,"Model controls · brightness, effects, automatic shutoff",,,,0,0,Synapse 4,Type · Keyboard | Interface · 1 / 2 | Controls · Gaming mode · Snap Tap
+0x0217,535,BlackWidow Ultimate X,Product,0x0217,,,,,,,0,0,Synapse 2,Type · Keyboard | Interface · 1 | Layout · Full-size keyboard
+0x0218,536,BlackWidow X Ultimate SE,Product,0x0218,,,,,,,0,0,Synapse 2,Type · Keyboard
+0x0219,537,BlackWidow X,Product,0x0219,,,,,,,0,0,Synapse 2,Type · Keyboard | Layout · Full-size keyboard
+0x021A,538,BlackWidow X TE Chroma,Product,0x021A,,,,,,,0,0,Synapse 2,Type · Keyboard | Interface · 1 | Layout · Tenkeyless
+0x021B,539,BlackWidow TE X,Product,0x021B,,,,,,,0,0,Synapse 2,Type · Keyboard | Layout · Tenkeyless
+0x021E,542,Ornata Chroma,Product,0x021E,,,Chroma RGB | Lighting grid · 6 × 22,,,,0,0,Synapse 4,Type · Keyboard | Interface · 1 / 2 | Controls · Gaming mode · Snap Tap
+0x021F,543,Ornata,Product,0x021F,,,,,,,0,0,Synapse 2,Type · Keyboard | Interface · 1 | Layout · Full-size keyboard
+0x0220,544,Blade Stealth 2,Product,0x0220,,,Logo lighting,,,,0,0,Synapse 2,Type · Laptop | Interface · 1 | Layout · Compact laptop keyboard
+0x0221,545,BlackWidow Chroma V2,Product,0x0221,,,"Model controls · brightness, effects, automatic shutoff",,,,0,0,Synapse 4,Type · Keyboard | Interface · 1 / 2 | Controls · Gaming mode · Snap Tap
+0x0224,548,Blade 6,Product,0x0224,,,,,,,0,0,Synapse 2,Type · Laptop | Interface · 1 | Layout · Compact laptop keyboard
+0x0225,549,Blade Pro 2 Chroma,Product,0x0225,,,Logo lighting,,,,0,0,Synapse 2,Type · Laptop | Interface · 1 | Layout · Full-height arrow keys
+0x0226,550,Huntsman Elite,Product,0x0226,,,Chroma RGB | Lighting grid · 9 × 23,,,,0,0,Synapse 4,Type · Keyboard | Interface · 1 / 2 | Controls · Gaming mode · Snap Tap | Onboard · 5 profile slots
+0x0227,551,Huntsman,Product / receiver,0x0227,,,Chroma RGB | Lighting grid · 6 × 22,,,,0,0,Synapse 4,Type · Keyboard | Interface · 1 / 2 | Controls · Gaming mode · Snap Tap | Onboard · 5 profile slots
+0x0228,552,BlackWidow Elite,Product,0x0228,,,Chroma RGB | Lighting grid · 6 × 22,,,,0,0,Synapse 4,Type · Keyboard | Interface · 1 / 2 | Controls · Gaming mode · Snap Tap | Onboard · 5 profile slots
+0x022A,554,Cynosa Chroma,Product,0x022A,,,Chroma RGB | Lighting grid · 6 × 22,,,,0,0,Synapse 4,Type · Keyboard | Interface · 1 / 2 | Controls · Gaming mode · Snap Tap
+0x022B,555,Tartarus V2,Product,0x022B,,,Chroma RGB | Profile indicator | Lighting grid · 4 × 6,,,,0,0,Synapse 4,Type · Keypad | Interface · 1 / 2 | Controls · Snap Tap
+0x022C,556,Cynosa Chroma Pro,Product,0x022C,,,Chroma RGB | Lighting grid · 7 × 23,,,,0,0,Synapse 4,Type · Keyboard | Interface · 1 / 2 | Controls · Gaming mode · Snap Tap
+0x022D,557,Blade Stealth 3,Product,0x022D,,,Logo lighting,,,,0,0,Synapse 2,Type · Laptop | Interface · 1 | Layout · Compact laptop keyboard
+0x022F,559,Blade Pro 2.5 Chroma,Product,0x022F,,,Logo lighting,,,,0,0,Synapse 2,Type · Laptop | Interface · 1 | Layout · Full-height arrow keys
+0x0232,562,Blade Stealth 4,Product,0x0232,,,Logo lighting,,,,0,0,Synapse 2,Type · Laptop | Interface · 1 | Layout · Compact laptop keyboard
+0x0233,563,Blade 15 Advanced Model,Product,0x0233,,,Chroma RGB | Logo lighting | Lighting grid · 6 × 16,,,,0,0,Synapse 4,Type · Laptop | Interface · 1 / 2 | Controls · Gaming mode · Snap Tap · Function key preference | Display · Display refresh rate | System · Performance presets
+0x0234,564,Blade Pro 17,Product,0x0234,,,Chroma RGB | Logo lighting | Lighting grid · 6 × 16,,,,0,0,Synapse 4,Type · Laptop | Interface · 1 / 2 | Controls · Gaming mode · Snap Tap · Function key preference | Display · Display refresh rate · GPU mode | System · Performance presets
+0x0235,565,BlackWidow Lite,Product,0x0235,,Yes,"Model controls · brightness, effects, automatic shutoff",,,,0,0,Synapse 4,Type · Keyboard | Interface · 1 / 2 | Controls · Snap Tap
+0x0237,567,BlackWidow Essential,Product,0x0237,,Yes,"Model controls · brightness, effects, automatic shutoff",,,,0,0,Synapse 4,Type · Keyboard | Interface · 1 / 2 | Controls · Gaming mode · Snap Tap
+0x0239,569,Blade Stealth 13 Base Model,Product,0x0239,,,"Model controls · brightness, effects, automatic shutoff",,,,0,0,Synapse 4,Type · Laptop | Interface · 1 / 2 | Controls · Gaming mode · Snap Tap · Function key preference | Display · Display refresh rate | System · Performance presets
+0x023A,570,Blade 15 Advanced Model,Product,0x023A,,,Chroma RGB | Logo lighting | Lighting grid · 6 × 16,,,,0,0,Synapse 4,Type · Laptop | Interface · 1 / 2 | Controls · Gaming mode · Snap Tap · Function key preference | Display · Display refresh rate | System · Performance presets
+0x023B,571,Blade 15 Base Model,Product,0x023B,,,Chroma RGB | Lighting grid · 1 × 16 / 6 × 16,,,,0,0,Synapse 4,Type · Laptop | Interface · 1 / 2 | Controls · Gaming mode · Snap Tap · Function key preference | Display · Display refresh rate | System · Performance presets
+0x023E,574,Turret Keyboard Xbox One Edition,Product,0x023E,0x0904,,Chroma RGB | Lighting grid · 6 × 18,,Battery level | Power timers,,0,0,Synapse 4,Type · Keyboard | Interface · 2 | Controls · Gaming mode · Snap Tap
+0x023F,575,Cynosa Lite,Product,0x023F,,,Chroma RGB | Lighting grid · 1 × 1,,,,0,0,Synapse 4,Type · Keyboard | Interface · 1 / 2 | Controls · Gaming mode · Snap Tap
+0x0240,576,Blade 15 Mercury White,Product,0x0240,,,Chroma RGB | Lighting grid · 6 × 16,,,,0,0,Synapse 4,Type · Laptop | Interface · 1 / 2 | Controls · Gaming mode · Snap Tap · Function key preference | Display · Display refresh rate | System · Performance presets
+0x0241,577,BlackWidow,Product,0x0241,,,Chroma RGB | Lighting grid · 6 × 22,,,,0,0,Synapse 4,Type · Keyboard | Interface · 1 / 2 | Controls · Gaming mode · Snap Tap | Onboard · 5 profile slots
+0x0243,579,Huntsman Tournament Edition,Product,0x0243,,,Chroma RGB | Lighting grid · 6 × 18,,,,0,0,Synapse 4,Type · Keyboard | Interface · 2 | Controls · Gaming mode · Snap Tap | Onboard · 5 profile slots
+0x0244,580,Tartarus Pro,Product,0x0244,,,Chroma RGB | Lighting grid · 1 × 21,,,,0,0,Synapse 4,Type · Keypad | Interface · 2 | Controls · Snap Tap · Rapid Trigger · Actuation point
+0x0245,581,Blade 15 Advanced Model,Product,0x0245,,,Chroma RGB | Logo lighting | Lighting grid · 6 × 16,,,,0,0,Synapse 4,Type · Laptop | Interface · 1 / 2 | Controls · Gaming mode · Snap Tap · Function key preference | Display · Display refresh rate | System · Performance presets
+0x0246,582,Blade 15 Base Model,Product,0x0246,,,Chroma RGB | Lighting grid · 1 × 16 / 6 × 16,,,,0,0,Synapse 4,Type · Laptop | Interface · 1 / 2 | Controls · Gaming mode · Snap Tap · Function key preference | Display · Display refresh rate | System · Performance presets
+0x0248,584,Pro Type,BLE,0x0249,0x0249,Yes,,,,,1,5,,Type · Keyboard
+0x0249,585,Pro Type,Product / receiver,0x0249,0x0248,Yes,"Model controls · brightness, effects, automatic shutoff, dimming",,Battery level | Power timers,,1,12,Synapse 4,Type · Keyboard | Interface · 0 | Controls · Snap Tap
+0x024A,586,Blade Stealth 13,Product,0x024A,,,Chroma RGB | Lighting grid · 1 × 16,,,,0,0,Synapse 4,Type · Laptop | Interface · 1 / 2 | Controls · Gaming mode · Snap Tap · Function key preference | Display · Display refresh rate | System · Performance presets
+0x024B,587,Blade 15 Advanced Model,Product,0x024B,,,Chroma RGB | Logo lighting | Lighting grid · 6 × 16,,,,0,0,Synapse 4,Type · Laptop | Interface · 1 / 2 | Controls · Gaming mode · Snap Tap · Function key preference | Display · Display refresh rate · GPU mode | System · Performance presets
+0x024C,588,Blade Pro 17,Product,0x024C,,,Chroma RGB | Logo lighting | Lighting grid · 6 × 16,,,,0,0,Synapse 4,Type · Laptop | Interface · 1 / 2 | Controls · Gaming mode · Snap Tap · Function key preference | Display · Display refresh rate · GPU mode | System · Performance presets
+0x024D,589,Blade 15 Studio Edition,Product,0x024D,,,Chroma RGB | Lighting grid · 6 × 16,,,,0,0,Synapse 4,Type · Laptop | Interface · 1 / 2 | Controls · Gaming mode · Snap Tap · Function key preference | Display · Display refresh rate | System · Performance presets
+0x024E,590,BlackWidow V3,Product,0x024E,,,Chroma RGB | Lighting grid · 6 × 22,,,,0,0,Synapse 4,Type · Keyboard | Interface · 3 | Controls · Gaming mode · Snap Tap | Onboard · 5 profile slots
+0x024F,591,BlackWidow X: Tenkeyless,Product / receiver,0x024F,,Yes,"Model controls · brightness, effects, automatic shutoff",,,,0,0,Synapse 4,Type · Keyboard | Interface · 2 | Controls · Gaming mode · Snap Tap
+0x0250,592,Huntsman Essential,Product / receiver,0x0250,,Yes,"Model controls · brightness, effects, automatic shutoff",,,,0,0,Synapse 4,Type · Keyboard | Interface · 2 | Controls · Gaming mode · Snap Tap
+0x0251,593,Pokémon Pikachu Limited Edition Backlit Keyboard,Product,0x0251,,Yes,"Model controls · brightness, effects, automatic shutoff",,,,0,0,Synapse 4,Type · Keyboard | Interface · 2 | Controls · Gaming mode · Snap Tap
+0x0252,594,Blade Stealth 13 Base Model,Product,0x0252,,,Chroma RGB | Lighting grid · 1 × 16,,,,0,0,Synapse 4,Type · Laptop | Interface · 1 / 2 | Controls · Gaming mode · Snap Tap · Function key preference | Display · Display refresh rate · Color profile | System · Performance presets
+0x0253,595,Blade 15 Advanced Model,Product,0x0253,,,Chroma RGB | Logo lighting | Lighting grid · 6 × 16,,,,0,0,Synapse 4,Type · Laptop | Interface · 1 / 2 | Controls · Gaming mode · Snap Tap · Function key preference | Display · Display refresh rate · Color profile · GPU mode | System · Performance presets
+0x0255,597,Blade 15 Base Model,Product,0x0255,,,Chroma RGB | Lighting grid · 1 × 16,,,,0,0,Synapse 4,Type · Laptop | Interface · 1 / 2 | Controls · Gaming mode · Snap Tap · Function key preference | Display · Display refresh rate · Color profile | System · Performance presets
+0x0256,598,Blade Pro 17,Product,0x0256,,,Chroma RGB | Logo lighting | Lighting grid · 6 × 16,,,,0,0,Synapse 4,Type · Laptop | Interface · 1 / 2 | Controls · Gaming mode · Snap Tap · Function key preference | Display · Display refresh rate · Color profile · GPU mode | System · Performance presets
+0x0257,599,Huntsman Mini,Product,0x0257,,,Chroma RGB | Lighting grid · 5 × 15,,,,0,0,Synapse 4,Type · Keyboard | Interface · 2 | Controls · Gaming mode · Snap Tap | Onboard · 5 profile slots
+0x0258,600,BlackWidow V3 Mini Hyperspeed,Product,0x0258,0x0271 | 0x0272,,Chroma RGB | Lighting grid · 5 × 16,,Battery level | Power timers,,1,15,Synapse 4 / Dual dongle,Type · Keyboard | Interface · 3 | Controls · Gaming mode · Snap Tap · Multi-device pairing | Onboard · 5 profile slots
+0x0259,601,Blade Stealth 13 Base Model,Product,0x0259,,,Chroma RGB | Lighting grid · 1 × 16,,,,0,0,Synapse 4,Type · Laptop | Interface · 1 / 2 | Controls · Gaming mode · Snap Tap · Function key preference | Display · Display refresh rate · Color profile | System · Performance presets
+0x025A,602,BlackWidow V3 Pro,Product,0x025A,0x025B | 0x025C,,Chroma RGB | Lighting grid · 6 × 22,,Battery level | Low-battery warning threshold | Power timers,,1,12,Synapse 4 / Dual dongle,Type · Keyboard | Interface · 2 | Controls · Gaming mode · Snap Tap · Multi-device pairing | Onboard · 5 profile slots
+0x025B,603,BlackWidow V3 Pro,BLE,0x025A,0x025A | 0x025C,,,,,,1,8,,Type · Keyboard
+0x025C,604,BlackWidow V3 Pro,Receiver,0x025A,0x025A | 0x025B,,Chroma RGB,,Battery level | Low-battery warning threshold | Power timers,,1,21,,Type · Keyboard | Interface · 2
+0x025D,605,Ornata V2,Product,0x025D,,,Chroma RGB | Lighting grid · 6 × 22,,,,0,0,Synapse 4,Type · Keyboard | Interface · 2 | Controls · Gaming mode · Snap Tap
+0x025E,606,Cynosa V2,Product,0x025E,,,Chroma RGB | Lighting grid · 6 × 22,,,,0,0,Synapse 4,Type · Keyboard | Interface · 1 / 2 | Controls · Gaming mode · Snap Tap
+0x0266,614,Huntsman V2 Analog,Product,0x0266,,,Chroma RGB | Lighting grid · 8 × 23,,,The archived installer has a different version from PID0266Drv_v0.1.5.0.exe. Check the exact file digest.,1,6,Synapse 4,Type · Keyboard | Interface · 3 | Controls · Gaming mode · Snap Tap · Rapid Trigger · Actuation point · Key remapping | Onboard · 5 profile slots
+0x0268,616,Blade 15 Base Model,Product,0x0268,,,Chroma RGB | Lighting grid · 1 × 16,,,,0,0,Synapse 4,Type · Laptop | Interface · 1 / 2 | Controls · Gaming mode · Snap Tap · Function key preference | Display · Display refresh rate · Color profile | System · Performance presets
+0x0269,617,Huntsman Mini,Product,0x0269,,,Chroma RGB | Lighting grid · 5 × 15,,,,0,0,Synapse 4,Type · Keyboard | Interface · 2 | Controls · Gaming mode · Snap Tap | Onboard · 5 profile slots
+0x026A,618,Book 13,Product,0x026A,,,Chroma RGB | Lighting grid · 6 × 16,,,,0,0,Synapse 4,Type · Laptop | Interface · 1 / 2 | Controls · Gaming mode · Snap Tap · Function key preference | Display · Display refresh rate · Color profile | System · Performance presets
+0x026B,619,Huntsman V2 Tenkeyless,Product,0x026B,,,Chroma RGB | Lighting grid · 6 × 17,"Up to 8,000 Hz · device and firmware dependent",,,0,0,Synapse 4,Type · Keyboard | Interface · 3 | Controls · Gaming mode · Snap Tap · Key switch settings | Onboard · 5 profile slots
+0x026C,620,Huntsman V2,Product,0x026C,,,Chroma RGB | Lighting grid · 6 × 22,"Up to 8,000 Hz · device and firmware dependent",,,0,0,Synapse 4,Type · Keyboard | Interface · 3 | Controls · Gaming mode · Snap Tap · Key switch settings | Onboard · 5 profile slots
+0x026D,621,Blade 15 Advanced Model,Product,0x026D,,,Chroma RGB | Logo lighting | Lighting grid · 6 × 16,,,,0,0,Synapse 4,Type · Laptop | Interface · 1 / 2 | Controls · Gaming mode · Snap Tap · Function key preference | Display · Display refresh rate · Color profile · GPU mode | System · Performance presets
+0x026E,622,Blade Pro 17,Product,0x026E,,,Chroma RGB | Logo lighting | Lighting grid · 6 × 16,,,,0,0,Synapse 4,Type · Laptop | Interface · 1 / 2 | Controls · Gaming mode · Snap Tap · Function key preference | Display · Display refresh rate · Color profile · GPU mode | System · Performance presets
+0x026F,623,Blade 15 Base Model,Product,0x026F,,,Chroma RGB | Lighting grid · 1 × 16,,,,0,0,Synapse 4,Type · Laptop | Interface · 1 / 2 | Controls · Gaming mode · Snap Tap · Function key preference | Display · Display refresh rate · Color profile | System · Performance presets
+0x0270,624,Blade 14,Product,0x0270,,,Chroma RGB | Logo lighting | Lighting grid · 6 × 16,,,,0,0,Synapse 4,Type · Laptop | Interface · 1 / 2 | Controls · Gaming mode · Snap Tap · Function key preference | Display · Display refresh rate · Color profile | System · Performance presets
+0x0271,625,BlackWidow V3 Mini Hyperspeed,Receiver,0x0258,0x0258 | 0x0272,,Chroma RGB,,Battery level | Power timers,,2,32,,Type · Keyboard | Interface · 3
+0x0272,626,BlackWidow V3 Mini Hyperspeed,BLE,0x0258,0x0258 | 0x0271,,,,,,1,8,,Type · Keyboard
+0x0276,630,Blade 15 Advanced Model,Product,0x0276,,,Chroma RGB | Logo lighting | Lighting grid · 6 × 16,,,,0,0,Synapse 4,Type · Laptop | Interface · 1 / 2 | Controls · Gaming mode · Snap Tap · Function key preference | Display · Display refresh rate · Color profile · GPU mode | System · Performance presets
+0x0277,631,Pro Type Ultra,Product,0x0277,0x0278 | 0x027B,Yes,"Model controls · brightness, effects, automatic shutoff, dimming",,Battery level | Power timers,,1,4,Synapse 4 / Dual dongle,Type · Keyboard | Interface · 2 | Controls · Snap Tap · Function key preference
+0x0278,632,Pro Type Ultra,BLE,0x0277,0x0277 | 0x027B,Yes,,,,,1,3,,Type · Keyboard
+0x0279,633,Blade 17,Product,0x0279,,,Chroma RGB | Logo lighting | Lighting grid · 6 × 16,,,,0,0,Synapse 4,Type · Laptop | Interface · 1 / 2 | Controls · Gaming mode · Snap Tap · Function key preference | Display · Display refresh rate · Color profile · GPU mode | System · Performance presets
+0x027A,634,Blade 15 Base Model,Product,0x027A,,,Chroma RGB | Lighting grid · 1 × 16,,,,0,0,Synapse 4,Type · Laptop | Interface · 1 / 2 | Controls · Gaming mode · Snap Tap · Function key preference | Display · Display refresh rate · Color profile · GPU mode | System · Performance presets
+0x027B,635,Pro Type Ultra,Receiver,0x0277,0x0277 | 0x0278,Yes,,,Battery level | Power timers,,1,7,,Type · Keyboard | Interface · 2
+0x0282,642,Huntsman Mini Analog,Product,0x0282,,,Chroma RGB | Lighting grid · 5 × 15,,,,0,0,Synapse 4,Type · Keyboard | Interface · 3 | Controls · Gaming mode · Snap Tap · Rapid Trigger · Actuation point · Key remapping | Onboard · 5 profile slots
+0x0287,647,BlackWidow V4,Product,0x0287,,,Chroma RGB | Lighting grid · 8 × 24,"Up to 8,000 Hz · device and firmware dependent",,,0,0,Synapse 4,Type · Keyboard | Interface · 3 | Controls · Gaming mode · Snap Tap | Onboard · 5 profile slots
+0x028A,650,Blade 15 Advanced Model,Product,0x028A,,,Chroma RGB | Logo lighting | Lighting grid · 6 × 16,,Model controls · battery health management,,0,0,Synapse 4,Type · Laptop | Interface · 1 / 2 | Controls · Gaming mode · Snap Tap · Function key preference · Trackpad | Display · Display refresh rate · Color profile · GPU mode | System · Performance presets
+0x028B,651,Blade 17,Product,0x028B,,,Chroma RGB | Logo lighting | Lighting grid · 6 × 16,,Model controls · battery health management,,0,0,Synapse 4,Type · Laptop | Interface · 1 / 2 | Controls · Gaming mode · Snap Tap · Function key preference · Trackpad | Display · Display refresh rate · Color profile · GPU mode | System · Performance presets
+0x028C,652,Blade 14,Product,0x028C,,,Chroma RGB | Logo lighting | Lighting grid · 6 × 16,,Model controls · battery health management,,0,0,Synapse 4,Type · Laptop | Interface · 1 / 2 | Controls · Gaming mode · Snap Tap · Function key preference · Trackpad | Display · Display refresh rate · Color profile · GPU mode | System · Performance presets
+0x028D,653,BlackWidow V4 Pro,Product,0x028D,,,Chroma RGB | Lighting grid · 8 × 24,"Up to 8,000 Hz · device and firmware dependent",,,0,0,Synapse 4,Type · Keyboard | Interface · 3 | Controls · Gaming mode · Snap Tap | Onboard · 5 profile slots
+0x028E,654,Cynosa Pro,Product,0x028E,,Yes,"Model controls · brightness, effects, automatic shutoff",,,,0,0,Synapse 4,Type · Keyboard | Interface · 2 | Controls · Gaming mode · Snap Tap
+0x028F,655,Ornata V3,Product,0x028F,,,Chroma RGB | Lighting grid · 1 × 10,,,,0,0,Synapse 4,Type · Keyboard | Interface · 2 | Controls · Gaming mode · Snap Tap
+0x0290,656,DeathStalker V2 Pro,Receiver,0x0292,0x0291 | 0x0292,,Chroma RGB,,Battery level | Power timers,,1,7,,Type · Keyboard | Interface · 2
+0x0291,657,DeathStalker V2 Pro,BLE,0x0292,0x0290 | 0x0292,,,,,,1,3,,Type · Keyboard
+0x0292,658,DeathStalker V2 Pro,Product,0x0292,0x0290 | 0x0291,,Chroma RGB | Lighting grid · 6 × 22,,Battery level | Power timers,,1,5,Synapse 4 / Dual dongle,Type · Keyboard | Interface · 3 | Controls · Gaming mode · Snap Tap · Multi-device pairing | Onboard · 5 profile slots
+0x0293,659,BlackWidow V4 X,Product,0x0293,,,Chroma RGB | Lighting grid · 6 × 22,,,,0,0,Synapse 4,Type · Keyboard | Interface · 2 | Controls · Gaming mode · Snap Tap
+0x0294,660,Ornata V3 X,Product,0x0294,,,Chroma RGB | Lighting grid · 1 × 1,,,,0,0,Synapse 4,Type · Keyboard | Interface · 1 / 2 | Controls · Gaming mode · Snap Tap
+0x0295,661,DeathStalker V2,Product,0x0295,,,Chroma RGB | Lighting grid · 6 × 22,,,,0,0,Synapse 4,Type · Keyboard | Interface · 3 | Controls · Gaming mode · Snap Tap | Onboard · 5 profile slots
+0x0296,662,DeathStalker V2 Pro Tenkeyless,Receiver,0x0298,0x0297 | 0x0298,,Chroma RGB,,Battery level | Power timers,,1,7,,Type · Keyboard | Interface · 2
+0x0297,663,DeathStalker V2 Pro Tenkeyless,BLE,0x0298,0x0296 | 0x0298,,,,,,1,3,,Type · Keyboard
+0x0298,664,DeathStalker V2 Pro Tenkeyless,Product,0x0298,0x0296 | 0x0297,,Chroma RGB | Lighting grid · 6 × 17,,Battery level | Power timers,,1,5,Synapse 4 / Dual dongle,Type · Keyboard | Interface · 3 | Controls · Gaming mode · Snap Tap · Multi-device pairing | Onboard · 5 profile slots
+0x029D,669,Blade 14,Product,0x029D,,,Chroma RGB | Logo lighting | Lighting grid · 6 × 16,,Model controls · battery health management,,0,0,Synapse 4,Type · Laptop | Interface · 1 / 2 | Controls · Gaming mode · Snap Tap · Function key preference · Trackpad | Display · Color profile · GPU mode · Laptop display | System · Performance presets
+0x029E,670,Blade 15,Product,0x029E,,,Chroma RGB | Logo lighting | Lighting grid · 6 × 16,,Model controls · battery health management,,0,0,Synapse 4,Type · Laptop | Interface · 1 / 2 | Controls · Gaming mode · Snap Tap · Function key preference · Trackpad | Display · Color profile · GPU mode · Laptop display | System · Performance presets
+0x029F,671,Blade 16,Product,0x029F,,,Chroma RGB | Logo lighting | Lighting grid · 6 × 16,,Model controls · battery health management,,0,0,Synapse 4,Type · Laptop | Interface · 1 / 2 | Controls · Gaming mode · Snap Tap · Function key preference · Trackpad | Display · Color profile · GPU mode · Laptop display | System · Performance presets
+0x02A0,672,Blade 18,Product,0x02A0,,,Chroma RGB | Logo lighting | Lighting grid · 6 × 16,,Model controls · battery health management,,0,0,Synapse 4,Type · Laptop | Interface · 1 / 2 | Controls · Gaming mode · Snap Tap · Function key preference · Trackpad | Display · Color profile · GPU mode · Laptop display | System · Performance presets
+0x02A1,673,Ornata V3,Product,0x02A1,,,Chroma RGB | Lighting grid · 1 × 10,,,,0,0,Synapse 4,Type · Keyboard | Interface · 2 | Controls · Gaming mode · Snap Tap
+0x02A2,674,Ornata V3 X,Product,0x02A2,,,Chroma RGB | Lighting grid · 1 × 1,,,,0,0,Synapse 4,Type · Keyboard | Interface · 1 / 2 | Controls · Gaming mode · Snap Tap
+0x02A3,675,Ornata V3 Tenkeyless,Product,0x02A3,,,Chroma RGB | Lighting grid · 1 × 8,,,,0,0,Synapse 4,Type · Keyboard | Interface · 2 | Controls · Gaming mode · Snap Tap
+0x02A5,677,BlackWidow V4 75%,Product,0x02A5,,,Chroma RGB | Lighting grid · 7 × 18,"Up to 8,000 Hz · device and firmware dependent",,,0,0,Synapse 4,Type · Keyboard | Interface · 3 | Controls · Gaming mode · Snap Tap | Onboard · 5 profile slots
+0x02A6,678,Huntsman V3 Pro,Product,0x02A6,,,Chroma RGB | Lighting grid · 6 × 22 | Chroma Studio · per-key lighting | Windows Dynamic Lighting | Reactive radiate effect,"1,000 Hz",,The edition 0 lighting manifest specifies a 6 × 22 matrix for layout 1.,2,12,Synapse 4,Type · Keyboard | Interface · 3 | Controls · Gaming mode · Snap Tap · Rapid Trigger · Continuous Rapid Trigger · Actuation point · Key remapping | Onboard · 6 profile slots
+0x02A7,679,Huntsman V3 Pro Tenkeyless,Product,0x02A7,,,Chroma RGB | Lighting grid · 6 × 22,,,,0,0,Synapse 4,Type · Keyboard | Interface · 3 | Controls · Gaming mode · Snap Tap · Rapid Trigger · Continuous Rapid Trigger · Actuation point · Key remapping | Onboard · 6 profile slots
+0x02A8,680,Product 02A8,Product,0x02A8,,,,,,,0,0,Synapse 4,
+0x02B0,688,Huntsman V3 Pro Mini,Product,0x02B0,,,Chroma RGB | Lighting grid · 5 × 15,,,,0,0,Synapse 4,Type · Keyboard | Interface · 3 | Controls · Gaming mode · Snap Tap · Rapid Trigger · Continuous Rapid Trigger · Actuation point · Key remapping | Onboard · 6 profile slots
+0x02B1,689,Huntsman V3 X Tenkeyless,Product,0x02B1,,,Chroma RGB | Lighting grid · 6 × 18,,,,0,0,Synapse 4,Type · Keyboard | Interface · 2 | Controls · Gaming mode · Snap Tap
+0x02B3,691,BlackWidow V4 Pro 75%,Product,0x02B3,0x02B4 | 0x02B5,,Chroma RGB | Lighting grid · 6 × 18,Profile polling rate,Battery level | Power timers,,1,5,Synapse 4,Type · Keyboard | Interface · 3 | Controls · Gaming mode · Snap Tap | Onboard · 5 profile slots | Settings · OLED
+0x02B4,692,BlackWidow V4 Pro 75%,Receiver,0x02B3,0x02B3 | 0x02B5,,Chroma RGB,"Up to 4,000 Hz · device and firmware dependent",Battery level | Power timers,,1,7,,Type · Keyboard | Interface · 2
+0x02B5,693,BlackWidow V4 Pro 75%,BLE,0x02B3,0x02B3 | 0x02B4,,,,,,1,3,,Type · Keyboard
+0x02B6,694,Blade 14,Product,0x02B6,,,Chroma RGB | Logo lighting | Lighting grid · 6 × 16,,Model controls · battery health management,,0,0,Synapse 4,Type · Laptop | Interface · 1 / 2 | Controls · Gaming mode · Snap Tap · Function key preference · Trackpad | Audio · Equalizer · Voice clarity · Volume normalization · Volume | Display · Display color profile · GPU mode · Laptop display | System · Performance presets
+0x02B7,695,Blade 16,Product,0x02B7,,,Chroma RGB | Logo lighting | Lighting grid · 6 × 16,,Model controls · battery health management,,0,0,Synapse 4,Type · Laptop | Interface · 1 / 2 | Controls · Gaming mode · Snap Tap · Function key preference · Trackpad | Audio · Equalizer · Voice clarity · Volume normalization · Volume | Display · Display color profile · GPU mode · Laptop display | System · Performance presets
+0x02B8,696,Blade 18,Product,0x02B8,,,Chroma RGB | Logo lighting | Lighting grid · 6 × 16,,Model controls · battery health management,,0,0,Synapse 4,Type · Laptop | Interface · 1 / 2 | Controls · Gaming mode · Snap Tap · Function key preference · Trackpad | Audio · Equalizer · Voice clarity · Volume normalization · Volume | Display · Display color profile · GPU mode · Laptop display | System · Performance presets
+0x02B9,697,BlackWidow V4 Mini Hyperspeed,Product,0x02B9,0x02BA | 0x02BB,,Chroma RGB | Lighting grid · 5 × 16,,Battery level | Power timers,,1,5,Synapse 4 / Dual dongle,Type · Keyboard | Interface · 3 | Controls · Gaming mode · Snap Tap · Multi-device pairing | Onboard · 5 profile slots
+0x02BA,698,BlackWidow V4 Mini Hyperspeed,Receiver,0x02B9,0x02B9 | 0x02BB,,Chroma RGB,,Battery level | Power timers,,1,8,,Type · Keyboard | Interface · 3
+0x02BB,699,BlackWidow V4 Mini Hyperspeed,BLE,0x02B9,0x02B9 | 0x02BA,,,,,,1,3,,Type · Keyboard
+0x02C2,706,Pro Type Ergo,Receiver,0x02C4,0x02C3 | 0x02C4,,Chroma RGB,,Battery level | Power timers,,0,0,,Type · Keyboard | Interface · 2
+0x02C3,707,Pro Type Ergo,BLE,0x02C4,0x02C2 | 0x02C4,,,,,,0,0,,Type · Keyboard
+0x02C4,708,Pro Type Ergo,Product,0x02C4,0x02C2 | 0x02C3,,Chroma RGB | Lighting grid · 1 × 10 / 1 × 19,,Battery level | Power timers,,0,0,Synapse 4,Type · Keyboard | Interface · 3 | Controls · Gaming mode · Function key preference | Onboard · 1 profile slot
+0x02C5,709,Blade 14,Product,0x02C5,,,Chroma RGB | Logo lighting | Lighting grid · 6 × 16,,Model controls · battery health management,,0,0,Synapse 4,Type · Laptop | Interface · 1 / 2 | Controls · Gaming mode · Snap Tap · Function key preference · Trackpad | Audio · Equalizer · Volume | Display · Display color profile · GPU mode · Laptop display | System · Fan control · Performance presets
+0x02C6,710,Blade 16,Product,0x02C6,,,Chroma RGB | Logo lighting | Lighting grid · 6 × 17,,Model controls · battery health management,,0,0,Synapse 4,Type · Laptop | Interface · 1 / 2 | Controls · Gaming mode · Snap Tap · Function key preference · Trackpad | Audio · Equalizer · Volume | Display · Display color profile · GPU mode · Laptop display | System · Fan control · Performance presets
+0x02C7,711,Blade 18,Product,0x02C7,,,Chroma RGB | Logo lighting | Lighting grid · 7 × 19,,Model controls · battery health management,,0,0,Synapse 4,Type · Laptop | Interface · 1 / 2 | Controls · Gaming mode · Snap Tap · Function key preference · Trackpad | Audio · Equalizer · Volume | Display · Display color profile · GPU mode · Laptop display | System · Fan control · Performance presets
+0x02C9,713,BlackWidow V4 Low-profile HyperSpeed,Receiver,0x02CC,0x02CA | 0x02CC,,Chroma RGB,"Up to 4,000 Hz · device and firmware dependent",Battery level | Power timers,,2,14,,Type · Keyboard | Interface · 2
+0x02CA,714,BlackWidow V4 Low-profile HyperSpeed,BLE,0x02CC,0x02C9 | 0x02CC,,,,,,2,6,,Type · Keyboard
+0x02CC,716,BlackWidow V4 Low-profile HyperSpeed,Product,0x02CC,0x02C9 | 0x02CA,,Chroma RGB | Lighting grid · 7 × 22,"Up to 1,000 Hz · device and firmware dependent",Battery level | Power timers,,2,10,Synapse 4 / Dual dongle,Type · Keyboard | Interface · 3 | Controls · Gaming mode · Snap Tap · Key switch settings · Multi-device pairing | Onboard · 5 profile slots
+0x02CD,717,Joro,Product,0x02CD,0x02CE | 0x02DA,,Chroma RGB | Lighting grid · 1 × 1 / 6 × 17,,Battery level | Power timers,,2,10,Synapse 4 / Dual dongle,Type · Keyboard | Interface · 3 | Controls · Gaming mode · Snap Tap · Function key preference | Onboard · 5 profile slots
+0x02CE,718,Joro,BLE,0x02CD,0x02CD | 0x02DA,,,,,,2,6,,Type · Keyboard
+0x02CF,719,Huntsman V3 Pro 8 kHz,Product,0x02CF,,,Chroma RGB | Lighting grid · 6 × 22,"Up to 8,000 Hz · device and firmware dependent",,,0,0,Synapse 4,Type · Keyboard | Interface · 3 | Controls · Gaming mode · Snap Tap · Rapid Trigger · Continuous Rapid Trigger · Actuation point · Controller buttons | Onboard · 6 profile slots
+0x02D0,720,Huntsman V3 Pro Tenkeyless 8 kHz,Product,0x02D0,,,Chroma RGB | Lighting grid · 6 × 22,"Up to 8,000 Hz · device and firmware dependent",,,0,0,Synapse 4,Type · Keyboard | Interface · 3 | Controls · Gaming mode · Snap Tap · Rapid Trigger · Continuous Rapid Trigger · Actuation point · Controller buttons | Onboard · 6 profile slots
+0x02D1,721,Huntsman V3 Pro Mini 8 kHz,Product,0x02D1,,,Chroma RGB | Lighting grid · 5 × 15,"Up to 8,000 Hz · device and firmware dependent",,,0,0,Synapse 4,Type · Keyboard | Interface · 3 | Controls · Gaming mode · Snap Tap · Rapid Trigger · Continuous Rapid Trigger · Actuation point · Controller buttons | Onboard · 6 profile slots
+0x02D2,722,BlackWidow V4 Low-profile Tenkeyless HyperSpeed,Receiver,0x02D4,0x02D3 | 0x02D4,,Chroma RGB,"Up to 4,000 Hz · device and firmware dependent",Battery level | Power timers,,1,7,,Type · Keyboard | Interface · 2
+0x02D3,723,BlackWidow V4 Low-profile Tenkeyless HyperSpeed,BLE,0x02D4,0x02D2 | 0x02D4,,,,,,1,3,,Type · Keyboard
+0x02D4,724,BlackWidow V4 Low-profile Tenkeyless HyperSpeed,Product,0x02D4,0x02D2 | 0x02D3,,Chroma RGB | Lighting grid · 6 × 18,"Up to 1,000 Hz · device and firmware dependent",Battery level | Power timers,,1,5,Synapse 4 / Dual dongle,Type · Keyboard | Interface · 3 | Controls · Gaming mode · Snap Tap · Key switch settings · Multi-device pairing | Onboard · 5 profile slots
+0x02D5,725,BlackWidow V4 Tenkeyless HyperSpeed,Receiver,0x02D7,0x02D6 | 0x02D7,,Chroma RGB,"Up to 4,000 Hz · device and firmware dependent",Battery level | Power timers,,1,7,,Type · Keyboard | Interface · 2
+0x02D6,726,BlackWidow V4 Tenkeyless HyperSpeed,BLE,0x02D7,0x02D5 | 0x02D7,,,,,,1,3,,Type · Keyboard
+0x02D7,727,BlackWidow V4 Tenkeyless HyperSpeed,Product,0x02D7,0x02D5 | 0x02D6,,Chroma RGB | Lighting grid · 6 × 18,"Up to 1,000 Hz · device and firmware dependent",Battery level | Power timers,,1,5,Synapse 4 / Dual dongle,Type · Keyboard | Interface · 3 | Controls · Gaming mode · Snap Tap · Key switch settings · Multi-device pairing | Onboard · 5 profile slots
+0x02D8,728,Huntsman Signature Edition,Product,0x02D8,,,Chroma RGB | Lighting grid · 6 × 22,"Up to 8,000 Hz · device and firmware dependent",,,0,0,Synapse 4,Type · Keyboard | Interface · 3 | Controls · Gaming mode · Snap Tap · Rapid Trigger · Continuous Rapid Trigger · Actuation point · Controller buttons | Onboard · 6 profile slots
+0x02DA,730,Joro,Receiver,0x02CD,0x02CD | 0x02CE,,Chroma RGB,,Battery level | Power timers,,0,0,,Type · Keyboard | Interface · 2
+0x02E0,736,Blade 16,Product,0x02E0,,,Logo lighting,,Model controls · battery health management,,0,0,Synapse 4,Type · Laptop | Interface · 1 / 2 | Controls · Gaming mode · Snap Tap · Function key preference · Trackpad | Audio · Equalizer · Volume | Display · Display color profile · GPU mode · Laptop display | System · Fan control · Performance presets
+0x02E1,737,Blade 18,Product,0x02E1,,,Logo lighting,,Model controls · battery health management,,0,0,Synapse 4,Type · Laptop | Interface · 1 / 2 | Controls · Gaming mode · Snap Tap · Function key preference · Trackpad | Audio · Equalizer · Volume | Display · Display color profile · GPU mode · Laptop display | System · Fan control · Performance presets
+0x02E3,739,Reclusa X Mini 65%,Product,0x02E3,,,Chroma RGB,"Up to 1,000 Hz · device and firmware dependent",,,0,0,Synapse 4,Type · Keyboard | Interface · 2 | Controls · Gaming mode · Snap Tap · Key switch settings
+0x02E4,740,Huntsman V3 HE Magnetic Mini 65% 8 kHz,Product,0x02E4,,,Chroma RGB | Lighting grid · 5 × 16,"Up to 8,000 Hz · device and firmware dependent",,,0,0,Synapse 4,Type · Keyboard | Interface · 3 | Controls · Gaming mode · Snap Tap · Rapid Trigger · Continuous Rapid Trigger · Actuation point · Controller buttons | Onboard · 6 profile slots | Settings · Calibration
+0x02E5,741,Huntsman V3 Tenkeyless 8 kHz,Product,0x02E5,,,Chroma RGB | Lighting grid · 6 × 22,"Up to 8,000 Hz · device and firmware dependent",,,0,0,Synapse 4,Type · Keyboard | Interface · 3 | Controls · Gaming mode · Snap Tap · Rapid Trigger · Continuous Rapid Trigger · Actuation point · Controller buttons | Onboard · 6 profile slots
+0x02E6,742,Huntsman V3 Pro Low-Profile Tenkeyless 8 kHz,Product,0x02E6,,,Chroma RGB | Lighting grid · 6 × 22,"Up to 8,000 Hz · device and firmware dependent",,,0,0,Synapse 4,Type · Keyboard | Interface · 3 | Controls · Gaming mode · Snap Tap · Rapid Trigger · Continuous Rapid Trigger · Actuation point · Controller buttons | Onboard · 6 profile slots
+0x02EA,746,Huntsman V3 HE Magnetic Tenkeyless 8 kHz,Product,0x02EA,,,Chroma RGB | Lighting grid · 6 × 18,"Up to 8,000 Hz · device and firmware dependent",,,0,0,Synapse 4,Type · Keyboard | Interface · 3 | Controls · Gaming mode · Snap Tap · Rapid Trigger · Continuous Rapid Trigger · Actuation point · Controller buttons | Onboard · 6 profile slots | Settings · Calibration
+0x02EB,747,Tartarus V2 Pro,Product,0x02EB,,,Chroma RGB | Lighting grid · 5 × 6,"Up to 8,000 Hz · device and firmware dependent",,,0,0,Synapse 4,Type · Keypad | Interface · 3 | Controls · Snap Tap · Rapid Trigger · Continuous Rapid Trigger · Actuation point · Key remapping · Controller buttons | Onboard · 4 profile slots
+0x02F0,752,BlackWidow V4 75% XBOX 25 Anniversary Edition,Product,0x02F0,,,Chroma RGB | Lighting grid · 7 × 18,"Up to 8,000 Hz · device and firmware dependent",,,0,0,Synapse 4,Type · Keyboard | Interface · 3 | Controls · Gaming mode · Snap Tap | Onboard · 5 profile slots
+0x02F4,756,Reclusa Mini 65%,Product,0x02F4,0x02F5 | 0x02F6,,Chroma RGB | Lighting grid · 5 × 16,"Up to 8,000 Hz · device and firmware dependent",Battery level | Power timers,,0,0,Synapse 4 / Dual dongle,Type · Keyboard | Interface · 3 | Controls · Gaming mode · Snap Tap · Rapid Trigger · Continuous Rapid Trigger · Actuation point · Multi-device pairing · Controller buttons | Onboard · 6 profile slots | Settings · Calibration
+0x02F5,757,Reclusa Mini 65%,Receiver,0x02F4,0x02F4 | 0x02F6,,Chroma RGB,"Up to 1,000 Hz · device and firmware dependent",Battery level | Power timers,,0,0,,Type · Keyboard | Interface · 3
+0x02F6,758,Reclusa Mini 65%,BLE,0x02F4,0x02F4 | 0x02F5,,,,,,0,0,,Type · Keyboard
+0x0300,768,Hydra,Product,0x0300,,,,,,,0,0,,Type · Gamepad
+0x0301,769,Philips Hue,Product,0x0301,,,Philips Hue integration,,,Lighting integration for Philips Hue.,0,0,Synapse 4,Type · Lighting integration
+0x0309,777,Kraken BT Sanrio Limited Edition,Product,0x0309,,,"Model controls · brightness, effects",,Model controls · power saving,,0,0,Synapse 4,Type · Audio device | Audio · Volume · Mic equalizer | Settings · Microphone
+0x030A,778,ASRock B550 Taichi Razer Edition,Product,0x030A,,,"Model controls · brightness, effects, automatic shutoff",,,,0,0,Synapse 4,Type · Mainboard
+0x030C,780,Key Light Chroma,Product,0x030C,,,Model controls · effects,,,,0,0,Synapse 4,Type · Key light
+0x030D,781,Aether Lamp Pro,Product,0x030D,,,"Model controls · brightness, effects",,,,0,0,Synapse 4,Type · Lamp
+0x030E,782,Aether Lamp,Product,0x030E,,,"Model controls · brightness, effects",,,,0,0,Synapse 4,Type · Lamp
+0x030F,783,Aether Light Bulb,Product,0x030F,,,"Model controls · brightness, effects",,,,0,0,Synapse 4,Type · Light bulb
+0x0310,784,Aether Light Strip,Product,0x0310,,,"Model controls · brightness, effects",,,,0,0,Synapse 4,Type · Light strip
+0x0316,790,Aether Monitor Light Bar,Product,0x0316,,,"Model controls · brightness, effects, automatic shutoff",,,,0,0,Synapse 4,Type · Light strip
+0x0317,791,Aether Standing Light Bars,Product,0x0317,,,"Model controls · brightness, effects",,,,0,0,Synapse 4,Type · Light strip
+0x0401,1025,Panthera for PS4,Product,0x0401,,,,,,,0,0,,Type · Arcade controller
+0x0402,1026,Panthera for PS3,Product,0x0402,,,,,,,0,0,,Type · Arcade controller
+0x0501,1281,Kraken 7.1,Product,0x0501,,,,,,,0,0,Synapse 2,Type · Audio device | Interface · 3
+0x0502,1282,Kraken USB,Product,0x0502,,,,,,,0,0,Synapse 2,Type · Audio device
+0x0503,1283,Seiren,Product,0x0503,,,,,,,0,0,Synapse 2,Type · Microphone
+0x0504,1284,Kraken 7.1 Chroma,Product,0x0504,,,,,,,0,0,Synapse 2,Type · Audio device | Interface · 3
+0x0506,1286,Kraken 7.1 Blue,Product,0x0506,,,,,,,0,0,Synapse 2,Type · Audio device | Interface · 3
+0x0507,1287,Kraken USB Crossfire,Product,0x0507,,,,,,,0,0,Synapse 2,Type · Audio device
+0x0508,1288,Seiren Pro,Product,0x0508,,,,,,,0,0,Synapse 2,Type · Microphone
+0x050D,1293,Kraken 7.1 Special Edition,Product,0x050D,,,,,,,0,0,Synapse 2,Type · Audio device
+0x050F,1295,ManOWar 7.1,Product,0x050F,,,,,,,0,0,Synapse 2,Type · Audio device
+0x0510,1296,Kraken 7.1 V2,Product,0x0510,,,,,,,0,0,Synapse 2,Type · Audio device | Interface · 3
+0x0511,1297,Seiren X,Product,0x0511,,,,,,,0,0,,Type · Microphone
+0x0512,1298,USB Audio Enhancer,Product,0x0512,,,,,,,0,0,,Type · Audio device
+0x0514,1300,Electra V2 USB,Product,0x0514,,,,,,,0,0,Synapse 2,Type · Audio device
+0x0516,1302,Seiren Elite,Product,0x0516,,,,,,,0,0,,Type · Microphone
+0x0517,1303,Nommo Chroma,Product,0x0517,,,Chroma RGB | Lighting grid · 2 × 24,,,,0,0,Synapse 4,Type · Speaker | Interface · 1 | Audio · Volume
+0x0518,1304,Nommo Pro,Product,0x0518,,,Chroma RGB | Lighting grid · 2 × 8,,,,0,0,Synapse 4,Type · Speaker | Interface · 1 | Audio · Bass boost · Volume | Display · Input selection
+0x0519,1305,Kraken ANC V2,Product,0x0519,,,,,,,0,0,,Type · Audio device
+0x051A,1306,Nari Ultimate,Product,0x051A,,,"Model controls · brightness, effects, automatic shutoff",,Model controls · power saving,,0,0,Synapse 4,Type · Audio device | Interface · 5 | Controls · Haptic intensity | Audio · Equalizer · Microphone · Sidetone · THX Spatial Audio · Voice clarity · Bass boost · Volume normalization · Mic equalizer
+0x051B,1307,Nari Ultimate,Wired,0x051B,,,,,,,0,0,,Type · Audio device
+0x051C,1308,Nari,Product,0x051C,,,"Model controls · brightness, effects, automatic shutoff",,Model controls · power saving,,0,0,Synapse 4,Type · Audio device | Interface · 5 | Audio · Equalizer · Microphone · Sidetone · THX Spatial Audio · Voice clarity · Bass boost · Volume normalization · Mic equalizer
+0x051D,1309,Nari,Wired,0x051D,,,,,,,0,0,,Type · Audio device
+0x051E,1310,Nari Essential,Product,0x051E,,Yes,,,Model controls · power saving,,0,0,Synapse 4,Type · Audio device | Interface · 3 | Audio · Equalizer · Microphone · Sidetone · THX Spatial Audio · Voice clarity · Bass boost · Volume normalization · Mic equalizer
+0x051F,1311,Nari Essential,Wired,0x051F,,,,,,,0,0,,Type · Audio device
+0x0520,1312,Kraken Tournament Edition 2019 (USB Audio Controller),Product,0x0520,,Yes,,,,,0,0,Synapse 4,Type · Audio device | Interface · 5 | Audio · Equalizer · Microphone · Sidetone · THX Spatial Audio · Voice clarity · Bass boost · Volume normalization
+0x0521,1313,Kraken Kitty Edition,Product,0x0521,,,"Model controls · brightness, effects, automatic shutoff, Cosplay mode",,,,1,3,Synapse 4,Type · Audio device | Interface · 3 | Audio · Equalizer · Microphone · Sidetone · THX Spatial Audio · Voice clarity · Bass boost · Volume normalization · Volume
+0x0522,1314,Hammerhead USB-C ANC,Product,0x0522,,,,,,,0,0,,Type · Earphones
+0x0524,1316,Seiren Emote,USB audio,0x0524,,,,,,,0,0,,Type · Microphone
+0x0526,1318,Kraken X USB,Product,0x0526,,Yes,"Model controls · brightness, effects, automatic shutoff",,,,0,0,Synapse 4,Type · Audio device | Interface · 3 | Audio · Volume
+0x0527,1319,Kraken Ultimate,Product,0x0527,,,"Model controls · brightness, effects, automatic shutoff",,,,0,0,Synapse 4,Type · Audio device | Interface · 3 | Audio · Equalizer · Microphone · Sidetone · THX Spatial Audio · Voice clarity · Bass boost · Volume normalization · Volume · Mic equalizer
+0x0528,1320,BlackShark V2 Pro,Product / receiver,0x0528,,Yes,,,Model controls · power saving,,0,0,Synapse 4,Type · Audio device | Interface · 3 | Audio · Equalizer · Microphone · Sidetone · THX Spatial Audio · Voice clarity · Bass boost · Volume normalization · Volume · Mic equalizer
+0x0529,1321,Odessa T2,Product,0x0529,,Yes,,,,,0,0,Synapse 4 / Windows 10,Type · Audio device | Audio · Equalizer · Microphone · Sidetone · THX Spatial Audio · Voice clarity · Bass boost · Volume normalization · Volume · Mic equalizer
+0x052A,1322,Odessa T1,Product,0x052A,,,,,,,0,0,Windows 10,
+0x052C,1324,Kraken V3 Pro,Receiver,0x052D,0x052D,,,,,,0,0,,Type · Audio device
+0x052D,1325,Kraken V3 Pro,Product,0x052D,0x052C,,"Model controls · brightness, effects, automatic shutoff",,Model controls · power saving,,0,0,Synapse 4,Type · Audio device | Controls · Haptic intensity | Audio · Equalizer · Microphone · Sidetone · THX Spatial Audio · Voice clarity · Bass boost · Volume normalization · Volume · Mic equalizer
+0x052E,1326,BlackShark V2 Pro,Wired,0x052E,,,,,,,0,0,,Type · Audio device
+0x0530,1328,Kraken BT Kitty Edition,Product,0x0530,,,"Model controls · brightness, effects",,Model controls · power saving,,0,0,Synapse 4,Type · Audio device | Audio · Volume · Mic equalizer | Settings · Microphone
+0x0531,1329,Seiren Mini,Product,0x0531,,,,,,,0,0,,Type · Microphone
+0x0532,1330,Leviathan V2,Product,0x0532,0x054C,,Chroma RGB | Lighting grid · 2 × 9,,,,0,0,Synapse 4,Type · Speaker | Interface · 2 | Audio · Equalizer · Volume
+0x0533,1331,Kraken V3 HyperSense,Product,0x0533,,,"Model controls · brightness, effects, automatic shutoff",,,,0,0,Synapse 4,Type · Audio device | Interface · 3 | Controls · Haptic intensity | Audio · Equalizer · Microphone · Sidetone · THX Spatial Audio · Voice clarity · Bass boost · Volume normalization · Volume · Mic equalizer
+0x0534,1332,Kraken BT - Hello Kitty and Friends Edition,Product,0x0534,,,"Model controls · brightness, effects",,Model controls · power saving,,0,0,Synapse 4,Type · Audio device | Audio · Volume · Mic equalizer | Settings · Microphone
+0x0536,1334,Barracuda X,Product,0x0536,,,,,,,0,0,,Type · Audio device
+0x0537,1335,Kraken V3 X,Product,0x0537,,,"Model controls · brightness, effects, automatic shutoff",,,,0,0,Synapse 4,Type · Audio device | Interface · 3 | Audio · Volume
+0x0539,1337,Barracuda Pro,Product,0x0539,0x053A,Yes,,,Model controls · power saving,,0,0,Synapse 4,Type · Audio device | Interface · 3 | Audio · Equalizer · Microphone · Sidetone · THX Spatial Audio · Voice clarity · Bass boost · Volume normalization · Volume · Mic equalizer · Active noise cancellation
+0x053A,1338,Barracuda Pro,Receiver,0x0539,0x0539,Yes,,,,,0,0,,Type · Audio device | Interface · 3
+0x053B,1339,Barracuda,Product,0x053B,0x053C,Yes,,,Model controls · power saving,,0,0,Synapse 4,Type · Audio device | Interface · 3 | Audio · Equalizer · Microphone · Sidetone · THX Spatial Audio · Voice clarity · Bass boost · Volume normalization · Volume · Mic equalizer
+0x053C,1340,Barracuda,Receiver,0x053B,0x053B,Yes,,,,,0,0,,Type · Audio device | Interface · 3
+0x053D,1341,USB Audio,Product,0x053D,,,,,,,0,0,,Type · Audio device
+0x053E,1342,Audio Mixer,Product,0x053E,,Yes,,,,,0,0,Synapse 4,Type · Mixer | Interface · 6 | Audio · Mic equalizer · Playback mix · Stream mix | Settings · Microphone · Effects
+0x0542,1346,Seiren V2 Pro,Product,0x0542,,Yes,,,,,0,0,Synapse 4,Type · Microphone | Audio · Microphone · Stream mixer · Playback mix · Stream mix
+0x0543,1347,Seiren V2 X,Product,0x0543,,Yes,,,,,0,0,Synapse 4,Type · Microphone | Audio · Microphone · Stream mixer · Playback mix · Stream mix
+0x0544,1348,Kaira Pro,2.4 GHz,0x0544,,,,,,,0,0,,Type · Audio device
+0x0548,1352,Leviathan V2 Pro,Product,0x0548,0x0558,,Chroma RGB | Lighting grid · 2 × 15,,Model controls · power saving,,0,0,Synapse 4,Type · Speaker | Interface · 4 | Audio · Equalizer · Volume normalization · Volume | Display · Input selection
+0x0549,1353,Kraken V3,Product,0x0549,,,"Model controls · brightness, effects, automatic shutoff",,,,0,0,Synapse 4,Type · Audio device | Interface · 3 | Audio · Equalizer · Microphone · Sidetone · THX Spatial Audio · Voice clarity · Bass boost · Volume normalization · Volume · Mic equalizer
+0x054A,1354,Leviathan V2 X,Product,0x054A,0x0559,,Chroma RGB | Lighting grid · 1 × 14,,Model controls · power saving,,0,0,Synapse 4,Type · Speaker | Interface · 0 | Audio · Equalizer · Volume | Display · Input selection
+0x054C,1356,Leviathan V2,BLE,0x0532,0x0532,,,,,,0,0,,Type · Speaker
+0x054E,1358,Barracuda X,Product,0x054E,,,,,,,0,0,,Type · Audio device
+0x0552,1362,Barracuda X,2.4 GHz,0x0552,,,,,,,0,0,,Type · Audio device
+0x0554,1364,Kraken Kitty V2 Pro,Product,0x0554,,,"Model controls · brightness, effects, automatic shutoff, Cosplay mode",,,,0,0,Synapse 4,Type · Audio device | Interface · 3 | Audio · Equalizer · Microphone · Sidetone · THX Spatial Audio · Voice clarity · Bass boost · Volume normalization · Volume · Mic equalizer
+0x0555,1365,BlackShark V2 Pro,Product / receiver,0x0555,,Yes,,,Model controls · power saving,,0,0,Synapse 4,Type · Audio device | Interface · 3 | Audio · Equalizer · Microphone · Sidetone · THX Spatial Audio · Voice clarity · Bass boost · Volume normalization · Volume · Mic equalizer | System · Do not disturb
+0x0558,1368,Leviathan V2 Pro,BLE,0x0548,0x0548,,,,,,0,0,,Type · Speaker
+0x0559,1369,Leviathan V2 X,BLE,0x054A,0x054A,,,,,,0,0,,Type · Speaker
+0x055A,1370,Nommo V2 Pro,Product,0x055A,0x055B,,Lighting grid · 1 × 12,,Model controls · power saving,,0,0,Synapse 4,Type · Speaker | Interface · 0 | Audio · Equalizer · Volume | Display · Input selection
+0x055B,1371,Nommo V2 Pro,BLE,0x055A,0x055A,,,,,,0,0,,Type · Speaker
+0x055C,1372,Nommo V2,Product,0x055C,0x055D,,Lighting grid · 1 × 12,,Model controls · power saving,,0,0,Synapse 4,Type · Speaker | Interface · 0 | Audio · Equalizer · Volume | Display · Input selection
+0x055D,1373,Nommo V2,BLE,0x055C,0x055C,,,,,,0,0,,Type · Speaker
+0x055E,1374,Nommo V2 X,Product,0x055E,,Yes,,,Sleep after inactivity,,0,0,Synapse 4,Type · Speaker | Interface · 0 | Audio · Equalizer · Volume | Display · Input selection
+0x0560,1376,Kraken Kitty V2,Product,0x0560,,,"Model controls · brightness, effects, automatic shutoff",,,,0,0,Synapse 4,Type · Audio device | Interface · 3 | Audio · Microphone · Sidetone · Volume
+0x0562,1378,Kraken Kitty V2 BT Quartz Edition,Product,0x0562,,,"Model controls · brightness, effects, automatic shutoff",,Model controls · power saving,,0,0,Synapse 4,Type · Audio device | Audio · Volume
+0x0565,1381,BlackShark V2 HyperSpeed,Receiver,0x056E,0x056E,Yes,,,,,0,0,,Type · Audio device | Interface · 3
+0x0566,1382,Wireless Control Pod,Product,0x0566,,,,,,,0,0,Synapse 4,Type · Accessory
+0x0567,1383,Kraken V4 Pro,Product,0x0567,0x0568 | 0x0572,,"Model controls · brightness, effects, automatic shutoff",,Model controls · wireless power saving,,0,0,Synapse 4,Type · Audio device | Interface · 5 | Controls · Haptic intensity | Audio · Equalizer · Microphone · Sidetone · THX Spatial Audio · Volume · Mic equalizer | Settings · Haptics · OLED
+0x0568,1384,Kraken V4 Pro,Receiver,0x0567,0x0567 | 0x0572,,,,,,0,0,,Type · Audio device | Interface · 4
+0x056A,1386,Seiren V3 Mini,Product,0x056A,,Yes,,,,,0,0,Synapse 4,Type · Microphone | Interface · 2 | Audio · Microphone · Stream mixer · Playback mix · Stream mix
+0x056B,1387,Kraken V4,Product,0x056B,0x056C,,"Model controls · brightness, effects, automatic shutoff",,Model controls · wireless power saving,,0,0,Synapse 4,Type · Audio device | Interface · 5 | Audio · Equalizer · Microphone · Sidetone · THX Spatial Audio · Volume · Mic equalizer | System · Do not disturb
+0x056C,1388,Kraken V4,Receiver,0x056B,0x056B,,,,,,0,0,,Type · Audio device | Interface · 5
+0x056D,1389,Kraken V4 X,Product,0x056D,,,"Model controls · brightness, effects, automatic shutoff",,,,0,0,Synapse 4,Type · Audio device | Interface · 3 | Audio · Microphone · Sidetone · Volume
+0x056E,1390,BlackShark V2 HyperSpeed,Product,0x056E,0x0565,Yes,,,Model controls · wireless power saving,,0,0,Synapse 4,Type · Audio device | Interface · 3 | Audio · Equalizer · Microphone · Sidetone · THX Spatial Audio · Voice clarity · Bass boost · Volume normalization · Volume · Mic equalizer | System · Do not disturb
+0x056F,1391,Seiren V3 Chroma,Product,0x056F,,,Chroma RGB | Lighting grid · 1 × 10,,,,0,0,Synapse 4,Type · Microphone | Interface · 3 | Audio · Microphone · Stream mixer · Playback mix · Stream mix
+0x0570,1392,Clio,Product / receiver,0x0570,,Yes,,,Battery level,,0,0,Synapse 4,Type · Speaker | Interface · 0 | Audio · Equalizer · Volume | Display · Input selection | Settings · Surround
+0x0572,1394,Kraken V4 Pro,BLE,0x0567,0x0567 | 0x0568,,,,,,0,0,,Type · Audio device
+0x0574,1396,Barracuda X Chroma,Product / receiver,0x0574,,,"Model controls · brightness, effects, automatic shutoff",,Model controls · wireless power saving,,0,0,Synapse 4,Type · Audio device | Interface · 3 | Audio · Equalizer · Microphone · Sidetone · Volume
+0x0575,1397,BlackShark V3 Pro,BLE,0x0576,0x0576 | 0x0577,Yes,,,,,0,0,,Type · Audio device
+0x0576,1398,BlackShark V3 Pro,Product,0x0576,0x0575 | 0x0577,Yes,,,Model controls · wireless power saving,,0,0,Synapse 4,Type · Audio device | Interface · 5 | Audio · Equalizer · Microphone · Sidetone · THX Spatial Audio · Volume · Mic equalizer · Active noise cancellation · Audio prompts | Settings · Calibration
+0x0577,1399,BlackShark V3 Pro,Receiver,0x0576,0x0575 | 0x0576,Yes,,,,,0,0,,Type · Audio device | Interface · 5
+0x0578,1400,BlackShark V3,BLE,0x0579,0x0579 | 0x057A,Yes,,,,,0,0,,Type · Audio device
+0x0579,1401,BlackShark V3,Product,0x0579,0x0578 | 0x057A,Yes,,,Model controls · wireless power saving,,0,0,Synapse 4,Type · Audio device | Interface · 5 | Audio · Equalizer · Microphone · Sidetone · THX Spatial Audio · Volume · Mic equalizer · Audio prompts | Settings · Calibration
+0x057A,1402,BlackShark V3,Receiver,0x0579,0x0578 | 0x0579,Yes,,,,,0,0,,Type · Audio device | Interface · 5
+0x057B,1403,BlackShark V3 X HyperSpeed,BLE,0x057C,0x057C | 0x057D,Yes,,,,,0,0,,Type · Audio device
+0x057C,1404,BlackShark V3 X HyperSpeed,Product,0x057C,0x057B | 0x057D,Yes,,,Battery level,,0,0,Synapse 4,Type · Audio device | Interface · 0 | Audio · Equalizer · Microphone · Sidetone · Volume · Audio prompts | System · Do not disturb
+0x057D,1405,BlackShark V3 X HyperSpeed,Receiver,0x057C,0x057B | 0x057C,Yes,,,Battery level,,0,0,,Type · Audio device | Interface · 0
+0x057E,1406,Kraken V2 BT Hello Kitty and Friends Edition,Product,0x057E,,,"Model controls · brightness, effects, automatic shutoff",,Model controls · power saving,,0,0,Synapse 4,Type · Audio device | Audio · Volume
+0x057F,1407,Sanrio Characters Limited Edition Wireless Headset,Product,0x057F,,,"Model controls · brightness, effects, automatic shutoff",,Model controls · power saving,,0,0,Synapse 4,Type · Audio device | Audio · Volume
+0x0583,1411,Barracuda Pro,Product / receiver,0x0583,,Yes,,,Model controls · power saving,,0,0,Synapse 4,Type · Audio device | Interface · 3 | Audio · Equalizer · Microphone · Sidetone · THX Spatial Audio · Voice clarity · Bass boost · Volume normalization · Volume · Mic equalizer · Active noise cancellation
+0x0584,1412,Barracuda,Product / receiver,0x0584,,Yes,,,Model controls · power saving,,0,0,Synapse 4,Type · Audio device | Interface · 3 | Audio · Equalizer · Microphone · Sidetone · THX Spatial Audio · Voice clarity · Bass boost · Volume normalization · Volume · Mic equalizer
+0x0587,1415,Kraken Kitty V3 Pro,Product,0x0587,0x0588 | 0x0589,,"Model controls · brightness, effects, automatic shutoff",,Model controls · wireless power saving,,0,0,Synapse 4,Type · Audio device | Interface · 5 | Audio · Equalizer · Microphone · Sidetone · THX Spatial Audio · Volume · Mic equalizer | System · Do not disturb
+0x0588,1416,Kraken Kitty V3 Pro,Receiver,0x0587,0x0587 | 0x0589,,,,,,0,0,,Type · Audio device | Interface · 5
+0x0589,1417,Kraken Kitty V3 Pro,BLE,0x0587,0x0587 | 0x0588,,,,,,0,0,,Type · Audio device
+0x058C,1420,Hammerhead V3,Product,0x058C,,,,,,,0,0,Synapse 4,Type · Audio device | Audio · Microphone · Volume
+0x058E,1422,Seiren V3 Pro,Product,0x058E,,,Chroma RGB | Lighting grid · 1 × 12,,,,0,0,Synapse 4,Type · Microphone | Interface · 3 | Audio · Microphone · Stream mixer | Settings · Equalizer · Effects
+0x0592,1426,Barracuda V2 Pro,Receiver,0x0593,0x0593,Yes,,,,,0,0,,Type · Audio device | Interface · 3
+0x0593,1427,Barracuda V2 Pro,Product,0x0593,0x0592,Yes,,,Model controls · wireless power saving,,0,0,Synapse 4,Type · Audio device | Interface · 3 | Audio · Equalizer · Microphone · Sidetone · THX Spatial Audio · Volume · Mic equalizer · Active noise cancellation · Audio prompts | Settings · Calibration
+0x059F,1439,Kraken V4 X Sensa HD Haptics,Product,0x059F,,,"Model controls · brightness, effects, automatic shutoff",,,,0,0,Synapse 4,Type · Audio device | Interface · 0 | Controls · Haptic intensity | Audio · Microphone · Sidetone · Volume | Settings · Haptics
+0x05A2,1442,Clio X,Product / receiver,0x05A2,,Yes,,,Battery level,,0,0,Synapse 4,Type · Speaker | Interface · 0 | Audio · Equalizer · Volume | Settings · Surround
+0x05A3,1443,Leviathan V2,Product,0x05A3,,,Chroma RGB | Lighting grid · 2 × 9,,,,0,0,Synapse 4,Type · Speaker | Interface · 0 | Audio · Equalizer · Volume
+0x05A4,1444,Kraken Kitty V3 BT,Product,0x05A4,0x05AA,,,,Battery level,,0,0,Synapse 4,Type · Audio device | Interface · 0 | Audio · Equalizer · Microphone · Volume
+0x05A6,1446,Seiren V3 Chroma 32-Bit DSP,Product,0x05A6,,,Chroma RGB | Lighting grid · 1 × 10,,,,0,0,Synapse 4,Type · Microphone | Interface · 3 | Audio · Microphone · Stream mixer | Settings · Equalizer · Effects
+0x05AA,1450,Kraken Kitty V3 BT,BLE,0x05A4,0x05A4,,,,,,0,0,,Type · Audio device
+0x05AB,1451,Mako,Product,0x05AB,,,"Model controls · brightness, effects, automatic shutoff",,Model controls · power saving,,0,0,Synapse 4,Type · Speaker | Interface · 0 | Audio · Equalizer · Microphone · Volume
+0x05AD,1453,Mako X,Product,0x05AD,,,"Model controls · brightness, effects, automatic shutoff",,Model controls · power saving,,0,0,Synapse 4,Type · Speaker | Interface · 0 | Audio · Equalizer · Microphone · Volume
+0x05B2,1458,Barracuda V2 X,Receiver,0x05B3,0x05B3,,,,Battery level,,0,0,,Type · Audio device | Interface · 0
+0x05B3,1459,Barracuda V2 X,Product,0x05B3,0x05B2,,,,Battery level,,0,0,Synapse 4,Type · Audio device | Interface · 0 | Audio · Equalizer · Microphone · Sidetone · Volume · Audio prompts
+0x05B6,1462,Kraken Kitty V3,Product,0x05B6,,,"Model controls · brightness, effects, automatic shutoff, Cosplay mode",,,,0,0,Synapse 4,Type · Audio device | Interface · 0 | Audio · Equalizer · Microphone · Sidetone · Volume
+0x05B9,1465,Hammerhead V3 Chroma,Product,0x05B9,,,"Model controls · brightness, effects, automatic shutoff",,,,0,0,Synapse 4,Type · Earphones | Interface · 3 | Audio · Equalizer · Microphone · Sidetone · Volume · Active noise cancellation
+0x0601,1537,Surround,Product,0x0601,,,,,,,0,0,Synapse 2,
+0x0705,1797,Raiju Mobile,Wired,0x0705,,,,,,,0,0,,Type · Gamepad
+0x0900,2304,Serval,Product,0x0900,,,,,,,0,0,Synapse 2,Type · Gamepad
+0x0904,2308,Turret wireless receiver,Shared receiver,0x0904,0x0075 | 0x023E,,,,,This receiver is associated with more than one product.,0,0,,Type · Receiver
+0x0A00,2560,Atrox for Xbox One,Product,0x0A00,,,,,,,0,0,,Type · Arcade controller
+0x0A02,2562,ManOWar,Product,0x0A02,,,,,,,0,0,Synapse 2,Type · Audio device
+0x0A03,2563,Wildcat,Product,0x0A03,,,,,,,0,0,,Type · Gamepad
+0x0A14,2580,Wolverine Ultimate,Product,0x0A14,,,,,,,0,0,Xbox devices,Type · Gamepad
+0x0A15,2581,Wolverine Tournament Edition,Product,0x0A15,,,,,,,0,0,Xbox devices,Type · Gamepad
+0x0A21,2593,Turret wireless receiver,Shared receiver,0x0A21,0x0A22 | 0x0A23,,,,,This receiver is associated with more than one product.,0,0,,Type · Receiver
+0x0A22,2594,Turret Mouse Gears Of War 5 Edition,Product,0x0A22,0x0A21,,Chroma RGB | Lighting grid · 1 × 2,Adjustable polling rate,Battery level | Low-battery warning threshold | Power timers,,0,0,Synapse 4,"Type · Mouse | Interface · 0 | Max DPI · 16,000 | Controls · Surface calibration · Sensitivity | Onboard · 5 profile slots | Sensitivity · Selectable DPI stages"
+0x0A23,2595,Turret Keyboard Gears Of War 5 Edition,Product,0x0A23,0x0A21,,Chroma RGB | Lighting grid · 6 × 18,,Battery level | Power timers,,0,0,Synapse 4,Type · Keyboard | Interface · 2 | Controls · Gaming mode · Snap Tap
+0x0A24,2596,BlackWidow V3 Tenkeyless,Product,0x0A24,,,Chroma RGB | Lighting grid · 6 × 18,,,,0,0,Synapse 4,Type · Keyboard | Interface · 2 | Controls · Gaming mode · Snap Tap
+0x0A25,2597,Kaira Pro for Xbox,Product,0x0A25,0x0A26,,,,,,0,0,Xbox headsets,
+0x0A26,2598,Kaira Pro for Xbox,BLE,0x0A25,0x0A25,,,,,,0,0,,
+0x0A27,2599,Kaira for Xbox,Product,0x0A27,,,,,,,0,0,Xbox headsets,
+0x0A29,2601,Wolverine V2,Product,0x0A29,,,,,,,0,0,Xbox devices,Type · Gamepad
+0x0A2E,2606,Wolverine V2 Chroma,Product,0x0A2E,,,,,,,0,0,Xbox devices,Type · Gamepad
+0x0A32,2610,Hammerhead True Wireless V2,Product,0x0A32,,,,,,,0,0,Xbox headsets,
+0x0A34,2612,Kaira Pro HyperSpeed,Product,0x0A34,,,,,,,0,0,Xbox headsets,
+0x0A3A,2618,Hammerhead HyperSpeed,2.4 GHz,0x0A3A,,,,,,,0,0,,Type · Earbuds
+0x0A3F,2623,Wolverine V3 Pro Xbox,Xbox,0x0A4C,0x0A4C,Yes,,,,,0,0,,Type · Gamepad
+0x0A43,2627,Wolverine V3 Tournament Edition Xbox,Xbox,0x0A45,0x0A45,Yes,,,,,0,0,,Type · Gamepad
+0x0A45,2629,Wolverine V3 Tournament Edition Xbox,Product,0x0A45,0x0A43,Yes,,Model controls · wired polling rate,,,0,0,Synapse 4,Type · Gamepad | Interface · 1 | Controls · Directional pad · Haptic intensity · Dead zone | Onboard · 4 profile slots | Settings · Triggers · Thumbsticks · Calibration
+0x0A4C,2636,Wolverine V3 Pro Xbox,Product,0x0A4C,0x0A3F,Yes,"Model controls · brightness, effects",Model controls · wired polling rate,Model controls · wireless power saving,,0,0,Synapse 4,Type · Gamepad | Interface · 1 | Controls · Directional pad · Haptic intensity · Dead zone | Onboard · 4 profile slots | Settings · Triggers · Thumbsticks · Calibration
+0x0A4D,2637,BlackShark V3 Pro For Xbox,Xbox,0x0A4E,0x0A4E | 0x0A4F | 0x0A55,Yes,,,,,0,0,,Type · Audio device
+0x0A4E,2638,BlackShark V3 Pro For Xbox,Product,0x0A4E,0x0A4D | 0x0A4F | 0x0A55,Yes,,,Model controls · wireless power saving,,0,0,Synapse 4,Type · Audio device | Interface · 5 | Audio · Equalizer · Microphone · Sidetone · THX Spatial Audio · Volume · Mic equalizer · Active noise cancellation · Audio prompts | Settings · Calibration
+0x0A4F,2639,BlackShark V3 Pro For Xbox,BLE,0x0A4E,0x0A4D | 0x0A4E | 0x0A55,Yes,,,,,0,0,,Type · Audio device
+0x0A50,2640,BlackShark V3 For Xbox,Xbox,0x0A51,0x0A51 | 0x0A52 | 0x0A58,Yes,,,,,0,0,,Type · Audio device
+0x0A51,2641,BlackShark V3 For Xbox,Product,0x0A51,0x0A50 | 0x0A52 | 0x0A58,Yes,,,Model controls · wireless power saving,,0,0,Synapse 4,Type · Audio device | Interface · 5 | Audio · Equalizer · Microphone · Sidetone · THX Spatial Audio · Volume · Mic equalizer · Audio prompts | Settings · Calibration
+0x0A52,2642,BlackShark V3 For Xbox,BLE,0x0A51,0x0A50 | 0x0A51 | 0x0A58,Yes,,,,,0,0,,Type · Audio device
+0x0A53,2643,BlackShark V3 X HyperSpeed For Xbox,Xbox,0x0A54,0x0A54 | 0x0A56 | 0x0A5B,Yes,,,,,0,0,,Type · Audio device
+0x0A54,2644,BlackShark V3 X HyperSpeed For Xbox,Product,0x0A54,0x0A53 | 0x0A56 | 0x0A5B,Yes,,,Battery level,,0,0,Synapse 4,Type · Audio device | Interface · 0 | Audio · Equalizer · Microphone · Sidetone · Volume · Audio prompts | System · Do not disturb
+0x0A55,2645,BlackShark V3 Pro For Xbox,Receiver,0x0A4E,0x0A4D | 0x0A4E | 0x0A4F,Yes,,,,,0,0,,Type · Audio device | Interface · 5
+0x0A56,2646,BlackShark V3 X HyperSpeed For Xbox,BLE,0x0A54,0x0A53 | 0x0A54 | 0x0A5B,Yes,,,,,0,0,,Type · Audio device
+0x0A57,2647,Wolverine V3 Pro 8K PC,Product,0x0A57,0x0A59,Yes,,Model controls · wired polling rate,Model controls · wireless power saving,,0,0,Synapse 4,Type · Gamepad | Interface · 1 | Controls · Directional pad · Dead zone | Onboard · 4 profile slots | Settings · Triggers · Thumbsticks · Calibration
+0x0A58,2648,BlackShark V3 For Xbox,Receiver,0x0A51,0x0A50 | 0x0A51 | 0x0A52,Yes,,,,,0,0,,Type · Audio device | Interface · 5
+0x0A59,2649,Wolverine V3 Pro 8K PC,Receiver,0x0A57,0x0A57,Yes,,,,,0,0,,Type · Gamepad | Interface · 1 | Controls · Gamepad inputs
+0x0A5A,2650,Wolverine V3 Tournament Edition 8K PC,Product,0x0A5A,,Yes,,Model controls · wired polling rate,,,0,0,Synapse 4,Type · Gamepad | Interface · 1 | Controls · Directional pad · Dead zone | Onboard · 4 profile slots | Settings · Thumbsticks · Calibration
+0x0A5B,2651,BlackShark V3 X HyperSpeed For Xbox,Receiver,0x0A54,0x0A53 | 0x0A54 | 0x0A56,Yes,,,Battery level,,0,0,,Type · Audio device | Interface · 0
+0x0A61,2657,Hammerhead V3 HyperSpeed,Product / receiver,0x0A61,0x0A62,Yes,,,Model controls · wireless power saving,,0,0,Synapse 4,Type · Earbuds | Interface · 3 | Audio · Equalizer · Microphone · Volume · Active noise cancellation · Audio prompts | Display · Input selection | System · Do not disturb
+0x0A62,2658,Hammerhead V3 HyperSpeed,BLE,0x0A61,0x0A61,Yes,,,,,0,0,,Type · Earbuds
+0x0A64,2660,Hammerhead V3 X HyperSpeed,Product / receiver,0x0A64,,Yes,,,Model controls · wireless power saving,,0,0,Synapse 4,Type · Earbuds | Interface · 0 | Audio · Equalizer · Microphone · Volume · Audio prompts | Display · Input selection | System · Do not disturb
+0x0A65,2661,Hammerhead V3,Shared Bluetooth,0x0A65,,,,,,Shared Bluetooth identifier. Pairing requires the exact headset model.,0,0,,Type · Receiver
+0x0A68,2664,Hammerhead V3 X HyperSpeed for Xbox,Product / receiver,0x0A68,0x0A69,Yes,,,Model controls · wireless power saving,,0,0,Synapse 4,Type · Earbuds | Interface · 0 | Audio · Equalizer · Microphone · Volume · Audio prompts | Display · Input selection | System · Do not disturb
+0x0A69,2665,Hammerhead V3 X HyperSpeed for Xbox,Xbox,0x0A68,0x0A68,Yes,,,,,0,0,,Type · Earbuds
+0x0A6C,2668,Hammerhead V3 X HyperSpeed For PlayStation,Product / receiver,0x0A6C,0x0A6D,Yes,,,Model controls · wireless power saving,,0,0,Synapse 4,Type · Earbuds | Interface · 0 | Audio · Equalizer · Microphone · Volume · Audio prompts | Display · Input selection | System · Do not disturb
+0x0A6D,2669,Hammerhead V3 X HyperSpeed for PlayStation,BLE,0x0A6C,0x0A6C,Yes,,,,,0,0,,Type · Earbuds
+0x0A72,2674,Wolverine V4 Pro,Xbox,0x0A74,0x0A74 | 0x0A75 | 0x0A76 | 0x0A78 | 0x0A79,Yes,,,,,0,0,,Type · Gamepad
+0x0A74,2676,Wolverine V4 Pro,Wired,0x0A74,0x0A72 | 0x0A75 | 0x0A76 | 0x0A78 | 0x0A79,Yes,,Model controls · wired polling rate,Model controls · wireless power saving,,0,0,Synapse 4,Type · Gamepad | Interface · 1 | Controls · Directional pad · Haptic intensity · Dead zone | Onboard · 4 profile slots | Settings · Triggers · Thumbsticks · Calibration
+0x0A75,2677,Wolverine V4 Pro,Wired,0x0A74,0x0A72 | 0x0A74 | 0x0A76 | 0x0A78 | 0x0A79,Yes,,,,,0,0,,Type · Gamepad | Interface · 1 | Controls · Gamepad inputs
+0x0A76,2678,Wolverine V4 Pro,Xbox,0x0A74,0x0A72 | 0x0A74 | 0x0A75 | 0x0A78 | 0x0A79,Yes,,,,,0,0,,Type · Gamepad
+0x0A78,2680,Wolverine V4 Pro,Receiver,0x0A74,0x0A72 | 0x0A74 | 0x0A75 | 0x0A76 | 0x0A79,Yes,,,,,0,0,Xbox headsets,Type · Gamepad | Interface · 1 | Controls · Gamepad inputs
+0x0A79,2681,Wolverine V4 Pro,Receiver,0x0A74,0x0A72 | 0x0A74 | 0x0A75 | 0x0A76 | 0x0A78,Yes,,,,,0,0,,Type · Gamepad | Interface · 1 | Controls · Gamepad inputs
+0x0A7A,2682,Wolverine V4 Tournament Edition,Xbox,0x0A7C,0x0A7C | 0x0A7D,Yes,,,,,0,0,,Type · Gamepad
+0x0A7C,2684,Wolverine V4 Tournament Edition,Wired,0x0A7C,0x0A7A | 0x0A7D,Yes,,Model controls · wired polling rate,,,0,0,Synapse 4,Type · Gamepad | Interface · 1 | Controls · Directional pad · Haptic intensity · Dead zone | Onboard · 4 profile slots | Settings · Triggers · Thumbsticks · Calibration
+0x0A7D,2685,Wolverine V4 Tournament Edition,Wired,0x0A7C,0x0A7A | 0x0A7C,Yes,,,,,0,0,,Type · Gamepad | Interface · 1 | Controls · Gamepad inputs
+0x0A81,2689,Hammerhead V3 X HyperSpeed Kuromi Edition,Product / receiver,0x0A81,0x0A82,Yes,,,Model controls · wireless power saving,,0,0,Synapse 4,Type · Earbuds | Interface · 0 | Audio · Equalizer · Microphone · Volume · Audio prompts | Display · Input selection | System · Do not disturb
+0x0A82,2690,Hammerhead V3 X HyperSpeed Kuromi Edition,BLE,0x0A81,0x0A81,Yes,,,,,0,0,,Type · Earbuds
+0x0B00,2816,OSVR HDK,Product,0x0B00,,,,,,,0,0,,Type · Accessory
+0x0C00,3072,Firefly Hard Edition,Product,0x0C00,,,"Model controls · brightness, effects, automatic shutoff",,,,0,0,Synapse 4,Type · Mouse pad | Interface · 0
+0x0C01,3073,Goliathus Chroma,Product,0x0C01,,,Chroma RGB | Lighting grid · 1 × 1,,,,0,0,Synapse 4,Type · Mouse pad | Interface · 0
+0x0C02,3074,Goliathus Extended Chroma,Product,0x0C02,,,Chroma RGB | Lighting grid · 1 × 1,,,,0,0,Synapse 4,Type · Mouse pad | Interface · 0
+0x0C04,3076,Firefly V2,Product,0x0C04,,,Chroma RGB | Lighting grid · 1 × 19,,,,0,0,Synapse 4,Type · Mouse pad | Interface · 0
+0x0C05,3077,Strider Chroma,Product,0x0C05,,,Chroma RGB | Lighting grid · 1 × 19,,,,0,0,Synapse 4,Type · Mouse pad | Interface · 0
+0x0C06,3078,Goliathus Chroma 3XL,Product,0x0C06,,,Chroma RGB | Lighting grid · 1 × 1,,,,0,0,Synapse 4,Type · Mouse pad | Interface · 0
+0x0C08,3080,Firefly V2 Pro,Product,0x0C08,,,Chroma RGB | Lighting grid · 1 × 17,,,,0,0,Synapse 4,Type · Mouse pad | Interface · 0
+0x0D00,3328,Ripsaw Game Capture Card,Product,0x0D00,,,,,,,0,0,Synapse 2,Type · Capture card
+0x0D03,3331,Ripsaw HD,Product,0x0D03,,Yes,,,,,0,0,Synapse 4,Type · Capture card
+0x0D06,3334,Stream Controller,Product,0x0D06,,Yes,,,,,0,0,Synapse 4,Type · Stream controller | Audio · Stream mixer · Playback mix · Stream mix
+0x0D09,3337,Stream Controller X,Product,0x0D09,,Yes,,,,,0,0,Synapse 4,Type · Stream controller | Audio · Stream mixer · Playback mix · Stream mix
+0x0E01,3585,Stargazer,Product,0x0E01,,,,,,,0,0,Synapse 2,Type · Camera
+0x0E03,3587,Kiyo,Product,0x0E03,,Yes,,,,,0,0,Synapse 4,Type · Camera
+0x0E05,3589,Kiyo Pro,Product,0x0E05,,Yes,,,,,0,0,Synapse 4,Type · Camera
+0x0E06,3590,Kiyo X,Product,0x0E06,,Yes,,,,,0,0,Synapse 4,Type · Camera
+0x0E08,3592,Kiyo Pro Ultra,Product,0x0E08,,Yes,,,,,0,0,Synapse 4,Type · Camera | Settings · Processing · Image
+0x0E0A,3594,Kiyo V2 Pro,Product,0x0E0A,,Yes,,,,,0,0,Synapse 4,Type · Camera | Settings · Processing · Image
+0x0E0B,3595,Kiyo V2,Product,0x0E0B,,Yes,,,,,0,0,Synapse 4,Type · Camera | Audio · Microphone | Settings · Processing · Image
+0x0E0C,3596,Kiyo V2 X,Product,0x0E0C,,Yes,,,,,0,0,Synapse 4,Type · Camera | Settings · Processing · Image
+0x0F00,3840,Lenovo Y900,Product,0x0F00,,,,,,,0,0,Synapse 2,Type · Desktop
+0x0F01,3841,Lenovo Y27,Product,0x0F01,,,,,,,0,0,Synapse 2,Type · Monitor
+0x0F03,3843,Tiamat 7.1 V2,Product,0x0F03,,,,,,,0,0,Synapse 2,Type · Audio device
+0x0F07,3847,Chroma Mug Holder,Product,0x0F07,,,,,,,0,0,Synapse 2,Type · Accessory | Interface · 0
+0x0F08,3848,Base Station Chroma,Product,0x0F08,,,Chroma RGB | Lighting grid · 1 × 15,,,,0,0,Synapse 4,Type · Accessory | Interface · 0
+0x0F09,3849,Chroma HDK,Product,0x0F09,,,Chroma RGB | Lighting grid · 4 × 16,,,,0,0,Synapse 4,Type · Accessory | Interface · 2
+0x0F0C,3852,NZXT S340 Elite,Product,0x0F0C,,,,,,,0,0,,Type · Case
+0x0F0D,3853,Laptop Stand Chroma,Product,0x0F0D,,,Chroma RGB | Lighting grid · 1 × 15,,,,0,0,Synapse 4,Type · Accessory | Interface · 0
+0x0F0E,3854,Chroma PC Case Lighting Kit,Product,0x0F0E,,,Chroma RGB | Lighting grid · 2 × 16,,,,0,0,,Type · Case | Interface · 2
+0x0F12,3858,Raptor 27,Product,0x0F12,0x1400 | 0x1401 | 0x1402,,Chroma RGB | Lighting grid · 1 × 12,,,,0,0,Synapse 4,Type · Monitor | Interface · 0 | Settings · Gaming · Color · Display
+0x0F13,3859,Lian Li O11 Dynamic,Product,0x0F13,,,Chroma RGB | Lighting grid · 4 × 16,,,,0,0,Synapse 4,Type · Case | Interface · 2
+0x0F17,3863,Tomahawk Chassis,Product,0x0F17,,,Chroma RGB | Lighting grid · 4 × 16,,,,0,0,Synapse 4,Type · Case | Interface · 2
+0x0F19,3865,Kraken Kitty Edition,Chroma interface,0x0F19,,,Chroma RGB | Lighting grid · 1 × 4,,,Lighting interface. The audio interface has a separate identifier.,0,0,,Type · Accessory | Interface · 1
+0x0F1A,3866,Core X Chroma,Product,0x0F1A,,,Chroma RGB | Lighting grid · 1 × 16,,,,0,0,Synapse 4,Type · eGPU | Interface · 2
+0x0F1B,3867,Seiren Emote (Display),Product,0x0F1B,,Yes,,,,,0,0,Synapse 4,Type · Microphone
+0x0F1D,3869,Bungee V3 Chroma,Product,0x0F1D,,,Chroma RGB | Lighting grid · 1 × 10,,,,0,0,Synapse 4,Type · Accessory | Interface · 0
+0x0F1F,3871,Chroma Addressable RGB Controller,Product,0x0F1F,,,Chroma RGB,,,,0,0,Synapse 4,Type · Addressable RGB controller | Interface · 0
+0x0F20,3872,Base Station V2 Chroma,Product,0x0F20,,,Chroma RGB | Lighting grid · 1 × 19,,,,0,0,Synapse 4,Type · Accessory | Interface · 0 | Audio · Volume
+0x0F21,3873,Thunderbolt 4 Dock Chroma,Product,0x0F21,,,Chroma RGB | Lighting grid · 1 × 12,,,,0,0,Synapse 4,Type · Accessory | Interface · 0 | Audio · Volume
+0x0F26,3878,Charging Pad Chroma,Product,0x0F26,,,Chroma RGB | Lighting grid · 1 × 10,,,,0,0,Synapse 4,Type · Accessory | Interface · 0
+0x0F27,3879,Tomahawk Gaming Desktop,Product,0x0F27,,,Chroma RGB | Lighting grid · 2 × 24,,,,0,0,Synapse 4,Type · Case | Interface · 0
+0x0F28,3880,Raptor 27 (165Hz),Product,0x0F28,0x1405 | 0x1406 | 0x1407,,Chroma RGB | Lighting grid · 1 × 12,,,,0,0,Synapse 4,Type · Monitor | Interface · 0 | Display · Color profile | Settings · Gaming
+0x0F2B,3883,Laptop Stand Chroma V2,Product,0x0F2B,,,Chroma RGB | Lighting grid · 1 × 15,,,,0,0,Synapse 4,Type · Accessory | Interface · 0
+0x0F2C,3884,Chroma Wireless ARGB Controller,Product / receiver,0x0F2C,0x0F2D,,Chroma RGB,,,,0,0,Synapse 4,Type · Addressable RGB controller | Interface · 0
+0x0F2D,3885,Chroma Wireless ARGB Controller,BLE,0x0F2C,0x0F2C,,,,,,0,0,,Type · Addressable RGB controller
+0x0F35,3893,Hanbo AIO 240MM,Product,0x0F35,,,Lighting grid · 3 × 18,,,,0,0,Synapse 4,Type · Liquid controller | Interface · 0
+0x0F36,3894,Head Cushion Chroma,Product,0x0F36,,,"Model controls · brightness, effects, automatic shutoff",,,,0,0,Synapse 4,Type · Accessory
+0x0F3C,3900,PWM PC Fan Controller,Product,0x0F3C,,Yes,,,,,0,0,Synapse 4,Type · Fan controller | Interface · 0 | System · Fan control
+0x0F43,3907,Laptop Cooling Pad,Product,0x0F43,,,Chroma RGB | Lighting grid · 1 × 18,,,,0,0,Synapse 4,Type · Accessory | Interface · 0 | System · Fan control
+0x0F45,3909,Freyja,Product,0x0F45,0x0F46,Yes,,,,,0,0,Synapse 4,Type · Accessory | Interface · 0 | Controls · Haptic intensity
+0x0F46,3910,Freyja,BLE,0x0F45,0x0F45,Yes,,,,,0,0,,Type · Accessory
+0x0F51,3921,Core X V2,Product,0x0F51,,,"Model controls · brightness, effects, automatic shutoff",,,,0,0,Synapse 4,Type · eGPU | Interface · 0 | System · Fan control
+0x0F52,3922,Thunderbolt 5 Dock Chroma,Product,0x0F52,,,Chroma RGB | Lighting grid · 1 × 18,,,,0,0,Synapse 4,Type · Accessory | Interface · 0 | Audio · Volume
+0x0F59,3929,Monitor Stand Chroma,Product,0x0F59,,,Chroma RGB | Lighting grid · 2 × 14,,,,0,0,Synapse 4,Type · Accessory | Interface · 0
+0x0F5C,3932,Handheld Dock Chroma,Product,0x0F5C,,,Chroma RGB | Lighting grid · 1 × 8,,,,0,0,Synapse 4,Type · Accessory | Interface · 0
+0x0F64,3940,Soma Chroma,Product,0x0F64,,,Chroma RGB,,Sleep after inactivity,,0,0,Synapse 4,Type · Chair | Interface · 0
+0x0F66,3942,Soma Pro,Product,0x0F66,,,"Model controls · brightness, effects, automatic shutoff, dimming",,Sleep after inactivity,,0,0,Synapse 4,Type · Chair | Interface · 2 | Controls · Haptic intensity | Audio · Equalizer · Volume | Display · Input selection | Settings · Surround · Haptics
+0x0F6A,3946,Base Station V3 Chroma,Product,0x0F6A,,,Chroma RGB | Lighting grid · 1 × 12,,,,0,0,Synapse 4,Type · Accessory | Interface · 2
+0x0F6D,3949,Soma Sensa HD Haptics,Product,0x0F6D,0x0F6E,Yes,,,Model controls · power saving,,0,0,Synapse 4,Type · Chair | Interface · 0 | Controls · Haptic intensity | Settings · Haptics
+0x0F6E,3950,Sensa HD Haptics,BLE,0x0F6D,0x0F6D,Yes,,,,,0,0,,Type · Chair
+0x1000,4096,Raiju,Product,0x1000,,,,,,,0,0,,Type · Gamepad
+0x1004,4100,Raiju Ultimate,Wired,0x1004,,,,,,,0,0,,Type · Gamepad
+0x1007,4103,Raiju Tournament Edition,Wired,0x1007,,,,,,,0,0,,Type · Gamepad
+0x1008,4104,Panthera Evo,Product,0x1008,,,,,,,0,0,,Type · Arcade controller
+0x100B,4107,Wolverine V2 Pro,Wired,0x100B,0x1010,,,,,,0,0,,Type · Gamepad
+0x100C,4108,Wolverine V2 Pro,Receiver,0x100C,0x1011,,,,,,0,0,,Type · Gamepad
+0x1010,4112,Wolverine V2 Pro,PC wired,0x100B,0x100B,,,,,,0,0,,Type · Gamepad
+0x1011,4113,Wolverine V2 Pro,PC receiver,0x100C,0x100C,,,,,,0,0,,Type · Gamepad
+0x1012,4114,Kitsune,PS,0x1013,0x1013,,,,,,0,0,,Type · Arcade controller
+0x1013,4115,Kitsune,Product,0x1013,0x1012,,"Model controls · brightness, effects, automatic shutoff",Model controls · wired polling rate,,,0,0,Synapse 4,Type · Arcade controller | Interface · 2
+0x101B,4123,BlackShark V3 Pro For PlayStation,Receiver,0x101C,0x101C | 0x101D,Yes,,,,,0,0,,Type · Audio device | Interface · 5
+0x101C,4124,BlackShark V3 Pro For PlayStation,Product,0x101C,0x101B | 0x101D,Yes,,,Model controls · wireless power saving,,0,0,Synapse 4,Type · Audio device | Interface · 5 | Audio · Equalizer · Microphone · Sidetone · THX Spatial Audio · Volume · Mic equalizer · Active noise cancellation · Audio prompts | Settings · Calibration
+0x101D,4125,BlackShark V3 Pro For PlayStation,BLE,0x101C,0x101B | 0x101C,Yes,,,,,0,0,,Type · Audio device
+0x101E,4126,BlackShark V3 For PlayStation,Product,0x101E,0x1020,Yes,,,Model controls · wireless power saving,,0,0,Synapse 4,Type · Audio device | Interface · 5 | Audio · Equalizer · Microphone · Sidetone · THX Spatial Audio · Volume · Mic equalizer · Audio prompts | Settings · Calibration
+0x1020,4128,BlackShark V3 for PlayStation,BLE,0x101E,0x101E,Yes,,,,,0,0,,Type · Audio device
+0x1021,4129,BlackShark V3 X HyperSpeed For PlayStation,Receiver,0x1022,0x1022 | 0x1023,Yes,,,Battery level,,0,0,,Type · Audio device | Interface · 0
+0x1022,4130,BlackShark V3 X HyperSpeed For PlayStation,Product,0x1022,0x1021 | 0x1023,Yes,,,Battery level,,0,0,Synapse 4,Type · Audio device | Interface · 0 | Audio · Equalizer · Microphone · Sidetone · Volume · Audio prompts | System · Do not disturb
+0x1023,4131,BlackShark V3 X HyperSpeed For PlayStation,BLE,0x1022,0x1021 | 0x1022,Yes,,,,,0,0,,Type · Audio device
+0x1024,4132,Raiju V3 Pro,PS,0x1025,0x1025 | 0x1026 | 0x1027 | 0x1028,Yes,,,,,0,0,,Type · Gamepad
+0x1025,4133,Raiju V3 Pro,Product,0x1025,0x1024 | 0x1026 | 0x1027 | 0x1028,Yes,,Model controls · wired polling rate,Model controls · wireless power saving,,0,0,Synapse 4,Type · Gamepad | Interface · 1 | Controls · Directional pad · Dead zone | Onboard · 4 profile slots | Settings · Triggers · Thumbsticks · Calibration
+0x1026,4134,Raiju V3 Pro,PS,0x1025,0x1024 | 0x1025 | 0x1027 | 0x1028,Yes,,,,,0,0,,Type · Gamepad
+0x1027,4135,Raiju V3 Pro,Receiver,0x1025,0x1024 | 0x1025 | 0x1026 | 0x1028,Yes,,,,,0,0,,Type · Gamepad | Interface · 1 | Controls · Gamepad inputs
+0x1028,4136,Raiju V3 Pro,BLE,0x1025,0x1024 | 0x1025 | 0x1026 | 0x1027,Yes,,,,,0,0,,Type · Gamepad
+0x102F,4143,Raiju V3 Pro  Signature Edition,PS,0x1030,0x1030 | 0x1031 | 0x1032 | 0x1033,Yes,,,,,0,0,,Type · Gamepad
+0x1030,4144,Raiju V3 Pro  Signature Edition,Product,0x1030,0x102F | 0x1031 | 0x1032 | 0x1033,Yes,,Model controls · wired polling rate,Model controls · wireless power saving,,0,0,Synapse 4,Type · Gamepad | Interface · 1 | Controls · Directional pad · Dead zone | Onboard · 4 profile slots | Settings · Triggers · Thumbsticks · Calibration
+0x1031,4145,Raiju V3 Pro  Signature Edition,PS,0x1030,0x102F | 0x1030 | 0x1032 | 0x1033,Yes,,,,,0,0,,Type · Gamepad
+0x1032,4146,Raiju V3 Pro  Signature Edition,Receiver,0x1030,0x102F | 0x1030 | 0x1031 | 0x1033,Yes,,,,,0,0,,Type · Gamepad | Interface · 1 | Controls · Gamepad inputs
+0x1033,4147,Raiju V3 Pro  Signature Edition,BLE,0x1030,0x102F | 0x1030 | 0x1031 | 0x1032,Yes,,,,,0,0,,Type · Gamepad
+0x1100,4352,Raion for PS4,Product,0x1100,,,,,,,0,0,,Type · Gamepad
+0x1400,5120,Raptor 27,Display,0x0F12,0x0F12 | 0x1401 | 0x1402,,,,,,0,0,,Type · Monitor
+0x1401,5121,Raptor 27,Display,0x0F12,0x0F12 | 0x1400 | 0x1402,,,,,,0,0,,Type · Monitor
+0x1402,5122,Raptor 27,Display,0x0F12,0x0F12 | 0x1400 | 0x1401,,,,,,0,0,,Type · Monitor
+0x1405,5125,Raptor 27 (165Hz),Display,0x0F28,0x0F28 | 0x1406 | 0x1407,,,,,,0,0,,Type · Monitor
+0x1406,5126,Raptor 27 (165Hz),Display,0x0F28,0x0F28 | 0x1405 | 0x1407,,,,,,0,0,,Type · Monitor
+0x1407,5127,Raptor 27 (165Hz),Display,0x0F28,0x0F28 | 0x1405 | 0x1406,,,,,,0,0,,Type · Monitor
+0x1507,5383,Hammerhead Pro HyperSpeed,2.4 GHz,0x1507,,,,,,,0,0,,Type · Earbuds
+0xB005,45061,Viper V4 HyperSpeed,Product / receiver,0xB005,0xB006,Yes,,"Up to 8,000 Hz · device and firmware dependent",Battery level | Low-battery warning threshold | Sleep after inactivity,,1,5,Synapse 4 / Dual dongle,"Type · Mouse | Interface · 3 | Max DPI · 33,000 | Controls · Surface calibration · Sensitivity · Tracking calibration · Multi-device pairing · Rotation · Dynamic sensitivity | Onboard · 1 profile slot | Sensitivity · Selectable DPI stages"
+0xB006,45062,Viper V4 HyperSpeed,BLE,0xB005,0xB005,Yes,,,,,1,3,,Type · Mouse
+0xB007,45063,DeathAdder V4 HyperSpeed,Product / receiver,0xB007,0xB008,Yes,,"Up to 8,000 Hz · device and firmware dependent",Battery level | Low-battery warning threshold | Sleep after inactivity,,3,21,Synapse 4 / Dual dongle,"Type · Mouse | Interface · 3 | Max DPI · 33,000 | Controls · Surface calibration · Sensitivity · Tracking calibration · Multi-device pairing · Rotation · Dynamic sensitivity | Onboard · 1 profile slot | Sensitivity · Selectable DPI stages"
+0xB008,45064,DeathAdder V4 HyperSpeed,BLE,0xB007,0xB007,Yes,,,,,3,9,,Type · Mouse
+0xB00A,45066,Basilisk V3 Pro 35K - Xbox 25 Anniversary Edition,Product,0xB00A,0xB00B | 0xB00C,,Chroma RGB | Lighting grid · 1 × 13,Profile polling rate,Battery level | Low-battery warning threshold | Sleep after inactivity,,3,15,Synapse 4 / Dual dongle,"Type · Mouse | Interface · 0 | Max DPI · 35,000 | Controls · Surface calibration · Sensitivity · Tracking calibration · Scroll wheel · Multi-device pairing | Display · Automatic dimming | Onboard · 5 profile slots | Sensitivity · Selectable DPI stages"
+0xB00B,45067,Basilisk V3 Pro 35K - Xbox 25 Anniversary Edition,Receiver,0xB00A,0xB00A | 0xB00C,,Chroma RGB,Profile polling rate,Battery level | Low-battery warning threshold | Sleep after inactivity,,3,21,,"Type · Mouse | Interface · 0 | Max DPI · 35,000 | Sensitivity · Selectable DPI stages | Wheel · Scroll wheel controls"
+0xB00C,45068,Basilisk V3 Pro 35K - Xbox 25 Anniversary Edition,BLE,0xB00A,0xB00A | 0xB00B,,,,,,3,9,,Type · Mouse

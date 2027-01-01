@@ -1,0 +1,61 @@
+name: razer-synapse4-docked
+services:
+  mirror:
+    container_name: Razer-Synapse4-Docked
+    image: ${MIRROR_IMAGE:-razer-synapse4-docked:0.20}
+    hostname: mirror
+    pull_policy: never
+    init: true
+    restart: unless-stopped
+    stop_grace_period: 90s
+    read_only: true
+    cap_drop: [ALL]
+    security_opt: [no-new-privileges:true]
+    tmpfs:
+      - /tmp:mode=1777,size=128m
+    ports:
+      - '${MIRROR_BIND_IP:+${MIRROR_BIND_IP}:}80:8080/tcp'
+      - '${MIRROR_BIND_IP:+${MIRROR_BIND_IP}:}443:8443/tcp'
+    environment:
+      TZ: '${TZ:-UTC}'
+      MIRROR_RECOVERY_MODE: '${MIRROR_RECOVERY_MODE:-automatic}'
+      MIRROR_VAULT_REQUIRED: '1'
+      # Preserve old .env values for upgrade/rollback checks only. No separate listener.
+      MIRROR_PORTAL_PORT: '${MIRROR_PORTAL_PORT:-443}'
+      MIRROR_FEEDBACK_ENABLED: '${MIRROR_FEEDBACK_ENABLED:-0}'
+      MIRROR_DIAGNOSTICS_ENABLED: '${MIRROR_DIAGNOSTICS_ENABLED:-0}'
+      MIRROR_RUNTIME_DIAGNOSTICS: '1'
+      MIRROR_OVERLAY_ENABLED: '1'
+      MIRROR_AUTO_ACTIVATE: '${MIRROR_AUTO_ACTIVATE:-0}'
+      MIRROR_MAINTENANCE_DELAY: '${MIRROR_MAINTENANCE_DELAY:-3600}'
+      MIRROR_MAINTENANCE_INTERVAL: '${MIRROR_MAINTENANCE_INTERVAL:-86400}'
+      MIRROR_RETRY_INTERVAL: '${MIRROR_RETRY_INTERVAL:-300}'
+    volumes:
+      - resources:/data
+      - external_ca:/ca
+      - external_tls:/tls
+      - feedback:/feedback
+      - control:/control
+      - refresh:/refresh
+      - recovery:/recovery
+      - graph:/graph
+      - discovery:/discovery
+    healthcheck:
+      test: [CMD, python, -B, service.py, health]
+      interval: 15s
+      timeout: 5s
+      retries: 4
+      start_period: 60m
+    logging:
+      driver: json-file
+      options: {max-size: '10m', max-file: '5'}
+volumes:
+  resources: {external: true, name: '${MIRROR_VOLUME_PREFIX:-razer-synapse4-docked}_resources'}
+  external_ca: {external: true, name: '${MIRROR_VOLUME_PREFIX:-razer-synapse4-docked}_external_ca'}
+  external_tls: {external: true, name: '${MIRROR_VOLUME_PREFIX:-razer-synapse4-docked}_external_tls'}
+  feedback: {external: true, name: '${MIRROR_VOLUME_PREFIX:-razer-synapse4-docked}_feedback'}
+  control: {external: true, name: '${MIRROR_VOLUME_PREFIX:-razer-synapse4-docked}_control'}
+  refresh: {external: true, name: '${MIRROR_VOLUME_PREFIX:-razer-synapse4-docked}_refresh'}
+  recovery: {external: true, name: '${MIRROR_VOLUME_PREFIX:-razer-synapse4-docked}_recovery'}
+  graph: {external: true, name: '${MIRROR_VOLUME_PREFIX:-razer-synapse4-docked}_graph'}
+  discovery: {external: true, name: '${MIRROR_VOLUME_PREFIX:-razer-synapse4-docked}_discovery'}

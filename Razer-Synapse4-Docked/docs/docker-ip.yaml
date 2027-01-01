@@ -1,0 +1,17 @@
+# Loaded by razerctl when the site uses the routed Docker bridge.
+services:
+  mirror:
+    ports: !override
+      - '127.0.0.1:18080:80/tcp'
+      - '127.0.0.1:18443:443/tcp'
+    sysctls:
+      net.ipv4.ip_unprivileged_port_start: '80'
+    environment:
+      MIRROR_BRIDGE_IP: '${MIRROR_BRIDGE_IP:?Choose a Docker IP with razerctl network}'
+    networks:
+      clients:
+        ipv4_address: '${MIRROR_BRIDGE_IP:?Missing Docker IP}'
+networks:
+  clients:
+    name: razer-synapse4-docked-clients
+    external: true

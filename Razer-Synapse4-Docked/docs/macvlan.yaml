@@ -1,0 +1,15 @@
+# razerctl checks the external LAN and address before starting the service.
+services:
+  mirror:
+    ports: !override []
+    sysctls:
+      net.ipv4.ip_unprivileged_port_start: '80'
+    environment:
+      MIRROR_LAN_IP: '${MIRROR_LAN_IP:?Missing reserved LAN address}'
+    networks:
+      lan:
+        ipv4_address: '${MIRROR_LAN_IP:?Missing reserved LAN address}'
+networks:
+  lan:
+    name: '${MIRROR_LAN_NETWORK:?Missing Macvlan name}'
+    external: true

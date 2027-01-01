@@ -1,0 +1,5 @@
+# Only the mirror's own upstream DNS changes. Client resolvers stay independent.
+services:
+  mirror:
+    dns:
+      - '${MIRROR_UPSTREAM_DNS:?Missing DNS server}'
